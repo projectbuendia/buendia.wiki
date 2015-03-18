@@ -7,3 +7,4 @@ For additional details, see:
 * [[Client Sync]]
 * [[Client Testing Strategy]]
 * [[Client Refactoring]]
+* [[Client Troubleshooter]]
