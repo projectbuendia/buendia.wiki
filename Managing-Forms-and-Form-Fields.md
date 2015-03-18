@@ -44,8 +44,11 @@ The form field `Description` is used as a header at the top of the section in th
 # Viewing a Form Definition
 To view or edit the definition of a form in OpenMRS:
 1. Log into your development OpenMRS server
+
 2. Click `Administration`
+
 3. Click `Manage Forms`
+
 4. Click on the form to view/edit
 
 Most changes will be made in the `Schema Design` section, which defines form fields, organized by section. More information about individual operations is provided in the sections that follow.
@@ -78,12 +81,19 @@ Modifying concepts should be kept to a minimum unless the concept is a nonstanda
 
 To modify a concept:
 1. Log into your development OpenMRS server
+
 2. Click `Administration`
+
 3. Click `View Concept Dictionary`
+
 4. Search for the concept to edit, by name or id
+
 5. Click the desired concept
+
 6. Click `Edit`
+
 7. Make changes as necessary. For detailed information on concept fields, see [Concept Dictionary Basics](https://wiki.openmrs.org/display/docs/Concept+Dictionary+Basics#ConceptDictionaryBasics-Concept).
+
 8. Click `Save Concept`
 
 # Adding a Concept
@@ -91,10 +101,15 @@ New concepts should be added carefully, conforming to the [best practices for co
 
 With that in mind, to add a concept:
 1. Log into your development OpenMRS server
+
 2. Click `Administration`
+
 3. Click `View Concept Dictionary`
+
 4. Click `Add new Concept`
+
 5. Fill out fields as necessary. For detailed information on concept fields, see [Concept Dictionary Basics](https://wiki.openmrs.org/display/docs/Concept+Dictionary+Basics#ConceptDictionaryBasics-Concept).
+
 6. Click `Save Concept`
 
 # Custom Field UI
