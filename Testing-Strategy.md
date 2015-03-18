@@ -1,6 +1,6 @@
 The pages below describe the testing strategies for individual components of Buendia.
 
-* [[Client Test Strategy]]
-* [[Server Test Strategy]]
-* [[Infrastructure Test Strategy]]
-* [[Integration Test Strategy]]
+* [[Client Testing Strategy]]
+* [[Server Testing Strategy]]
+* [[Infrastructure Testing Strategy]]
+* [[Integration Testing Strategy]]
