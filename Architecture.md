@@ -19,7 +19,7 @@ Medical records in OpenMRS are stored primarily in the form of [ODK](https://ope
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 ## Buendia Customizations
-Unlike other Buendia components, the OpenMRS code was not customized as part of the project. The only customizations provided are the [[server module|Buendia Server Module]], some new concepts (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms, described below.
+Unlike other Buendia components, the OpenMRS code was not customized as part of the project. The only customizations provided are the [[server module|Architecture#Buendia-Server-Module]], some new concepts (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms, described below.
 
 ## Custom Forms
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
@@ -46,7 +46,7 @@ Additional details about the Android client are available [[here|Client Overview
 # Client/Server Model
 Each client defines a server URL as well as username and password to authenticate REST API calls, which must be configured correctly for proper operation.
 
-Currently, the server is considered the single source of truth for data, and clients [[periodically sync with the server|Android Client Sync]] to retrieve data. When, for example, a patient is added on a single client:
+Currently, the server is considered the single source of truth for data, and clients [[periodically sync with the server|Client Sync]] to retrieve data. When, for example, a patient is added on a single client:
 * The client makes a REST API call to the patient creation endpoint in the Buendia Server module
 * The server accepts or rejects the new patient
  * If the request was successful, the client updates its local database
