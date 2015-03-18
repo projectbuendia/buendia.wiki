@@ -54,7 +54,7 @@ Most changes will be made in the `Schema Design` section, which defines form fie
 To edit a field (or section) from schema design, double-click the desired field. This will bring up a window with fields described below, which can be edited as necessary.
 
 Fields with type `Section` represent groups of related fields. For these fields:
-* `Field Name` is only used internally and to define some custom UI (see [[Magic XForm Section Strings]])
+* `Field Name` is only used internally and to define some custom UI (see [[Managing Forms and Form Fields#Magic XForm Section Strings]])
 * `Description` is the text displayed as a section header in the client (note: this text is not localized, so using the description in this manner should be phased out)
 * `Field Number` is used to sort the sections when displayed; for consistency, this should match the position of the section in the form
 
