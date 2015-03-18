@@ -3,11 +3,11 @@ The Buendia client includes a troubleshooter and diagnostics framework for helpi
 
 # Architecture
 The backend of the diagnostics framework is made up of the following components, all of which reside in the diagnostics package:
-* HealthIssue - represents a single detected problem (e.g. invalid username/password)
-* TroubleshootingAction - represents the recommended user action to resolve a HealthIssue
-* Troubleshooter - aggregates reported HealthIssues and posts sticky events with the recommended actions to resolve them (sticky events are essentially global state that remain until explicitly removed or overwritten)
-* HealthCheck - when run, checks for one or more HealthIssues and posts an event whenever an issue is discovered or resolved; HealthChecks typically recheck for issues after a specified interval, but this is left to individual implementations
-* HealthMonitor - runs all registered HealthChecks, notifying the Troubleshooter when any issue is reported as discovered or resolved
+* **HealthIssue** - represents a single detected problem (e.g. invalid username/password)
+* **TroubleshootingAction** - represents the recommended user action to resolve a HealthIssue
+* **Troubleshooter** - aggregates reported HealthIssues and posts sticky events with the recommended actions to resolve them (sticky events are essentially global state that remain until explicitly removed or overwritten)
+* **HealthCheck** - when run, checks for one or more HealthIssues and posts an event whenever an issue is discovered or resolved; HealthChecks typically recheck for issues after a specified interval, but this is left to individual implementations
+* **HealthMonitor** - runs all registered HealthChecks, notifying the Troubleshooter when any issue is reported as discovered or resolved
 
 The recommended actions posted by the Troubleshooter are handled by ui/BaseActivity, which shows a "snackbar" at the bottom of the screen with a message and call to action that relates to the recommended action (this snackbar may also be shown for update notifications).
 
