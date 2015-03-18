@@ -25,7 +25,7 @@ The Android application has a customized build.gradle build script that has the 
 Provides different application IDs for dev ('org.msf.records.dev') and release ('org.msf.records').
 * Generates an Android version number (e.g., '2100') from major, minor, and build version parts (e.g., '0.2.1').
 * Configures several resource values differently for debug and release builds.
-Defines a script that asks a user for the signing key password when assembling a release build (see [[Android Release Process]]).
+Defines a script that asks a user for the signing key password when assembling a release build (see [[Releasing a Client Build]]).
 
 ## Linting and Testing
 The Android client codebase is linted automatically using [[Arcanist]] and Checkstyle. See the [[Android Style Guide]] for more info.
