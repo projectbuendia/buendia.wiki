@@ -1,18 +1,6 @@
 # Architecture Overview
 ## Summary
 This document gives a high-level overview of the Buendia software architecture and its individual components.
-## Table of Contents
-
-* Architecture
-* OpenMRS Server
- * Overview
- * Rationale for Use in Buendia
- * Buendia Customizations
- * Custom Forms
-* Buendia Server Module
-* Android Client
-* Client/Server Model
-* Offline/Online Operation
 
 ## Overview
 The system is comprised of the following components, described in detail in later sections:
