@@ -28,7 +28,7 @@ Provides different application IDs for dev ('org.msf.records.dev') and release (
 Defines a script that asks a user for the signing key password when assembling a release build (see [[Releasing a Client Build]]).
 
 ## Linting and Testing
-The Android client codebase is linted automatically using [[Arcanist]] and Checkstyle. See the [[Android Style Guide]] for more info.
+Client code should be checked for style with Android Studio's built-in linter. Check the [[ Android Studio lint documentation | http://developer.android.com/tools/help/lint.html ]] for more information, or the [[Android Style Guide]] for more info on the exact styles used in the project.
 
 Various tests have been written, all of which use the Espresso test framework (even if they are not UI tests). These tests are not automatically run before submission but are instead triggered after submission using our Jenkins server.
 
