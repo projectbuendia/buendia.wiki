@@ -24,7 +24,7 @@ Choose the default for everything else.
 
 # Starting a Release
 
-To start a release, first update the version number by changing `versionMajor`, `versionMinor`, or `versionPatch` in [[app/build.gradle|/diffusion/C/browse/dev/app/build.gradle]], and commit this change to dev.  Then open a branch using `git flow release`:
+To start a release, first update the version number by changing `versionMajor`, `versionMinor`, or `versionPatch` in [[app/build.gradle|https://github.com/projectbuendia/client/blob/dev/app/build.gradle]], and commit this change to dev.  Then open a branch using `git flow release`:
 ```
   git checkout dev  # Switch to the dev branch
   git pull  # Sync local dev with origin/dev
