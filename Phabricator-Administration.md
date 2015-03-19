@@ -4,7 +4,7 @@ This document describes how to administer our [[Phabricator]] instance.
 
 # Hosting
 
-Phabricator is hosted on Google Compute Engine, alongside an [[OpenMRS]] instance and our [[Jenkins]] continuous integration server. You can view it if you have access to our Google Cloud project by going to [[its instance page | https://console.developers.google.com/project/buendia-1/compute/instancesDetail/zones/europe-west1-b/instances/bitnami-phabricator-8e21?graph=GCE_CPU]]. It was originally configured using [[ Bitnami | https://bitnami.com ]] because it was easy. You do not need to use Bitnami for any reason anymore.
+Phabricator is hosted on Google Compute Engine, alongside an [OpenMRS](http://openmrs.org) instance and our [[Jenkins]] continuous integration server. You can view it if you have access to our Google Cloud project by going to [[its instance page | https://console.developers.google.com/project/buendia-1/compute/instancesDetail/zones/europe-west1-b/instances/bitnami-phabricator-8e21?graph=GCE_CPU]]. It was originally configured using [[ Bitnami | https://bitnami.com ]] because it was easy. You do not need to use Bitnami for any reason anymore.
 
 # Server Configuration
 
