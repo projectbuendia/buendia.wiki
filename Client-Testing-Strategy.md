@@ -1,4 +1,4 @@
-Summary
+# Summary
 The Buendia client has a suite of both unit and functional tests that should undergo continued refinement and growth. This document describes our testing methodology and where gaps still exist.
 
 # Testing Tools
