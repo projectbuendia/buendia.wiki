@@ -56,7 +56,7 @@ If `dev` has not diverged, this step will be trivial.  However if dev has change
 ```
 Note that this should not happen if developers follow the [[Developer Workflow]] recommendations on working during a release. If it does, point them to that page.
 
-Once the git flow release command finishes, both master and dev will be updated and a new tag named v//version// (e.g., v0.2.1) will be created. You can [[view this release on GitHub|https://github.com/projectbuendia/client/releases]].
+Once the git flow release command finishes, both master and dev will be updated and a new tag named v__version__ (e.g., v0.2.1) will be created. You can [[view this release on GitHub|https://github.com/projectbuendia/client/releases]].
 
 If you manually performed a merge, you may have a release branch left over that you need to clean up. You can do this by running:
 ```
