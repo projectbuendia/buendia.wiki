@@ -7,7 +7,7 @@ Currently, virtually all data retrieved from the server is retrieved via the Bue
 * The sync process runs outside of the application itself, forcing us to use inter-process communication to control sync, which is slow and can be unreliable
 * Currently, all server data is downloaded on initial sync, which can be a slow process when there are lot of patients or a lot of observations
 
-The sync account is still useful for keeping client data up-to-date, but ideally, data would be requested by the app and saved independently of sync for any blocking operation, with only the necessary data retrieved. This would be faster and more reliable and has the side benefit of simplifying some logic, particularly in TentSelectionController.
+The sync account is still useful for keeping client data up-to-date, but ideally, data would be requested by the app and saved independently of sync for any blocking operation, with only the necessary data retrieved. This would be faster and more reliable and has the side benefit of simplifying some logic, particularly in `TentSelectionController`.
 
 # Improved User Management
 User management allows clinicians to identify themselves so that there is an audit trail for data entered via the app; however, there are a number of aspects in which the current implementation should be improved:
