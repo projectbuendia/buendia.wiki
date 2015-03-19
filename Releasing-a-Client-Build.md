@@ -51,7 +51,7 @@ Finally, use this command to publish the new release on GitHub:
 ```
 The new release will appear in [[the list of releases on GitHub|https://github.com/projectbuendia/client/releases]].
 
-The Jenkins job "client-master" will then detect that a new commit has been pushed to the master branch, perform a build, and publish the resulting new .apk file at http://packages.projectbuendia.org:9001/ and http://packages.projectbuendia.org:1337/, all using the version number you specified in the tag.  (http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates; http://packages.projectbuendia.org:1337/ is a human-friendly download page for the app.)
+The Jenkins job "client-master" will then detect that a new commit has been pushed to the master branch, perform a build, and publish the resulting new .apk file at http://packages.projectbuendia.org:9001/ and http://packages.projectbuendia.org:1337/, all using the version number you specified in the tag.  (http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates; http://packages.projectbuendia.org:1337/ is a human-friendly download page for developers.)
 
 # Building the release APK
 
