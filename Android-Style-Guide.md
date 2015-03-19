@@ -13,7 +13,7 @@ Other "terminology notes" will appear occasionally throughout the document.
 
 ## 1.2 Usage
 
-Wherever possible, Android code style is automatically enforced when you run [[ `arc lint` | Arcanist ]]; violations will appear in [[ Differential | http://p.projectbuendia.org/differential/ ]].
+Wherever possible, Android code style is automatically enforced when you run [[ arc lint | Arcanist ]]; violations will appear in [[ Differential | http://p.projectbuendia.org/differential/ ]].
 
 # 2 Source File Basics
 
