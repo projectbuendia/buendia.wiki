@@ -33,7 +33,7 @@ Most of the form strings (questions and answers) are the names of concepts. Each
 Within OpenMRS we do not change any of the names except in our own special Locale variant (described below). Within this variant we only use the fully specified name for the Xform. The code is all in ClientConceptNamer.java, and uses the OpenMRS concept of preferred name for a given locale.
 
 # The `en_GB_client` locale
-We use a special locale with the locale code `en_GB_client` (see ClientConceptNamer.java) to let us freely customize the strings shown in the UI (in OpenMRS > Administration > Manage Concepts). We generally do not edit strings in the `en` locale, to avoid conflicts with the canonical, externally managed [[concept dictionary|Concept Dictionary]]. If there is no name in the `en_GB_client` locale for a given concept, the UI falls back to using the name in the `en` locale.
+We use a special locale with the locale code `en_GB_client` (see ClientConceptNamer.java) to let us freely customize the strings shown in the UI (in OpenMRS > Administration > Manage Concepts). We generally do not edit strings in the `en` locale, to avoid conflicts with the canonical, externally managed [[concept dictionary|https://wiki.openmrs.org/display/docs/Concept+Dictionary+Basics]]. If there is no name in the `en_GB_client` locale for a given concept, the UI falls back to using the name in the `en` locale.
 
 # Magic XForm Section Strings
 Our forms such as `Clinical Observation` which get turned into xforms are structured to have question concepts within sections. The sections have FieldType of Section in the administration interface. By adding extra strings to the section names you can affect the client behavior for displaying the section
