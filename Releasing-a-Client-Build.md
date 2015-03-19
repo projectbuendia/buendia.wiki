@@ -1,6 +1,6 @@
 # Overview
 
-This page describes how to manage an Android Client release. If you're managing a release, you must be a GitHub owner. You should also be very _familiar_ with our development environment; if not, you might want to start [[here|Getting Started]].
+This page describes how to manage an Android Client release. If you're managing a release, you must be a GitHub owner. You should also be very familiar with our development environment; if not, you might want to start [[here|Getting Started]].
 
 # Preparation
 
