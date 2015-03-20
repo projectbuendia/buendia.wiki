@@ -52,6 +52,7 @@ Use the following procedure to set up a new tablet with buendia.
 **WARNING WARNING**: A tablet that has been used with one server **MUST BE CLEARED** before it can be safely used with any different server.  (Damage to the server data is unlikely but it may create an inconsistent state on the tablet.)
 
 To clear the app:
+
 1. Open Settings, then Apps. Scroll down and select "Buendia".
 2. Tap "Clear data".
 3. Go back to the home screen and start the Buendia app.
