@@ -7,4 +7,5 @@ When you're ready to jump into development, you can read more about our processe
 If you need more information on an individual component, see the relevant page below:
 * [[Client]]
 * [[Server]]
+* [[Server Infrastructure | Infrastructure]]
 * [[Hardware and Network Infrastructure]]
