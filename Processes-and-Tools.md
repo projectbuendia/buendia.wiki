@@ -1,5 +1,6 @@
 The following pages detail the processes and tools for the Buendia development, build, and release cycles.
 
+* [[Continuous Integration | Jenkins]]
 * [[GitHub Usage]]
 * [[Setting Up a Development Server on Linux]]
 * [[Setting Up a Client Development Environment]]
