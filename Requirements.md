@@ -6,7 +6,7 @@ You will need a network that both the tablet and the computer can use to talk to
 
 ## Android Devices
 
-We use [[Sony Xperia Z2 Tablets|http://www.sony.co.uk/electronics/xperia-tablet-z/sgp511-sgp512-sgp52]]. These are an awesome start because they are waterproof and have a great screen, and a reasonably-new version of Android.
+We use [[Sony Xperia Z2|http://www.sony.co.uk/electronics/xperia-tablet-z/sgp511-sgp512-sgp52]] tablets. These are a good start because they are waterproof, have a great screen, and have a reasonably-new version of Android.
 
 To get started or just to try out the software we recommend you at least use a 10" tablet. The Sony mentioned above would be ideal, but you could try another one (e.g. a Nexus 9 or Nexus 10).
 
