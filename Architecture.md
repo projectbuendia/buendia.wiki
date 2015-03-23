@@ -19,7 +19,7 @@ In the database, there is a SQL table for patients, a table for providers (i.e. 
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 ## Buendia Customizations
-The project has intentionally avoided modifying the OpenMRS core code, instead providing the necessary custom functionality by adding the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms in the database, described below.
+The project has intentionally avoided modifying the OpenMRS core code; instead it provides the necessary custom functionality by adding the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms in the database, described below.
 
 ## Custom Forms
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
@@ -31,23 +31,23 @@ To support Buendia, the following custom ODK forms are installed in OpenMRS when
 Note that all of these forms are Ebola-specific, but the use of OpenMRS means that they can be easily replaced with forms that suit other use cases.
 
 # Buendia Server Module
-The Buendia server module (denoted in some places throughout the project as an "omod") can be found in buendia/projectbuendia.openmrs/omod. The module defines [[a REST API|Buendia REST API Spec]], built on top of OpenMRS' existing REST API, that provides a layer of abstraction between OpenMRS and clients. This has a few advantages:
-* The backend could potentially be moved from OpenMRS to another system, maintaining the same or a similar API
-* Using a custom REST API gives us the freedom to perform some handling OpenMRS ordinarily wouldn't, such as custom preprocessing of submitted ODK forms
-* Less sensitivity to OpenMRS updates (the API can remain stable while OpenMRS changes)
+The Buendia server module (denoted in some places throughout the project as an "omod") can be found in buendia/projectbuendia.openmrs/omod. The module defines [[a custom REST API|Buendia REST API Spec]] that provides a layer of abstraction between OpenMRS and clients. Although OpenMRS already has a REST API, we designed a custom REST API for this project with the following motivations:
+* The existing OpenMRS REST API operates on data objects at the level of OpenMRS's data model, whereas we sometimes need to perform several of these smaller operations in a single transaction.  For example, adding a new clinician to the system consists of adding a Person, a PersonName, a User, and a Provider at the OpenMRS level.
+* The backend could potentially be moved from OpenMRS to another system, maintaining the same or a similar API.
+* Using a custom API allows us to work around bugs in OpenMRS and perform additional handling such as custom preprocessing of submitted ODK forms.
+* Using a custom API reduces our sensitivity to OpenMRS updates (the API can remain stable while OpenMRS changes).
 
 # Android Client
-The Buendia Android client is a standard Android app (in the [client](https://github.com/projectbuendia/client) repository) which provides an interface to the Buendia server data. The interface is designed with Ebola treatment centers in mind, so it contains large touch targets, large text, and a limited need to type in information, which is crucial for operating the app while in full protective gear (PPE).
+The Buendia Android client is an Android app (in the [client](https://github.com/projectbuendia/client) repository) that provides a human interface to view and edit patient records. The human interface is designed with Ebola treatment centers in mind, so it contains large touch targets, large text, and a limited need to type in information, which makes the app usable while wearing PPE (personal protective equipment).
 
-The Android client complements the extensibility of the Buendia server by embedding a customized, library version of [ODK](https://opendatakit.org/), which is normally standalone. This gives the client the capability to load ODK forms defined on the OpenMRS server, and with customizations we have made to improve visibility and usability.
-These customizations can continue to be expanded in the future to provide even more functional forms.
+The Android client complements the extensibility of the Buendia server by embedding a customized, library version of [ODK](https://opendatakit.org/), which is normally standalone. This gives the client the capability to load ODK forms defined on the OpenMRS server and display forms with customizations we have made to improve visibility and usability.
 
 See the [[Client Overview]] for more about the Android client.
 
 # Client/Server Model
-Each client defines a server URL as well as username and password to authenticate REST API calls, which must be configured correctly for proper operation.
+For proper operation, the client needs to be configured with a server URL as well as username and password to authenticate REST API calls.
 
-Currently, the server is considered the single source of truth for data, and clients [[periodically sync with the server|Client Sync]] to retrieve data. When, for example, a patient is added on a single client:
+The server is considered the single source of truth for data, and clients [[periodically sync with the server|Client Sync]] to retrieve data. When, for example, a patient is added on a single client:
 * The client makes a REST API call to the patient creation endpoint in the Buendia Server module
 * The server accepts or rejects the new patient
  * If the request was successful, the client updates its local database
