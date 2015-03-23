@@ -4,5 +4,5 @@ The following pages provide advice and information for future extensions of the 
 * [[Extending the Patient Chart|Client-Refactoring#Modularization]]
 * [[Managing Patient Attributes]]
 * [[Meds and Orders Implementation Notes]]
-* [[RFID Location and Tracking Implementation Notes]]
+* [[RFID Patient Identification notes]]
 * [[Full Offline Support]]
