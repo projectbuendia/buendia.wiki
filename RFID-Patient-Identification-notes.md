@@ -1,14 +1,14 @@
 ## RFID?
 
-As well as an inductive charger, the Buendia tablet setup has a RFID reader built into the case that connects to the tablet over bluetooth serial. This RFID module could be used for an additional patient identification method, or for identifying and tracking packages etc for logistics purposes. Some example applications are given in the [Test Application](https://github.com/projectbuendia/hawkeye-android/tree/master/testapp) in the [RFID client/service repo](https://github.com/projectbuendia/hawkeye-android).
+As well as an inductive charger, the Buendia tablet setup has a RFID reader built into the case that connects to the tablet over bluetooth serial. This RFID module could be used for an additional patient identification method, or for identifying and tracking packages, etc. for logistics purposes. Some example applications are given in the [Test Application](https://github.com/projectbuendia/hawkeye-android/tree/master/testapp) in the [RFID client/service repo](https://github.com/projectbuendia/hawkeye-android).
 
 ## Integration
 
 The steps involved in integrating the RFID scanner into the Buendia client app are:
 
-1. Linking the [hawkeye-android repo](https://github.com/projectbuendia/hawkeye-android) into the client app repo as a submodule,
-2. Adding the `:rfidlib` project as a gradle dependency to the client app,
-3. Ensure the [RFID Scanner Service app](https://github.com/projectbuendia/hawkeye-android/tree/master/app) is installed on target devices,
+1. Link the [hawkeye-android repo](https://github.com/projectbuendia/hawkeye-android) into the client app repo as a submodule
+2. Add the `:rfidlib` project as a gradle dependency to the client app
+3. Ensure the [RFID Scanner Service app](https://github.com/projectbuendia/hawkeye-android/tree/master/app) is installed on target devices
 4. Use the [`RfidScanner`](https://github.com/projectbuendia/hawkeye-android/blob/master/rfidlib/src/main/java/org/projectbuendia/rfidscanner/RfidScanner.java) class and actually write the code :wink: 
 
 ## Demo integration
