@@ -2,7 +2,7 @@
 This document contains the Buendia REST API specification. Throughout the document a specific syntax is used to compactly describe a family of possible URLs. This syntax is defined as follows:
 
 | Syntax | Meaning                     |
-| ------ | --------------------------- |
+| ------ | :-------------------------- |
 | {x}    | x is a variable             |
 | [x]    | x is optional               |
 | x,...  | x is a comma-separated list |
@@ -139,7 +139,7 @@ XformResource</a>
 
 # Possible outcomes
 | HTTP Code | Used in situation where
-| --------- | -----------------------
+| :-------- | :----------------------
 | 200 OK | the request was correct and successful
 | 201 Created | a POST request to create a resource was successful
 | 400 Bad Request | the request contained unknown parameters or illegitimate values
