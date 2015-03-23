@@ -1,4 +1,3 @@
-# Summary
 This document gives a high-level overview of the Buendia software architecture and its individual components.
 
 # Overview
