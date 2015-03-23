@@ -39,9 +39,10 @@ The Buendia server module (denoted in some places throughout the project as an "
 # Android Client
 The Buendia Android client is a standard Android app (in the [client](https://github.com/projectbuendia/client) repository) which provides an interface to the Buendia server data. The interface is designed with Ebola treatment centers in mind, so it contains large touch targets, large text, and a limited need to type in information, which is crucial for operating the app while in full protective gear (PPE).
 
-The Android client complements the extensibility of the Buendia server by embedding a customized, library version of [ODK](https://opendatakit.org/), which is normally standalone. This gives the client the capability to load ODK forms defined on the OpenMRS server, and, since we have provided a number of customizations, we were able to provide custom visualizations of ODK components, which can continue to be expanded in the future to provide even more functional forms.
+The Android client complements the extensibility of the Buendia server by embedding a customized, library version of [ODK](https://opendatakit.org/), which is normally standalone. This gives the client the capability to load ODK forms defined on the OpenMRS server, and with customizations we have made to improve visibility and usability.
+These customizations can continue to be expanded in the future to provide even more functional forms.
 
-Additional details about the Android client are available [[here|Client Overview]].
+See the [[Client Overview]] for more about the Android client.
 
 # Client/Server Model
 Each client defines a server URL as well as username and password to authenticate REST API calls, which must be configured correctly for proper operation.
