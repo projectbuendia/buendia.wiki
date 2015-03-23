@@ -2,24 +2,24 @@
 This document gives a high-level overview of the Buendia software architecture and its individual components.
 
 # Overview
-The system is comprised of the following components, described in detail in later sections:
+The system consists of these software components, described in detail in later sections:
 * **OpenMRS Server** - an open-source medical records system running on Tomcat that is designed for extensibility, data uniformity, and ease of data collection
-* **Buendia Server Module** - an OpenMRS module used to provide a custom interface to OpenMRS data
-* **Buendia Android Client** - Android application for recording and viewing patient records; there may be more than one client, but (currently) there should be only one server
+* **Buendia Server Module** - an OpenMRS module used to provide a custom REST interface to OpenMRS data
+* **Buendia Android Client** - Android application for recording and viewing patient records
 
-Clients communicate with the Buendia module via REST API calls. A full specification for client/server communication is available [[here|Buendia REST API Spec]].
+There may be more than one client, but there should be only one server.  Clients communicate with the Buendia module via REST API calls (see the [[Buendia REST API Spec]] for details).
 
 # OpenMRS Server
 ## Overview
-[OpenMRS](http://openmrs.org/) is an open-source medical records system that runs on Tomcat. It is designed to be modular, allowing developers to deploy and manage "modules" which add additional functionality. 
+[OpenMRS](http://openmrs.org/) is an open-source medical records system written in Java. It is designed to be modular, allowing developers to deploy and manage "modules" that add additional functionality. It runs in a Java servlet container (this project uses Tomcat) and stores its data in a relational database (this project uses MySQL).
 
-Medical records in OpenMRS are stored primarily in the form of [ODK](https://opendatakit.org/) forms populated with "concepts." A concept is simply an input field with surrounding metadata that provides context and relates the field to other fields. For example, consider a concept "nosebleed". This concept would have a unique id (UUID), a datatype (likely Boolean), and possible relationships to other concepts (in this case, it might be a specialization of a "bleeding" concept). Concepts are generally taken from standard medical dictionaries, to ensure uniformity of data collection (for example, [MVP/CIEL](https://wiki.openmrs.org/display/docs/Getting+and+Using+the+MVP-CIEL+Concept+Dictionary), which is the basis of the Buendia concept dictionary).
+In the database, there is a SQL table for patients, a table for providers (i.e. clinicians), and so on.  Patient health data of all different types is primarily kept one big table of **observations**.  For example, "the patient's temperature was 37.3 degrees C at 10:00 am today" is stored as an observation with "temperature" as the **concept**, 37.3 as the value, and 10:00 am as the timestamp.  All concepts are numerically coded and generally come from a standard **concept dictionary** (for example, [MVP/CIEL](https://wiki.openmrs.org/display/docs/Getting+and+Using+the+MVP-CIEL+Concept+Dictionary), which is the basis of the Buendia concept dictionary).  In MVP/CIEL, "patient's temperature in degrees Celsius" is represented by the code 5088, which would be consistent across all systems using MVP/CIEL even if "temperature" is displayed in different ways or different languages.  Each concept has a unique id (UUID), a datatype (in this case, numeric), and can have relationships to other concepts (e.g. "nosebleed" might be a specialization of a "bleeding" concept).
 
 ## Rationale for Use in Buendia
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 ## Buendia Customizations
-Unlike other Buendia components, the OpenMRS code was not customized as part of the project. The only customizations provided are the [[server module|Architecture#Buendia-Server-Module]], some new concepts (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms, described below.
+The project has intentionally avoided modifying the OpenMRS core code, instead providing the necessary custom functionality by adding the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms in the database, described below.
 
 ## Custom Forms
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
@@ -28,7 +28,7 @@ To support Buendia, the following custom ODK forms are installed in OpenMRS when
 * Clinical Observation (defines the "encounter form" used when recording observations for a patient)
 * Test Results (defines the [PCR](http://en.wikipedia.org/wiki/Polymerase_chain_reaction) form used when recording test results for an Ebola patient)
 
-Note that all of these forms are Ebola-specific, but the use of OpenMRS means that they can be easily replaced with forms that match other use cases (e.g. Lhasa Fever, MDR-TB).
+Note that all of these forms are Ebola-specific, but the use of OpenMRS means that they can be easily replaced with forms that suit other use cases.
 
 # Buendia Server Module
 The Buendia server module (denoted in some places throughout the project as an "omod") can be found in buendia/projectbuendia.openmrs/omod. The module defines [[a REST API|Buendia REST API Spec]], built on top of OpenMRS' existing REST API, that provides a layer of abstraction between OpenMRS and clients. This has a few advantages:
