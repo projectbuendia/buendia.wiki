@@ -46,7 +46,7 @@ See the [[Client Overview]] for more about the Android client.
 ## Client/Server Model
 For proper operation, the client needs to be configured with a server URL as well as username and password to authenticate REST API calls.
 
-The server is considered the single source of truth for data; clients keep a local copy of the patient data and periodically [[sync their copy with the server's copy|Client Sync]] by querying the server.  The local copy on the client includes all existing patients and observations [Note 1].
+The server is considered the single source of truth for data; clients keep a local copy of the patient data and periodically [[sync their copy with the server's copy|Client Sync]] by querying the server.  The local copy on the client includes all existing patients and observations **[Note 1]**.
 
 Reading or querying data for display in the client UI is always done by querying the client's local copy, not the server.  Thus, all patient attributes and observations are available offline.
 
@@ -78,7 +78,7 @@ All of the following operations require writing data to the server and do not wo
 * Add a user
 * Add a patient
 * Change a patient's location
-* (Editing other patient attributes) [Note 2]
+* (Editing other patient attributes) **[Note 2]**
 * Add observations for a patient
 * Add lab test results for a patient
 
