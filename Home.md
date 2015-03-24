@@ -1,17 +1,13 @@
 Project Buendia is a medical record system designed for relief missions. It was originally created in collaboration with [MSF](http://msf.org/) in response to the [2014 Ebola epidemic in West Africa](http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa). 
 
-If you are a new developer on the project, start [[ here | Getting Started ]].
+The pages in this wiki are for software developers; if you are a new developer on the project, see the [[Getting Started]] instructions.
 
-For an overview of the project's history, goals, and rationale, see our [[Google Drive Folder]].
-
-For UX research and design, see our [[UX folder on Google Drive]].
-
-For maintenance and how-to's, see [[Maintenance and How-To's]].
-
-The remaining documentation on this wiki is targeted for developers on the project.
+Documents for other audiences are maintained outside this wiki:
+* [PM & Development](#): Information for product managers and designers—the project's history, high-level priorities and goals, user research, design artifacts, and reference materials.
+* [Production](#): Information on assembling, configuring, and packing a hardware & software kit to send to the field.
+* [Field Guides](#): Information for field staff—how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 
 ## Contents
-* [[Hardware and Network Infrastructure]]
 * Software
  * [[Architecture]]
  * [[Client]]
