@@ -2,9 +2,9 @@ This document gives a high-level overview of the Buendia software architecture a
 
 ## Overview
 The system consists of these software components, described in detail in later sections:
-* **OpenMRS Server** - an open-source medical records system that is designed for extensibility, data uniformity, and ease of data collection
-* **Buendia Server Module** - an OpenMRS module used to provide a custom REST interface to OpenMRS data
-* **Buendia Android Client** - Android application for recording and viewing patient records
+* **OpenMRS Server**: an open-source medical records system that is designed for extensibility, data uniformity, and ease of data collection
+* **Buendia Server Module**: an OpenMRS module used to provide a custom REST interface to OpenMRS data
+* **Buendia Android Client**: Android application for recording and viewing patient records
 
 There may be more than one client, but there should be only one server.  Clients communicate with the Buendia module via REST API calls (see the [[Buendia REST API Spec]] for details).
 
@@ -22,10 +22,10 @@ The project has intentionally avoided modifying the OpenMRS core code; instead t
 
 ### Custom Forms
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
-* Chart Display Order (defines the set and order of concepts to display in the patient's chart)
-* Chart Top Section (defines the set of "vitals" displayed for a patient in the patient's chart)
-* Clinical Observation (defines the "encounter form" used when recording observations for a patient)
-* Test Results (defines the form used for recording Ebola [PCR](http://en.wikipedia.org/wiki/Polymerase_chain_reaction) test results for a patient)
+* **Chart Display Order**: defines the set of concepts to display, and their display order, in the patient's chart
+* **Chart Top Section**: defines the set of "vitals" displayed for a patient in the patient's chart
+* **Clinical Observation**: defines the "encounter form" used when recording observations for a patient
+* **Test Results**: defines the form used for recording Ebola [PCR](http://en.wikipedia.org/wiki/Polymerase_chain_reaction) test results for a patient
 
 Note that all of these forms are Ebola-specific, but the use of OpenMRS means that they can be easily replaced with forms that suit other use cases.
 
