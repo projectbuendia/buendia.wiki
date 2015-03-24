@@ -3,7 +3,7 @@ Project Buendia is a medical record system designed for relief missions. It was 
 The pages in this wiki are for software developers; if you are a new developer on the project, see the [[Getting Started]] instructions.
 
 Documents for other audiences are maintained outside this wiki:
-* [PM & Development](#): Information for product managers and designers—the project's history, high-level priorities and goals, user research, design artifacts, and reference materials.
+* [Product Management and Design](#): Information for product managers and designers—the project's history, high-level priorities and goals, user research, design artifacts, and reference materials.
 * [Production](#): Information on assembling, configuring, and packing a hardware & software kit to send to the field.
 * [Field Guides](#): Information for field staff—how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 
