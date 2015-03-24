@@ -18,7 +18,7 @@ In the database, there is a SQL table for patients, a table for providers (i.e. 
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 ### Buendia Customizations
-The project has intentionally avoided modifying the OpenMRS core code; instead it provides the necessary custom functionality by adding the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (that have mostly been added back to the standard concept dictionaries), and some custom ODK forms in the database, described below.
+The project has intentionally avoided modifying the OpenMRS core code; instead the necessary custom functionality is provided by the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (many of which have been incorporated back into the standard MVP/CIEL dictionary), and some custom ODK forms in the database, described below.
 
 ### Custom Forms
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
