@@ -81,18 +81,11 @@ You can also get dfu-util from Openmoko Flasher: http://wiki.openmoko.org/wiki/M
   2. If this fails with "Error: Could not symlink bin/gtar /usr/local/bin is not writable." then do `sudo chown -R $USER:admin /usr/local`
 
 ### Trying it out on a computer (Windows)
-If you are installing just to try this out, and you are on an existing Mac with no OpenMRS, then you can do the following.
-
-`TODO`
+See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1A6T0szbydLS2IeA0qD8LjvOq4U4MGBN1UzZ-Xsgs3cs/edit]].
 
 ### Trying it out on a computer (Mac)
-If you are installing just to try this out, and you are on an existing Mac with no OpenMRS, then you can do the following.
+See the document [[Setting up a server: Mac|https://docs.google.com/document/d/1ji0Z4vImxsuiSjJ8EswVjKW02ZEDXwl_i8nAvRDExJo/edit]].
 
-Install a [[standalone OpenMRS instance using the OpenMRS instructions|https://wiki.openmrs.org/display/docs/OpenMRS+Standalone]]. This will put standalone tomcat and MySQL on your computer.
-
-Get the latest database dump from (`TODO where?`).
-
-`TODO`
 
 ### Adding Project Buendia compatibility to an existing OpenMRS installation
 
