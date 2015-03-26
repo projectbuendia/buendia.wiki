@@ -64,9 +64,11 @@ The source code doesn’t clarify much. So what about the [data model](https://g
 
 ### Pondering the decision on names
 So realistically given the OpenMRS data model there seem to be 3 options:
-    1. Anything we want to use our own name for, and it to the synonyms, and set the “Preferred name” boolean flag on it. This is obvious as it seems to match the OpenMRS design best. However, it makes merging in the MVP-CIEL dictionary harder.
-    2. Add our own custom locale, eg en_buendia, and munge the locale for lookups, giving us easy dictionary editing. It makes dictionary merging easy, but we will have to write our own custom strings for everything.
-    3. Go the route the original Xforms module, and OpenMRS HTML forms module went, and store labels in a completely separate place.
+
+ 1. Anything we want to use our own name for, and it to the synonyms, and set the “Preferred name” boolean flag on it. This is obvious as it seems to match the OpenMRS design best. However, it makes merging in the MVP-CIEL dictionary harder.
+ 2. Add our own custom locale, eg en_buendia, and munge the locale for lookups, giving us easy dictionary editing. It makes dictionary merging easy, but we will have to write our own custom strings for everything.
+ 3. Go the route the original Xforms module, and OpenMRS HTML forms module went, and store labels in a completely separate place.
+
 Storing in the client might seem natural, and is normally the right decision. But since the xform sends a label through, we need it server side. We also need it server side for user editability.
 Storing in the form text table is wrong as there is no ability to localize.
 
