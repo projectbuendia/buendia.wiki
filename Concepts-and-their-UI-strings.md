@@ -1,4 +1,3 @@
-# Concepts: Names and UI display
 In Buendia there is a need to display strings for medical concepts like "Temperature in degrees Celsius" in the UI. OpenMRS has a good database schema design for doing this, but it can be confusing and it isn’t perfect. The aim of this document is:
  * to give some technical background into the domain
  * explain some of the issues encountered in this area
