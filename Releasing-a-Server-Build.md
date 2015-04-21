@@ -1,6 +1,6 @@
-# Purpose
-
 This is the procedure to follow when managing a Buendia server release.
+
+## Prerequisites
 
 First make sure you have the [[git flow extension|http://danielkummer.github.io/git-flow-cheatsheet/]] installed. On a Mac, `brew install git-flow`, or on Linux, `apt-get install git-flow`.
 
@@ -22,7 +22,7 @@ You'll be asked a few questions.  You only need to type "dev" for next release d
   Version tag prefix? [] v  # <-- type "v"
 ```
 
-# Starting a release branch
+## Starting a release branch
 
 When it's time to freeze new feature development, start a release branch for work focused on stability and bugfixes:
 ```
@@ -35,7 +35,7 @@ Replace N.N.N with the release number.  Release numbers generally consist of two
 
 At this point, new feature development can continue on the `dev` branch, and the release branch can have a "bugfixes only" policy.
 
-# Declaring the release
+## Declaring the release
 
 When you are sufficiently satisfied with the stability and quality of the tip of the release branch, it's time to declare the release, which consists of merging to both master and dev and tagging a commit.  This command does all of that:
 ```
