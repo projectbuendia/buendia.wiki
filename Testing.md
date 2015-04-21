@@ -1,3 +1,6 @@
+
+* [[Continuous Integration | Jenkins]]
+
 The pages below describe the testing strategies for individual components of Buendia.
 
 * [[Client Testing Strategy]]
