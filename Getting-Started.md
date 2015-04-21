@@ -4,6 +4,10 @@ Buendia is split up into multiple disparate, modular components, and the develop
 
 When you're ready to jump into development, you can read more about our processes and toolset [[here | Processes and Tools]].
 
+
+* [[Setting Up a Development Server on Linux]]
+* [[Setting Up a Client Development Environment]]
+
 If you need more information on an individual component, see the relevant page below:
 * [[Client]]
 * [[Server]]
