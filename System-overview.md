@@ -1,7 +1,4 @@
-This document gives a high-level overview of the Buendia software architecture and its individual components.
-
-## Overview
-The system consists of these software components, described in detail in later sections:
+The Buendia application software consists of these components, described in detail in later sections:
 * **OpenMRS server**: an open-source medical records system that is designed for extensibility, data uniformity, and ease of data collection
   * [[Buendia and the OpenMRS data model]]
   * [[Concepts and their UI strings]]
