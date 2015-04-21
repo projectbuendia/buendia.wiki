@@ -8,9 +8,10 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
  * [[Server Platform]] (software configuration and update)
 * Development procedures and plans
  * [[Getting Started]] (instructions for new developers)
+ * [[Testing]]
+ * [[Releases]]
  * [[Processes and Tools]]
  * [[Future Extensions]]
- * [[Testing Strategy]]
  * [[Areas of Concern]]
 * Build and Deployment
  * [[Equipment List]]
