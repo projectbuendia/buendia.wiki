@@ -1,8 +1,6 @@
-# Overview
-
 This page describes how to manage an Android Client release. If you're managing a release, you must be a GitHub owner. You should also be very familiar with our development environment; if not, you might want to start [[here|Getting Started]].
 
-# Preparation
+## Prerequisites
 
 First make sure you have the [[git flow extension|http://danielkummer.github.io/git-flow-cheatsheet/]] installed.  On a Mac, `brew install git-flow`, or on Linux, `apt-get install git-flow`.
 
@@ -24,7 +22,7 @@ You'll be asked a few questions.  You only need to type "dev" for next release d
   Version tag prefix? [] v  # <-- type "v"
 ```
 
-# Starting a release branch
+## Starting a release branch
 
 When it's time to freeze new feature development, start a release branch for work focused on stability and bugfixes:
 ```
@@ -37,7 +35,7 @@ Replace N.N.N with the release number. Release numbers generally consist of two 
 
 At this point, new feature development can continue on the `dev` branch, and the release branch can have a "bugfixes only" policy.  Try to wait until the codebase is feature-complete before opening a release branch; doing lots of development on a release branch results in lots of work to merge those changes back into `dev` later.
 
-# Declaring the release
+## Declaring the release
 
 When you are sufficiently satisfied with the stability and quality of the tip of the release branch, it's time to declare the release, which consists of merging to both master and dev and tagging a commit.  This command does all of that:
 ```
@@ -53,11 +51,11 @@ The new release will appear in [[the list of releases on GitHub|https://github.c
 
 The Jenkins job "client-master" will then detect that a new commit has been pushed to the master branch, perform a build, and publish the resulting new .apk file at http://packages.projectbuendia.org:9001/ and http://packages.projectbuendia.org:1337/, all using the version number you specified in the tag.  (http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates; http://packages.projectbuendia.org:1337/ is a human-friendly download page for developers.)
 
-# Building the release APK
+## Building the release APK
 
 Your push to master (the `git push` command above) will be automatically detected by Jenkins.  Jenkins will then build the `client-master` job and publish the resulting .apk file at http://packages.projectbuendia.org:9001/ and http://packages.projectbuendia.org:1337/, all using the version number you specified in the tag.  http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates, whereas http://packages.projectbuendia.org:1337/ is a human-friendly download page for the app.  This APK will _not_ be signed.
 
-# Creating a signed release APK
+## Creating a signed release APK
 
 To create a signed release APK, you'll first need access to our signing key. Clone the [[release repository|https://github.com/projectbuendia/release]] into a sibling directory of your `client` repository:
 ```
@@ -74,7 +72,3 @@ Then build the release binary from command line:
 You will be prompted `Please enter key passphrase:`.  Only project owners have access to this passphrase.
 
 When the build finishes, it will create a release binary at app/build/outputs/apk/app-release.apk.
-
-# Notifying the team
-
-There's no official notification process for when a release is complete.
