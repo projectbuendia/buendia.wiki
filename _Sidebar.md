@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Architecture]]
+[[System Overview]]
 
 [[Client]]
 
