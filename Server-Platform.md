@@ -2,7 +2,7 @@ The server application runs on a platform built on Debian Linux, with some conve
 
 ## Sites and device types
 
-The project may be deployed at many sites.  A site is a single facility, such as an Ebola Management Center.  From a software architecture perspective, a site corresponds to a single patient database shared among all clients and servers, in which each patient has a unique ID.  Each site is assigned its own unique identifier (e.g. "msf-mg" for the MSF center in Magburaka).
+The project may be deployed at many sites.  A site is a single facility, such as an Ebola Management Center.  From a software perspective, a site corresponds to a single patient database shared among all devices, in which each patient has a unique ID.  Each site is assigned its own unique identifier (e.g. "msf-mg" for the MSF center in Magburaka).
 
 Each site has one **package server**, which is the repository for software packages and provides the packages to all other devices at the site.  The current system has just two types of devices:
 
