@@ -2,6 +2,8 @@
 
 [[System Overview]]
 
-[[Client]]
+[[Client Application]]
 
-[[Server]]
+[[Server Application]]
+
+[[Server Platform]]
