@@ -5,9 +5,9 @@ This page is the main starting point for all project documentation.
 Documentation for software developers is all on pages in this GitHub wiki.  If you are a new developer on the project, see the [[Getting Started]] instructions.
 
 Documents for other audiences are maintained outside this wiki:
-* [Product Management and Design](#) — Information for product managers and designers: the project's history, priorities, goals, user research, design artifacts, and reference materials.
-* [Production](#) — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
-* [Field Guides](#) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
+* [Product Management and Design](https://drive.google.com/open?id=0B3dUvO2IioA9fl9iTmx0NXVmRE1lV2xOZWlfRjBwblFxSWlXU3NMRnF5YUQ5T2pfSVNIVHc&authuser=0) — Information for product managers and designers: the project's history, priorities, goals, user research, design artifacts, and reference materials.
+* [Production](https://drive.google.com/open?id=0B3dUvO2IioA9fkU3UmYtb3JrZWFtTV8tV24yYTI5NUpLUmNUenZJNWpLSDBlV01KWUNxcmc&authuser=0) (work in progress) — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
+* [Field Guides](https://drive.google.com/open?id=0B3dUvO2IioA9fno4TUN2TGJuTGJnWU1lOEpkT0RCTkJid3REeEF4SWl4TU5oZG9BZXFiY1k&authuser=0) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 
 ## Contents
 * Software
