@@ -11,7 +11,7 @@ Documents for other audiences are maintained outside this wiki:
 
 ## Contents
 * Software
- * [[Architecture]]
+ * [[System overview]]
  * [[Client]]
  * [[Server]]
  * [[Infrastructure]]
