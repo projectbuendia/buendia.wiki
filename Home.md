@@ -12,9 +12,9 @@ Documents for other audiences are maintained outside this wiki:
 ## Contents
 * Software
  * [[System Overview]]
- * [[Client]]
- * [[Server]]
- * [[Infrastructure]]
+ * [[Client Application]]
+ * [[Server Application]]
+ * [[Server Platform]] (software configuration and update)
  * [[Processes and Tools]]
  * [[Future Extensions]]
  * [[Testing Strategy]]
