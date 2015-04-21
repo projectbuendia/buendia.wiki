@@ -12,8 +12,8 @@ Documents for other audiences are maintained outside this wiki:
 ## Contents
 * Software
  * [[System Overview]]
- * [[Client Application]]
- * [[Server Application]]
+ * [[Client Application]] (user-facing Android app)
+ * [[Server Application]] (OpenMRS database and API)
  * [[Server Platform]] (software configuration and update)
  * [[Processes and Tools]]
  * [[Future Extensions]]
