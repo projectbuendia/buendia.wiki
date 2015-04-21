@@ -11,7 +11,7 @@ This page will walk you through setting up your Android development environment.
 * Git
   * Clone the client repository: `git clone --recursive https://github.com/projectbuendia/client`
 
-# Setting up Android Studio
+## Setting up Android Studio
 
 1. Launch Android Studio and click "Open an existing Android Studio project".
 2. Navigate to the root directory of your `client` repo and click "Open".
