@@ -1,32 +1,32 @@
 This page will walk you through setting up your Android development environment. For details about how the app is designed, see [[Client]].
 
-# Prerequisites
+## Prerequisites
 
-* Android SDK GC
+* Android SDK
   * Visit https://developer.android.com/sdk/installing/index.html?pkg=tools and follow the steps to install the Android SDK.
   * Add the Android SDK tools directory to your $PATH.
 * Android Studio
   * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio.
 * JDK 7 
-* Git - Clone the Android Client git repository at https://github.com/ProjectBuendia/client.
+* Git
+  * Clone the client repository: `git clone --recursive https://github.com/projectbuendia/client`
 
 # Setting up Android Studio
 
-1. Launch Android Studio and click "Open existing Android Project".
-2. Navigate to the root directory of your git repo and click "Open". If this is your first time using Android Studio, you'll need to specify the path to the Android SDK. 
-3. Choose your Android SDK folder. If this is your first time using Android Studio, you'll need to specify the path to JDK 7. On Mac, this might be `/Library/Java/JavaVirtualMachines/jdk1.7.0_<xx>.jdk/Contents/Home`, where `xx` is the minor JDK version number.
-4. Use Android SDK Manager to install all required SDKs:
-  1. Open Android SDK Manager by navigating to the “Help” menu, typing “SDK Manager” into the search box and launching the SDK Manager from the search results.
-  2. Select the following from under the Extras node:
+1. Launch Android Studio and click "Open an existing Android Studio project".
+2. Navigate to the root directory of your `client` repo and click "Open".
+3. If this is your first time using Android Studio, you'll need to specify the path to the Android SDK.  You'll also need to specify the path to JDK 7. On Mac, this might be `/Library/Java/JavaVirtualMachines/jdk1.7.0_<xx>.jdk/Contents/Home`, where `xx` is the minor JDK version number.
+4. Use Android SDK Manager to install all the required SDKs:
+  1. Go to Tools > Android > SDK Manager.
+  2. Under Extras, select:
     * Android Support Repository
     * Android Support Library
-    * Google Play services
     * Google Repository
-  3. Click "Install x packages…"
+  3. Click the "Install packages..." button.
   4. Select "Android SDK License" on the left, select "Accept License", and click "Install".
   5. Wait for installation to complete and close any pending dialogs.
 
-# Hardware
+## Hardware
 
 In the field, we use [Sony Xperia Z2](http://www.sonymobile.com/gb/products/tablets/xperia-z2-tablet/) tablets. These are a good choice because they are waterproof, have a great screen, and have a reasonably-new version of Android.
 
