@@ -10,11 +10,12 @@ Documents for other audiences are maintained outside this wiki:
 * [Field Guides](https://drive.google.com/open?id=0B3dUvO2IioA9fno4TUN2TGJuTGJnWU1lOEpkT0RCTkJid3REeEF4SWl4TU5oZG9BZXFiY1k&authuser=0) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 
 ## Contents
-* Software
+* About the software
  * [[System Overview]]
  * [[Client Application]] (user-facing Android app)
  * [[Server Application]] (OpenMRS database and API)
  * [[Server Platform]] (software configuration and update)
+* Development procedures and plans
  * [[Processes and Tools]]
  * [[Future Extensions]]
  * [[Testing Strategy]]
