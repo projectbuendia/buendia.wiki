@@ -7,7 +7,7 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
  * [[Server Application]] (OpenMRS database and API)
  * [[Server Platform]] (software configuration and update)
 * Development procedures and plans
- *   If you are a new developer on the project, see the [[Getting Started]] instructions.
+ * [[Getting Started]] (instructions for new developers)
  * [[Processes and Tools]]
  * [[Future Extensions]]
  * [[Testing Strategy]]
