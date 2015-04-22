@@ -1,4 +1,4 @@
-This page will walk you through setting up your Android development environment. For details about how the app is designed, see [[Client]].
+This page will walk you through setting up your Android development environment. For details about how the app is designed, see [[Client Application]].
 
 ## Prerequisites
 
