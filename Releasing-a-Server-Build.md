@@ -51,4 +51,4 @@ Finally, use this command to publish the new release on GitHub:
 ```
 The Jenkins job "server-master" will then detect that a new commit has been pushed to the master branch, perform a build, and publish the resulting packages at packages.projectbuendia.org:9001, all using the version number you specified.  You can see the list of published release packages at http://packages.projectbuendia.org:9001/.
 
-If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `client-master` job in the Jenkins web UI (click "Build Now").
+If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `server-master` job in the Jenkins web UI (click "Build Now").
