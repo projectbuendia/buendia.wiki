@@ -3,7 +3,7 @@ If you just want to try the system out, you will need:
   - a computer to use as a server (any Windows, Mac or Unix computer)
   - a wifi network that both the tablet and computer can join
 
-## Android devices
+## Android tablet
 
 We use [[Sony Xperia Z2|http://www.sony.co.uk/electronics/xperia-tablet-z/sgp511-sgp512-sgp52]] tablets. These are a good start because they are water-resistant, have a great screen, and come with a reasonably-new version of Android.
 
@@ -21,7 +21,7 @@ We haven't designed for or tested with other devices. If you choose to use other
 * Is the tablet comfortable to hold in full PPE?
 * Does it have the required battery life in your required environmental conditions? You should test this.
 
-# Server
+## Server
 
 The server is the computer where your medical records will be stored. It doesn't have to be very powerful, but it must be at least capable of running:
 * [[OpenMRS|http://openmrs.org/about/faq/]], which means you will need:
