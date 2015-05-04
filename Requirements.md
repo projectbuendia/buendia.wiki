@@ -1,12 +1,11 @@
-# Summary: trying it out
+If you just want to try the system out, you will need:
+  - an Android tablet to use as a client (ideally a Sony Xperia Z2 tablet)
+  - a computer to use as a server (any Windows, Mac or Unix computer)
+  - a wifi network that both the tablet and computer can join
 
-Just to try the system out you will need an android tablet to use as a client, ideally a Sony Xperia Z2 tablet.
-You will need a computer to use as a server, any Windows, Mac or Unix computer.
-You will need a network that both the tablet and the computer can use to talk to each other.
+## Android devices
 
-## Android Devices
-
-We use [[Sony Xperia Z2|http://www.sony.co.uk/electronics/xperia-tablet-z/sgp511-sgp512-sgp52]] tablets. These are a good start because they are waterproof, have a great screen, and have a reasonably-new version of Android.
+We use [[Sony Xperia Z2|http://www.sony.co.uk/electronics/xperia-tablet-z/sgp511-sgp512-sgp52]] tablets. These are a good start because they are water-resistant, have a great screen, and come with a reasonably-new version of Android.
 
 To get started or just to try out the software we recommend you at least use a 10" tablet. The Sony mentioned above would be ideal, but you could try another one (e.g. a Nexus 9 or Nexus 10).
 
@@ -16,7 +15,7 @@ We also use custom wireless charging docs for the tablets in the cases.
 
 We haven't designed for or tested with other devices. If you choose to use other devices, you should make sure you have considered the following:
 * The software is designed to work at 1920 x 1200 resolution. Does your device support this?
-* The software is locked in portrait orientation, as this was found to be easier to use in PPE
+* The software is locked in portrait orientation, as this was found to be easier to use in PPE.
 * How are you going to disinfect the device between patients? You should test robustness.
 * How are you going to charge the tablet without introducing an infection route?
 * Is the tablet comfortable to hold in full PPE?
@@ -43,4 +42,4 @@ In the field you also will need to make sure that
 
 For the server we use an [[Intel Edison|http://www.intel.com/content/www/us/en/do-it-yourself/edison.html]] board in a custom case with some extra custom circuit boards. This gives it excellent robustness and battery life. It also allows some extra networking functionality. Because they are so small and cheap it is easy to have spares in the event of failure. 
 
-We use a debian installation, and package everything as standard debian packages, so it is easy to upgrade and backup using standard tools.
+We use a Debian Linux installation, and package everything as standard Debian Linux packages, so it is easy to upgrade and backup using standard tools.
