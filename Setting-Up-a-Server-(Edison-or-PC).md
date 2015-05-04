@@ -64,15 +64,25 @@ You can also get dfu-util from Openmoko Flasher: http://wiki.openmoko.org/wiki/M
 
     c. `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
 
-#### Test the installation
-  
+#### Final configuration steps
+
   1. First check you can ping the edison: `ping 192.168.2.15`
 
   2. See if you can ssh to it, using the root password you just entered `ssh root@192.168.2.15`
 
-  3. The machine should be serving using the wifi network and password in the `buendia-networking` package (not what you used on the command line). Connect to the same Wi-Fi network using a computer. By default this will be the "buendia" network.
+  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `70-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
+```
+    NETWORKING_PASSWORD=wifipasswordgoeshere
+    SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
+```
 
-  4. In a web browser on you computer go to `192.168.2.15:9000/openmrs`. You should see the OpenMRS login page
+  4. Get the latest client .apk file and copy it to the Edison so that it's available for easy installation on tablets: `scp client-x.y.apk root@192.168.2.15:/usr/share/buendia/packages`
+
+#### Test the installation
+  
+  1. The machine should be serving using the wifi network and password in the `buendia-networking` package (not what you used on the command line). Connect to the same Wi-Fi network using a computer. By default this will be the "buendia" network.
+
+  2. In a web browser on you computer go to `http://server:9000/openmrs`. You should see the OpenMRS login page.
 
 #### Troubleshooting
 
