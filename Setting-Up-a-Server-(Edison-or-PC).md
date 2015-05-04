@@ -56,19 +56,22 @@ You can also get dfu-util from Openmoko Flasher: http://wiki.openmoko.org/wiki/M
     b. `git clone https://github.com/projectbuendia/buendia.git`
 
     c. `cd devices/server`
-  4. Flash the edison
 
-    a. Connect the edison with two USB cables (make sure they are data cables, not just charging
+  4. Flash the Edison
+
+    a. Connect the Edison with two USB cables (make sure they are data cables, not just charging
 
     b. Connect the console in a new shell window so you can see what it going on `screen /dev/cu.usbserial* 115200` (the filename may start with `cu.` or `tty.` and will end in a serial number). Try the cu one before the tty one.
 
-    c. `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
+    c. In your terminal window, type `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
+
+    d. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
 #### Final configuration steps
 
-  1. First check you can ping the edison: `ping 192.168.2.15`
+  1. First check that you can ping the Edison: `ping 192.168.2.15`
 
-  2. See if you can ssh to it, using the root password you just entered `ssh root@192.168.2.15`
+  2. See if you can ssh to it, using the root password you just entered: `ssh root@192.168.2.15`
 
   3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `70-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
 ```
