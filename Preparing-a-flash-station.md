@@ -24,7 +24,7 @@ or you can get it using Homebrew with the following steps:
 
     c. Open Network preferences on the Mac.
 
-    d. In the list of devices, find the new device with a yellow status dot (usually named "Multifunction Gadget").  Next to "Configure IPv4" select "Manually" and then next to "IP Address" type`192.168.2.2`. You should then see the status dot turn green.
+    d. In the list of devices, find the new device with a yellow status dot (usually named "Multifunction Gadget").  Next to "Configure IPv4" select "Manually" and then next to "IP Address" type `192.168.2.2`.  Click "Apply".  You should then see the status dot turn green.
 
 ## Setting up a Debian Linux machine as a flash station
 
