@@ -1,4 +1,4 @@
-Follow these instructions to set up a Mac or Debian Linux computer as a "flash station" that can "flash" the Buendia software onto an Intel Edison, turning the Edison into a functioning Buendia server.  The flash station automates this process for you so that you only need to issue one command and -- about 45 minutes later -- everything will be installed and configured on the Edison.
+Follow these instructions to set up a Mac or Debian Linux computer as a "flash station" that can "flash" the Buendia software onto an Intel Edison, turning the Edison into a functioning Buendia server.  The flash station automates this process so that you only need to issue one command and — about 45 minutes later — everything will be installed and configured on the Edison.
 
 ## Setting up a Mac as a flash station
 
