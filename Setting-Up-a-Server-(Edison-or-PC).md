@@ -27,11 +27,20 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 1. Connect the Edison with two USB cables (make sure they are data cables, not just charging cables).
 
-2. In a new shell window, connect to the console so you can see what is going on with the command `screen /dev/tty.usbserial* 115200` (Mac) or `screen /dev/ttyUSB* 115200` (Linux).
+2. In a new shell window, connect to the console so you can see what is going on:
 
-3. Open another terminal window.  Clone the Buendia repository with `git clone http://github.com/projectbuendia/buendia` then `cd devices/server`
+```
+screen /dev/tty.usbserial* 115200`   # on Mac
+screen /dev/ttyUSB* 115200`          # on Linux
+```
 
-4. In your terminal window, type `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
+3. Open another terminal window.  Clone the Buendia repository:
+```
+git clone http://github.com/projectbuendia/buendia
+cd devices/server
+```
+
+4. Start the flash script by typing `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
 
 5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
