@@ -12,13 +12,14 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   screen /dev/ttyUSB* 115200          # on Linux
   ```
 
-3. Open another terminal window.  Clone the Buendia repository:
+3. Open another terminal window.  Clone the Buendia repository and check out the master branch:
   ```
   git clone http://github.com/projectbuendia/buendia
-  cd devices/server
+  cd buendia
+  git checkout master
   ```
 
-4. Start the flash script by typing `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
+4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet} {site ID}. Eg devices/server/setup password GoogleGuest msf-mg`
 
 5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
