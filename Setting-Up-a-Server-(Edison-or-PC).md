@@ -21,65 +21,37 @@ After setting up the server it all of the following will have been added.
 
 Below are instructions for 4 situations you might be in, whether you are doing a field deployment, or just trying it out.
 
-### Standard clean field deployment (Mac onto Edison)
-If you are using our standard Edison boards, or a Debian Unix based system you can install all of these using package manager.
+### Standard clean field deployment
 
-You can also get dfu-util from Openmoko Flasher: http://wiki.openmoko.org/wiki/Mac_OS_X#Graphical_Flashing_with_Openmoko_Flasher
+First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/Preparing-a-flash-station).  Then:
 
-  1. Make sure your mac is up to date. You will need the latest Xcode and homebrew to get dfu-util, used for flashing the edison over USB
+1. Connect the Edison with two USB cables (make sure they are data cables, not just charging cables).
 
-    a. Install latest Xcode from Apple
+2. In a new shell window, connect to the console so you can see what is going on with the command `screen /dev/tty.usbserial* 115200` (Mac) or `screen /dev/ttyUSB* 115200` (Linux).
 
-    b. Follow the instructions at the bottom of this page for getting homebrew:  <https://communities.intel.com/docs/DOC-23193>
+3. Open another terminal window.  Clone the Buendia repository with `git clone http://github.com/projectbuendia/buendia`
 
-    c. type/run: ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+4. In your terminal window, type `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
 
-    d. brew doctor (to check installation, then fix any errors)
-
-    e. type/run: brew install dfu-util coreutils gnu-getopt gnu-tar
-
-  2. Install HoRNDIS to allow ethernet over USB to your Edison as described here: <https://software.intel.com/en-us/forums/topic/534437>
-
-    a. Download HoRNDIS from <http://joshuawise.com/horndis#available_versions>
-
-    b. Install the package file you just downloaded
-
-    c. Connect your Edison using a data USB cable (plugging and unplugging made my Mac reboot once. This may not be necessary, but got my system working :-( ) 
-
-    d. Open Network preferences on the Mac
-
-    e. Find the device with the yellow dot (in my case it said Edison 3) and set it to DHCP with Manual IP and choose `192.168.2.2`. You should then see the status dot turn green.
-  3. Get the latest project buendia server scripts from github
-
-    a. you don't need to get everything, but it doesn't hurt. Strictly speaking you only need the `devices/server` directory
-
-    b. `git clone https://github.com/projectbuendia/buendia.git`
-
-    c. `cd devices/server`
-
-  4. Flash the Edison
-
-    a. Connect the Edison with two USB cables (make sure they are data cables, not just charging
-
-    b. Connect the console in a new shell window so you can see what it going on `screen /dev/cu.usbserial* 115200` (the filename may start with `cu.` or `tty.` and will end in a serial number). Try the cu one before the tty one.
-
-    c. In your terminal window, type `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
-
-    d. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
+5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
 #### Final configuration steps
 
   1. First check that you can ping the Edison: `ping 192.168.2.15`
 
-  2. See if you can ssh to it, using the root password you just entered: `ssh root@192.168.2.15`
+  2. See if you can ssh to it, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
 
-  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `70-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
+  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
 ```
     NETWORKING_PASSWORD=wifipasswordgoeshere
     SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
 ```
 
-  4. Get the latest client .apk file and copy it to the Edison so that it's available for easy installation on tablets: `scp client-x.y.apk root@192.168.2.15:/usr/share/buendia/packages`
+  4. If you did step 3, run the command `buendia-reconfigure` to apply your password changes.
+
+  5. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
+
+```scp -P 9022 client-0.4.apk root@server:/usr/share/buendia/packages/buendia-client-0.4.apk`
 
 #### Test the installation
   
