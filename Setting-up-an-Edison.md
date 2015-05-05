@@ -27,23 +27,25 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
   1. First check that you can ping the Edison: `ping 192.168.2.15`
 
-  2. See if you can ssh to it, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
+  2. In a web browser on your computer, go to `http://server/`.  You should see a dashboard page.  Under System Maintenance, click "Server clock" and then "Set the server clock".
 
-  3. If you need to set the wifi SSID/password (for wifi at the deployment site) or OpenMRS password, do this now by adding a text file in `/usr/share/buendia/site` with a higher number than any of the existing files (e.g. `60-passwords`) and put any or all of these lines in the file, filling in your desired values:
+  3. See if you can ssh to your Edison, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
+
+  4. If you need to set the wifi SSID or password (for wifi at the deployment site) or the OpenMRS password, do this now by adding a text file in `/usr/share/buendia/site` with a higher number than any of the existing files (e.g. `60-passwords`) and put any or all of these lines in the file, filling in your desired values:
     ```
     NETWORKING_SSID=wifissidgoeshere
     NETWORKING_PASSWORD=wifipasswordgoeshere
     SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
     ```
 
-  4. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
+  5. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
 
     ```
     scp -P 9022 buendia-client-master-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk
     ```
     Note it is important that the file have a name in the form `buendia-client-x.y.z.apk` where `x.y.z` is a version number.
 
-  5. Reboot the Edison:
+  6. Reboot the Edison:
     ```
     ssh -p 9022 root@192.168.2.15 reboot
     ```
