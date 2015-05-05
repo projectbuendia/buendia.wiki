@@ -29,16 +29,16 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 2. In a new shell window, connect to the console so you can see what is going on:
 
-```
-screen /dev/tty.usbserial* 115200`   # on Mac
-screen /dev/ttyUSB* 115200`          # on Linux
-```
+  ```
+  screen /dev/tty.usbserial* 115200`   # on Mac, or
+  screen /dev/ttyUSB* 115200`          # on Linux
+  ```
 
 3. Open another terminal window.  Clone the Buendia repository:
-```
-git clone http://github.com/projectbuendia/buendia
-cd devices/server
-```
+  ```
+  git clone http://github.com/projectbuendia/buendia
+  cd devices/server
+  ```
 
 4. Start the flash script by typing `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
 
