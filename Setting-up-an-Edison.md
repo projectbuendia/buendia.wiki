@@ -3,9 +3,9 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 ## Flash the Edison
 
-1. Connect the Edison with two USB cables (make sure they are data cables, not just charging cables).
+1. Connect the Edison to your flash station with two USB cables (make sure they are data cables, not just charging cables).
 
-2. In a new shell window, connect to the console so you can see what is going on:
+2. In a new terminal window on your flash station, connect to the console so you can see what is going on:
 
   ```
   screen /dev/tty.usbserial* 115200   # on Mac, or
