@@ -8,8 +8,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 2. In a new shell window, connect to the console so you can see what is going on:
 
   ```
-  screen /dev/tty.usbserial* 115200`   # on Mac, or
-  screen /dev/ttyUSB* 115200`          # on Linux
+  screen /dev/tty.usbserial* 115200   # on Mac, or
+  screen /dev/ttyUSB* 115200          # on Linux
   ```
 
 3. Open another terminal window.  Clone the Buendia repository:
