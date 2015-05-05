@@ -28,19 +28,19 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
   2. See if you can ssh to it, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
 
-  3. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
-
-    ```
-    scp -P 9022 client-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk
-    ```
-
-  4. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
+  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in `/usr/share/buendia/site` with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
     ```
     NETWORKING_PASSWORD=wifipasswordgoeshere
     SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
     ```
 
-  5. If you did step 4, reboot the Edison:
+  4. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
+
+    ```
+    scp -P 9022 client-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk
+    ```
+
+  5. If you did step 3, reboot the Edison:
     ```
     ssh -p 9022 root@192.168.2.15 reboot
     ```
