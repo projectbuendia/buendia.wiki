@@ -29,7 +29,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 2. In a new shell window, connect to the console so you can see what is going on with the command `screen /dev/tty.usbserial* 115200` (Mac) or `screen /dev/ttyUSB* 115200` (Linux).
 
-3. Open another terminal window.  Clone the Buendia repository with `git clone http://github.com/projectbuendia/buendia`
+3. Open another terminal window.  Clone the Buendia repository with `git clone http://github.com/projectbuendia/buendia` then `cd devices/server`
 
 4. In your terminal window, type `./setup {root password} {wifi network with Internet} {site ID}. Eg ./setup password GoogleGuest msf-mg`
 
