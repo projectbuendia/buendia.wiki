@@ -1,0 +1,27 @@
+Follow these instructions to set up a Mac or Debian Linux computer as a "flash station" that can "flash" the Buendia software onto an Intel Edison, turning the Edison into a functioning Buendia server.  The flash station automates this process for you so that you only need to issue one command and -- about 45 minutes later -- everything will be installed and configured on the Edison.
+
+## Setting up a Mac as a flash station
+
+  1. Get `dfu-util`.
+You can get it by downloading [Openmoko Flasher](http://wiki.openmoko.org/wiki/Mac_OS_X#Graphical_Flashing_with_Openmoko_Flasher) and copying the binary located at `Openmoko Flasher.app/Contents/MacOS/dfu-util` to a directory on your `PATH`;
+or you can get it using Homebrew with the following steps:
+
+    a. Install the latest Xcode from Apple.
+
+    b. Install [Homebrew](http://brew.sh/).
+
+    c. In a terminal, run `brew install dfu-util coreutils gnu-getopt gnu-tar`
+
+  2. Enable Ethernet over USB:
+
+    a. Download and install [HoRNDIS](http://joshuawise.com/horndis#available_versions).
+
+    b. Connect your Edison using a data USB cable.
+
+    c. Open Network preferences on the Mac.
+
+    d. In the list of devices, find the new device with a yellow status dot (usually named "Multifunction Gadget").  Next to "Configure IPv4" select "Manually" and then next to "IP Address" type`192.168.2.2`. You should then see the status dot turn green.
+
+## Setting up a Debian Linux machine as a flash station
+
+Get `dfu-util` by running `apt-get install dfu-util` and you should be good.
