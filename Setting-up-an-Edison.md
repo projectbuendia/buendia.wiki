@@ -22,26 +22,30 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
-## Final configuration steps
+## Do a few final configuration steps
 
   1. First check that you can ping the Edison: `ping 192.168.2.15`
 
   2. See if you can ssh to it, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
 
-  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
+  3. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
+
+```scp -P 9022 client-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk`
+
+  4. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in /usr/share/buendia/site with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
 ```
     NETWORKING_PASSWORD=wifipasswordgoeshere
     SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
 ```
 
-  4. If you did step 3, run the command `buendia-reconfigure` to apply your password changes.
+  5. If you did step 4, reboot the Edison:
+```
+    ssh -p 9022 root@192.168.2.15 reboot
+```
 
-  5. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
-
-```scp -P 9022 client-0.4.apk root@server:/usr/share/buendia/packages/buendia-client-0.4.apk`
 
 ## Test the installation
   
-  1. The machine should be serving using the wifi network and password in the `buendia-networking` package (not what you used on the command line). Connect to the same Wi-Fi network using a computer. By default this will be the "buendia" network.
+  1. The Edison should now be serving using the wifi network and password in the `buendia-networking` package (not what you used on the command line). Connect to the same Wi-Fi network using a computer. By default this will be the "buendia" network.
 
   2. In a web browser on you computer go to `http://server:9000/openmrs`. You should see the OpenMRS login page.
