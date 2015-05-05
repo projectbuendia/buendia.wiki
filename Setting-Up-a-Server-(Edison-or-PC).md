@@ -23,7 +23,7 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 
 ### Standard clean field deployment
 
-See [Setting up an Edison].
+See [[Setting up an Edison]].
 
 ### Trying it out on a computer (Windows)
 See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1A6T0szbydLS2IeA0qD8LjvOq4U4MGBN1UzZ-Xsgs3cs/edit]].
