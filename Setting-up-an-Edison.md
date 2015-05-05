@@ -41,7 +41,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   5. [Get the latest "client master" .apk file](http://builds.projectbuendia.org/) and copy it to the Edison so that it's available for easy installation on tablets:
 
     ```
-    scp -P 9022 buendia-client-master-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk
+    chmod 644 buendia-client-master-0.4.apk
+    scp -p -P 9022 buendia-client-master-0.4.apk root@192.168.2.15:/usr/share/buendia/packages/buendia-client-0.4.apk
     ```
     Note it is important that the file have a name in the form `buendia-client-x.y.z.apk` where `x.y.z` is a version number.
 
