@@ -42,14 +42,19 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
     ```
     Note it is important that the file have a name in the form `buendia-client-x.y.z.apk` where `x.y.z` is a version number.
 
-  5. If you did step 3, reboot the Edison:
+  5. Reboot the Edison:
     ```
     ssh -p 9022 root@192.168.2.15 reboot
     ```
 
-
 ## Test the installation
   
-  1. The Edison should now be serving using the wifi network and password in the `buendia-networking` package (not what you used on the command line). Connect to the same Wi-Fi network using a computer. By default this will be the "buendia" network.
+  1. The Edison should now be serving using the wifi network and password you configured. Connect to the same wifi network with your computer.
 
-  2. In a web browser on you computer go to `http://server:9000/openmrs`. You should see the OpenMRS login page.
+  2. In a web browser on your computer, go to `http://server/`.  You should see a dashboard page.
+
+  3. The heading at the bottom of the dashboard page will initially say "CURRENTLY DOWN" when the server boots up.  About 5 minutes after booting, that should change to say "CURRENTLY SERVING".
+
+  4. If you click "Download client app" you should get to a page offering the .apk file for download.
+
+  5. In a web browser on your computer go to `http://server:9000/openmrs`. You should see the OpenMRS login page.
