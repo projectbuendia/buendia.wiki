@@ -12,9 +12,9 @@ or you can get it using Homebrew with the following steps:
 
     c. In a terminal, run `brew install dfu-util coreutils gnu-getopt gnu-tar`
 
-       i. If you get an error: like "Warning: gnu-tar-1.28 already installed, it's just not linked" then try `brew link gnu-tar`
+       * If you get an error like "Warning: gnu-tar-1.28 already installed, it's just not linked" then try `brew link gnu-tar`
 
-       ii. If this fails with "Error: Could not symlink bin/gtar /usr/local/bin is not writable." then do `sudo chown -R $USER:admin /usr/local`
+       * If you get an error like "Error: Could not symlink bin/gtar /usr/local/bin is not writable" then do `sudo chown -R $USER:admin /usr/local`
 
   2. Enable Ethernet over USB:
 
