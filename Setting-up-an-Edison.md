@@ -28,8 +28,9 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
   2. See if you can ssh to it, using the root password you entered: `ssh -p 9022 root@192.168.2.15`
 
-  3. If you need to set the wifi password or the OpenMRS password, do this now by adding a text file in `/usr/share/buendia/site` with a higher number than any of the existing files (e.g. `60-passwords`) and put one or both of these lines in the file, filling in your desired password as needed:
+  3. If you need to set the wifi SSID/password (for wifi at the deployment site) or OpenMRS password, do this now by adding a text file in `/usr/share/buendia/site` with a higher number than any of the existing files (e.g. `60-passwords`) and put any or all of these lines in the file, filling in your desired values:
     ```
+    NETWORKING_SSID=wifissidgoeshere
     NETWORKING_PASSWORD=wifipasswordgoeshere
     SERVER_OPENMRS_PASSWORD=openmrspasswordgoeshere    
     ```
