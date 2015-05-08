@@ -31,5 +31,4 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
 * [[Setting Up a Tablet]]
 * [[Server Indicator Lights]]
 * [Field Guides](https://drive.google.com/open?id=0B3dUvO2IioA9fno4TUN2TGJuTGJnWU1lOEpkT0RCTkJid3REeEF4SWl4TU5oZG9BZXFiY1k&authuser=0) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
-* **Advanced**
-  * [[Changing Wifi Settings]]
+* **Advanced**: [[Changing Wifi Settings]]
