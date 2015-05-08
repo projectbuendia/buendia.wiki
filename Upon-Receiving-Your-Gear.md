@@ -11,7 +11,7 @@ Your package should contain:
   - A wireless networking access point, and possibly wireless bridges as well
 
 You should also have been given:
-  - The wifi network name
+  - The wifi network name (most likely "buendia")
   - The wifi password
   - The OpenMRS password
 
