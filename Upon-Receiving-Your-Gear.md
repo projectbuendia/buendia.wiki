@@ -29,7 +29,7 @@ The server should already be configured to connect to the wifi network with the 
 
 ## Connect to the server with your laptop
 
-Grab your laptop and join the wireless network, using the network name and password you were provided.  Once your laptop has joined, open a web browser and go to http://server/.  You should see a status page.
+Grab your laptop and join the wireless network, using the network name and password you were provided.  Once it has joined, open a web browser on your laptop and go to http://server/.  You should see a status page.
 
 Note that because the server provides network addresses (using DHCP), your laptop won't be able to join the network if the server is off or the server has not joined the network.
 
