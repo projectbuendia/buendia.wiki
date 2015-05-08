@@ -23,4 +23,9 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
 ## For other audiences
 * [Product Management and Design](https://drive.google.com/open?id=0B3dUvO2IioA9fl9iTmx0NXVmRE1lV2xOZWlfRjBwblFxSWlXU3NMRnF5YUQ5T2pfSVNIVHc&authuser=0) — Information for product managers and designers: the project's history, priorities, goals, user research, design artifacts, and reference materials.
 * [Production](https://drive.google.com/open?id=0B3dUvO2IioA9fkU3UmYtb3JrZWFtTV8tV24yYTI5NUpLUmNUenZJNWpLSDBlV01KWUNxcmc&authuser=0) (work in progress) — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
+
+## For field users
+* [[Upon Receiving Your Gear]]
+* [[Testing Your Gear]]
+* [[Setting Up a Tablet]]
 * [Field Guides](https://drive.google.com/open?id=0B3dUvO2IioA9fno4TUN2TGJuTGJnWU1lOEpkT0RCTkJid3REeEF4SWl4TU5oZG9BZXFiY1k&authuser=0) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
