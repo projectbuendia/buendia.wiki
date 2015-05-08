@@ -37,7 +37,7 @@ Note that because the server provides network addresses (using DHCP), your lapto
 
 When the server is off, its clock does not tick.  So when it arrives, the clock will most likely be incorrect.
 
-Ensure that your laptop has the correct time (most likely it will be keeping its own clock accurately set from the Internet).  Then go to the status page at `http://server/` and click "Server clock", then click "Set the server clock" which will set the server's clock to match your laptop.
+Ensure that your laptop has the correct time (most likely it will be keeping its own clock accurately set from the Internet).  Then go to the status page at `http://server/` and click **Server clock**, then click **Set the server clock** to set the server's clock to match your laptop.
 
 This step is essential.  If the server clock is incorrect, the dates and times on the patient records will all be wrong.
 
