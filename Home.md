@@ -23,7 +23,7 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
  * [[Software Install and Configuration]]
  * [[QA]]
 
-## For production staff
+## For gear prep staff
 * [Production](https://drive.google.com/open?id=0B3dUvO2IioA9fkU3UmYtb3JrZWFtTV8tV24yYTI5NUpLUmNUenZJNWpLSDBlV01KWUNxcmc&authuser=0) (work in progress) — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
 
 ## For field users
