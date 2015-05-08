@@ -55,7 +55,7 @@ Turn on one of the tablets.  If you are using a tablet housed in an enclosure, y
 
 On the tablet, join the wifi network, using the network name and password you were given.
 
-On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the buendia-client-x.y.apk file, download it, and install it.
+On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the **buendia-client-x.y.apk** file, download it, and install it.
 
 If the server's green light is not on yet, wait for the green light.
 
