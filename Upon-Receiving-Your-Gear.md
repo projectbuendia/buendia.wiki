@@ -57,11 +57,10 @@ On the tablet, join the wifi network, using the network name and password you we
 
 On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the **buendia-client-x.y.apk** file, download it, and install it.
 
-If the server's green light is not on yet, wait for the green light.
+Wait for the server's green light to come on, if it's not already on.  If the app is started while the server is not yet ready, it may get stuck.  If you need to force the app to restart, tap the app-switcher button (the pile of squares), find the Buendia app in the list of thumbnails, and swipe it to the side to remove it from the list.  Then open the app again.
 
 On the tablet, open the app.  You will most likely get an error message saying that the password is wrong.  Tap **Settings** or **CHECK** to go to the settings, tap **OpenMRS password**, and enter the OpenMRS password you were provided.  Use the back button to get back to the app.
 
-If the app is started while the server is not yet ready, it may get stuck.  If you need to force the app to restart, tap the app-switcher button (the pile of squares), find the Buendia app in the list of thumbnails, and swipe it to the side to remove it from the list.  Then open the app again.
 
 At this point the user list should load up.  Each user is represented by a square.  Initially there is only one user, "Guest User".  Tap it; the app should then sync its data with the server (patients, locations, and so on).
 
