@@ -47,7 +47,7 @@ When the server initially boots up, its yellow light will be on and it will not 
 
 After five minutes, the green light should come on, and the heading at the bottom of the status page will say **CURRENTLY SERVING**.  If this does not happen within five minutes, your server has a problem.
 
-You can reboot your server using the *Reboot* link on the status page.
+You can reboot your server using the **Reboot** link on the status page.
 
 ## Set up a tablet
 
