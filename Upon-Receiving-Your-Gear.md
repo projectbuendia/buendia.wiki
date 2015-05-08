@@ -41,6 +41,26 @@ Ensure that your laptop has the correct time (most likely it will be keeping its
 
 This step is essential.  If the server clock is incorrect, the dates and times on the patient records will all be wrong.
 
-## 
+## Ensure the server is serving
 
+When the server initially boots up, its yellow light will be on and it will not be serving.  The heading at the bottom of the status page will say **CURRENTLY DOWN**.  This is normal.  It takes about five minutes to start up.
 
+After five minutes, the green light should come on, and the heading at the bottom of the status page will say **CURRENTLY SERVING**.  If this does not happen within five minutes, your server has a problem.
+
+You can reboot your server using the *Reboot* link on the status page.
+
+## Set up a tablet
+
+Turn on one of the tablets.  If you are using a tablet housed in an enclosure, you can wake it up by placing it on a tablet charger.
+
+On the tablet, join the wifi network, using the network name and password you were given.
+
+On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the buendia-client-x.y.apk file, download it, and install it.
+
+If the server's green light is not on yet, wait for the green light.
+
+On the tablet, open the app.  You will most likely get an error message saying that the password is wrong.  Tap **Settings** or **CHECK** to go to the settings, tap **OpenMRS password**, and enter the OpenMRS password you were provided.  Use the back button to get back to the app.
+
+At this point the user list should load up.  Each user is represented by a square.  Initially there is only one user, "Guest User".  Tap it; the app should then sync its data with the server (patients, locations, and so on).
+
+After the sync has finished, you'll see the main screen of the app, with a list of locations and zones.  You're good to go.
