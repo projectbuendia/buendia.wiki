@@ -1,7 +1,7 @@
 Each server unit has five lights: white, red, amber, green, and blue.
 
 They have the following meanings:
-  - White (flash): Reboot
+  - White (bright flash): Reboot
   - Green: Up and fully functioning
   - Yellow: Busy
   - Red: USB stick
