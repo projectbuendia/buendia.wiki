@@ -4,9 +4,9 @@ Follow the instructions below to change your wifi network name or wifi password.
 
 ## Load the wifi AP admin page on your laptop
 
-On your laptop, open a browser and navigate to the administration page for your wifi AP.  (If you have a Ubiquity AP, navigate to the IP address you were given, and log in with the credentials you were given.)
+On your laptop, open a browser and navigate to the administration page for your wifi AP.  (If you have a Ubiquiti AP, navigate to the IP address you were given, and log in with the credentials you were given.)
 
-Find the place where you edit the network name and password.  (If you have a Ubiquity AP, select **Wifi** and then click the **Edit** link next to the wifi network.)  When you edit these settings, your AP will require you to click **Apply** or reboot the AP in order for your changes to take effect.  Edit the network name and password to the desired new values **but don't apply your changes just yet**, just keep this browser window open.  You need wifi to be up with the existing network name and password so you can communicate with the server.
+Find the place where you edit the network name and password.  (If you have a Ubiquiti AP, select **Wifi** and then click the **Edit** link next to the wifi network.)  When you edit these settings, your AP will require you to click **Apply** or reboot the AP in order for your changes to take effect.  Edit the network name and password to the desired new values **but don't apply your changes just yet**, just keep this browser window open.  You need wifi to be up with the existing network name and password so you can communicate with the server.
 
 ## Edit the settings on the server
 
