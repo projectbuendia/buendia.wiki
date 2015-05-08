@@ -43,7 +43,7 @@ This step is essential.  If the server clock is incorrect, the dates and times o
 
 ## Ensure the server is serving
 
-When the server initially boots up, its yellow light will be on and it will not be serving.  The heading at the bottom of the status page will say **CURRENTLY DOWN**.  This is normal.  It takes about five minutes to start up.  The status page also indicates how much time has elapsed since boot; if it is less than five minutes you can expect the server to be down.
+When the server initially boots up, its yellow light will be on and it will not be serving.  The heading at the bottom of the status page will say **CURRENTLY DOWN**.  This is normal.  It takes about five minutes to start up.  The status page also indicates how much time has elapsed since boot; if it has been less than five minutes you can expect the server to be down.
 
 After five minutes, the green light should come on, and the heading at the bottom of the status page will say **CURRENTLY SERVING**.  If this does not happen after five minutes, your server has a problem.
 
