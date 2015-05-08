@@ -2,7 +2,7 @@ Follow the instructions below to change your wifi network name or wifi password.
 
 **This is an advanced task.  If done improperly it can leave you with an unusable system.  Please only do this if you are familiar with Unix.**
 
-## Load the wifi AP administration page on your laptop
+## Load the wifi AP admin page on your laptop
 
 On your laptop, open a browser and navigate to the administration page for your wifi AP.  (If you have a Ubiquity AP, navigate to the IP address you were given, and log in with the credentials you were given.)
 
