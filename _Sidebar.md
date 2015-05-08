@@ -8,4 +8,5 @@ About the software<br>
 
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
-[[Setting Up a Tablet]]
+[[Setting Up a Tablet]]<br>
+[[Server Indicator Lights]]
