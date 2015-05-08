@@ -37,7 +37,7 @@ Note that because the server provides network addresses (using DHCP), your lapto
 
 ## Set the server clock
 
-When the server is off, its clock does not tick.  So when it arrives, the clock will most likely be incorrect.
+When a server is off, its clock does not tick.  So when a server first arrives, its clock will most likely be incorrect.
 
 Ensure that your laptop has the correct time (most likely it will be keeping its own clock accurately set from the Internet).  Then go to the status page at `http://server/` and click **Server clock**, then click **Set the server clock** to set the server's clock to match your laptop.
 
