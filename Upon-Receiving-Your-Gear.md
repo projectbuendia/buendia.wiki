@@ -29,7 +29,7 @@ The server should already be configured to connect to the wifi network with the 
 
 ## Connect to the server with your laptop
 
-Grab your laptop and join the wireless network, using the network name and password you were provided.  Once it has joined, open a web browser on your laptop and go to http://server/.  You should see a status page.
+Grab your laptop and join the wireless network, using the network name and password you were provided.  Once it has joined, open a web browser on your laptop and go to `http://server/`.  You should see a status page.
 
 Note that because the server provides network addresses (using DHCP), your laptop won't be able to join the network if the server is off or the server has not joined the network.
 
@@ -37,7 +37,7 @@ Note that because the server provides network addresses (using DHCP), your lapto
 
 When the server is off, its clock does not tick.  So when it arrives, the clock will most likely be incorrect.
 
-Ensure that your laptop has the correct time (most likely it will be keeping its own clock accurately set from the Internet).  Then go to the status page at http://server/ and click "Server clock", then click "Set the server clock" which will set the server's clock to match your laptop.
+Ensure that your laptop has the correct time (most likely it will be keeping its own clock accurately set from the Internet).  Then go to the status page at `http://server/` and click "Server clock", then click "Set the server clock" which will set the server's clock to match your laptop.
 
 This step is essential.  If the server clock is incorrect, the dates and times on the patient records will all be wrong.
 
