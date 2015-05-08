@@ -27,7 +27,7 @@ You only need one server.  Take one server unit and connect it to power; its yel
 
 The server should already be configured to connect to the wifi network with the name and password you were provided.
 
-**If you have more than one server, ensure that only one is on at a time.**  (If your backup server is also on, both servers will attempt to join the same wifi network and conflict with each other; some data will be randomly stored on one server and some will be stored on the other.)
+**If you have more than one server, ensure that only one is on at a time.**  (If your backup server is also on, both servers will attempt to join the same wifi network and conflict with each other; some patient data will get randomly stored on one server and some will get stored on the other.  This is bad!)
 
 ## Connect to the server with your laptop
 
