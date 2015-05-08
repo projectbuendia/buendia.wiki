@@ -12,7 +12,7 @@ Tap **Download client app**.  Tap the filename next to "Latest version", downloa
 
 You may want to go to your list of apps, long-press on the **Buendia** icon, and drag it to your home screen.
 
-## Start the app
+## Configure the app
 
 Open the "Buendia" app.  You will most likely get an error message saying that the password is wrong.  Tap **Settings** or **CHECK** to go to the settings, tap **OpenMRS password**, and enter the OpenMRS password you were provided.  Use the back button to get back to the app.
 
