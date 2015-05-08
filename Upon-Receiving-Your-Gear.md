@@ -29,7 +29,7 @@ The server should already be configured to connect to the wifi network with the 
 
 **If you have more than one server, ensure that only one is on at a time.**  (If your backup server is also on, both servers will attempt to join the same wifi network and conflict with each other; some patient data will get randomly stored on one server and some will get stored on the other.  This is bad!)
 
-## Connect to the server with your laptop
+## Check server status with your laptop
 
 Grab your laptop and join the wireless network, using the network name and password you were provided.  Once it has joined, open a web browser on your laptop and go to `http://server/`.  You should see a status page.
 
