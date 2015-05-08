@@ -1,11 +1,9 @@
 [[Home]]
 
-[[System Overview]]
-
-[[Client Application]]
-
-[[Server Application]]
-
+[[System Overview]]<br>
+[[Client Application]]<br>
+[[Server Application]]<br>
 [[Server Platform]]
 
-[[Upon Receiving Your Gear]]
+[[Upon Receiving Your Gear]]<br>
+[[Setting Up a Tablet]]
