@@ -55,12 +55,11 @@ Turn on one of the tablets.  If you are using a tablet housed in an enclosure, y
 
 On the tablet, join the wifi network, using the network name and password you were given.
 
-On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the **buendia-client-x.y.apk** file, download it, and install it.
+On the tablet, open Chrome (or any web browser) and navigate to `http://server/`.  On that page click **Download client app**, then click the **buendia-client-x.y.apk** file, download it, and install it.  When the download is complete, you can pull down the notification area or open the "Downloads" app to find the downloaded file and tap it there to install it.
 
-Wait for the server's green light to come on, if it's not already on.  If the app is started while the server is not yet ready, it may get stuck.  If you need to force the app to restart, tap the app-switcher button (the pile of squares), find the Buendia app in the list of thumbnails, and swipe it to the side to remove it from the list.  Then open the app again.
+Wait for the server's green light to come on, if it's not already on.  If the app is started while the server is not yet ready, it may get stuck.  If you need to force the app to restart, tap the app-switcher button (the pile of squares), find the "Buendia" app in the list of thumbnails, and swipe it to the side to remove it from the list.  Then open the app again.
 
-On the tablet, open the app.  You will most likely get an error message saying that the password is wrong.  Tap **Settings** or **CHECK** to go to the settings, tap **OpenMRS password**, and enter the OpenMRS password you were provided.  Use the back button to get back to the app.
-
+On the tablet, open the "Buendia" app.  You will most likely get an error message saying that the password is wrong.  Tap **Settings** or **CHECK** to go to the settings, tap **OpenMRS password**, and enter the OpenMRS password you were provided.  Use the back button to get back to the app.
 
 At this point the user list should load up.  Each user is represented by a square.  Initially there is only one user, "Guest User".  Tap it; the app should then sync its data with the server (patients, locations, and so on).
 
