@@ -20,4 +20,4 @@ Green LED steady on.  Once per minute, switches briefly to yellow (self-check) a
 
 Within ~20 seconds after inserting USB stick, red LED comes on; a few seconds later, yellow LED also comes on as the update is being installed or the reconfiguration is being applied.  When installation or reconfiguration is finished, red and yellow turn off.
 
-If reconfiguration requires a reboot, yellow stays on and server continues with the reboot sequence (see above).
+If reconfiguration requires a reboot, yellow stays on and server continues with the reboot sequence (see above).  Otherwise, green comes back on.
