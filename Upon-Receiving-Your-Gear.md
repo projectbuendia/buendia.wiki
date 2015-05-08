@@ -1,6 +1,6 @@
 A package has arrived containing Buendia hardware for you.  What now?
 
-Here's how to check that your gear is all working properly.
+Here's how to check that your gear is all working properly.  With your laptop on hand, follow the steps below.
 
 ## Contents
 
