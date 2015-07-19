@@ -4,7 +4,7 @@ This page will walk you through setting up your Android development environment.
 
 * JDK 7
   * If `java -version` does not report a version >= 1.7, install JDK 7 (available from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
-* Android Studio >= 1.2
+* Android Studio 1.2
   * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio.
 
 ## Setting up the project in Android Studio
