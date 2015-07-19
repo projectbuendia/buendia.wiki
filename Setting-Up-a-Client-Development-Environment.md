@@ -2,13 +2,14 @@ This page will walk you through setting up your Android development environment.
 
 ## Prerequisites
 
+* JDK 7
+  * If `java -version` does not report a version >= 1.7, install JDK 7 (available from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
+* Android Studio
+  * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio. ...
 * Android SDK
   * Visit https://developer.android.com/sdk/installing/index.html?pkg=tools and follow the steps to install the Android SDK.
   * Add the Android SDK tools directory to your $PATH.
-* Android Studio
-  * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio.
-* JDK 7 
-* Git
+* Buendia client source code from GitHub
   * Clone the client repository: `git clone --recursive https://github.com/projectbuendia/client`
 
 ## Setting up Android Studio
