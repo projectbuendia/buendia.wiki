@@ -7,11 +7,9 @@ This page will walk you through setting up your Android development environment.
   * If `java -version` does not report a version >= 1.7, install JDK 7 (available from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
 * Apache Maven
   * Visit https://maven.apache.org/download.cgi and download the latest **Binary zip archive**.
-  * Unzip the archive in your home directory, producing e.g. `$HOME/apache-maven-3.3.3`
-  * Add `$HOME/apache-maven-3.3.3/bin` to your PATH.
+  * Unzip the archive in your home directory, producing e.g. `$HOME/apache-maven-3.3.3`, and add `$HOME/apache-maven-3.3.3/bin` to your PATH.
 * IntelliJ IDEA
-  * Visit https://www.jetbrains.com/idea/download/ and download the Community Edition.
-  * Follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
+  * Visit https://www.jetbrains.com/idea/download/, download the Community Edition, and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
 
 ## Setting up the project in IntelliJ
 
