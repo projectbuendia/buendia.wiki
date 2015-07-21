@@ -1,6 +1,6 @@
 Welcome to Project Buendia!
 
-Buendia is split up into multiple disparate, modular components. For a high-level description of the project software components and how they interact, see the [[System Overview]].
+Buendia consists of a client app and a server module.  For a high-level description of the project software components and how they interact, see the [[System Overview]].
 
 ## Client development
 
