@@ -1,4 +1,4 @@
-Hi! If you are interested in installing Project Buendia's Ebola medical records tool at a new site, then you are in the right place. This might be in the field or just to try it out. This page will tell you what you need, how to set it up, and design considerations you'll need to think about. First lets look at what you'll need:
+Hi! If you are interested in installing Project Buendia's Ebola medical records tool at a new site, then you are in the right place. This might be in the field or just to try it out. This page will tell you what you need, how to set it up, and design considerations you'll need to think about. First let's look at what you'll need:
 
   * one or more Android devices
   * a server
@@ -6,7 +6,7 @@ Hi! If you are interested in installing Project Buendia's Ebola medical records 
   * power for the above
   * some work to configure all the above
 
-First you will need to get all of these: see the [[Requirements]].
+First you will need to get these things; see [[Hardware Requirements]] for details.
 Then you will need to set them up.
 
 # Setting it up
