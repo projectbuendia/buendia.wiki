@@ -6,6 +6,9 @@ About the software<br>
 [[Server Application]]<br>
 [[Server Platform]]
 
+For developers<br>
+[[Getting Started]]
+
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
 [[Setting Up a Tablet]]<br>
