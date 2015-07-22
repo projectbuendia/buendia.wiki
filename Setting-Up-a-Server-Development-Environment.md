@@ -15,6 +15,7 @@ This page will walk you through setting up your OpenMRS development environment.
 ## Setting up the OpenMRS development kit
 
 1. Install the OpenMRS SDK using `mvn org.openmrs.maven.plugins:openmrs-sdk-maven-plugin:setup-sdk`
+2. Set up the OpenMRS server platform using `mvn openmrs-sdk:setup-platform`
 2. Get the Buendia server source code: `git clone --recursive https://github.com/projectbuendia/buendia`
 3. Launch IntelliJ IDEA and click "Open an existing project".
 4. Navigate to the root directory of your `buendia` repo and click "Choose".
