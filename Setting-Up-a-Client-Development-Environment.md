@@ -2,18 +2,25 @@ This page will walk you through setting up your Android development environment.
 
 ## Prerequisites
 
-* JDK 7
+##### JDK 7
   * If `java -version` does not report a version >= 1.7, install JDK 7 (available from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
-* Android Studio 1.2
+
+##### Android Studio 1.2
   * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio.
 
 ## Setting up the project in Android Studio
 
-1. Get the Buendia client source code: `git clone --recursive https://github.com/projectbuendia/client`
-2. Launch Android Studio and click "Open an existing Android Studio project".
-3. Navigate to the root directory of your `client` repo and click "Choose".
-4. Wait a few minutes while Android Studio attempts to build the project for the first time.
-5. It's normal to get errors about missing parts of the SDK (e.g. "Error: failed to find target android-21", "Error: failed to find Build Tools revision 19.1.0").  In each case just click the suggested resolution to install the necessary SDK component (e.g. "Install missing platform(s) and sync project", "Install Build Tools 19.1.0 and sync project") until the build finishes without errors.
+1.  Get the Buendia client source code:
+
+        git clone --recursive https://github.com/projectbuendia/client`
+
+1.  Launch Android Studio and click "Open an existing Android Studio project".
+
+1.  Navigate to the root directory of your `client` repo and click "Choose".
+
+1.  Wait a few minutes while Android Studio attempts to build the project for the first time.
+
+1.  It's normal to get errors about missing parts of the SDK (e.g. "Error: failed to find target android-21", "Error: failed to find Build Tools revision 19.1.0").  In each case, just click the suggested resolution to install the necessary SDK component (e.g. "Install missing platform(s) and sync project", "Install Build Tools 19.1.0 and sync project") until the build finishes without errors.
 
 ## Hardware
 
