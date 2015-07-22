@@ -1,7 +1,7 @@
 If you just want to try the system out, you will need:
   - an Android tablet to use as a client (ideally a Sony Xperia Z2 tablet)
-  - a computer to use as a server (any Windows, Mac or Unix computer)
-  - a wifi network that both the tablet and computer can join
+  - a computer to use as a server (any Windows, Mac, or Unix computer)
+  - a wifi network that both the tablet and server can join
 
 ## Android tablet
 
