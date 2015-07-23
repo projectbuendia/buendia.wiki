@@ -31,35 +31,27 @@ Follow these instructions to get your system set up to do Buendia server develop
 
     This will install OpenMRS at `$HOME/openmrs/server` with platform version 1.10.2 (our database snapshots are only compatible with 1.10.x).
 
-## First build
-
-1.  Get the Buendia server source code:
-
-        git clone https://github.com/projectbuendia/buendia
-
-1.  Install the XForms modules needed to build the server:
-
-        cd buendia
-        git submodule update --init buendia-libs
-        modules/install-modules
-
-1.  Build and install the Buendia OpenMRS module:
-
-        mvn -f openmrs install openmrs-sdk:install-module
-
 ## MySQL database setup
 
 1.  Configure OpenMRS to use MySQL (instead of the default database, H2), load the current database snapshot into MySQL, and apply the "dev" site configuration:
 
         tools/openmrs_setup dev
 
-## Running the server
+## Building and running the server
+
+1.  Get the Buendia server source code:
+
+        git clone https://github.com/projectbuendia/buendia
+
+1.  Build and install the Buendia module in your OpenMRS server:
+
+        tools/openmrs_build
 
 1.  To start the server:
 
         tools/openmrs_run
 
-2.  You can access the server at http://localhost:9000/openmrs/ using username "buendia" and password "buendia".
+1.  You can access the server at http://localhost:9000/openmrs/ using username "buendia" and password "buendia".
 
 
 ## Setting up the project in IntelliJ IDEA
