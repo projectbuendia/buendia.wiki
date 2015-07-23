@@ -29,7 +29,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         mvn openmrs-sdk:setup-platform -DserverId=server -Dversion=1.10.2
 
-    This will install OpenMRS at `$HOME/openmrs/server`.
+    This will install OpenMRS at `$HOME/openmrs/server` with platform version 1.10.2 (our database snapshots are only compatible with 1.10.x).
 
 ## First build
 
