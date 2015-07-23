@@ -56,9 +56,9 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 ## Running the server
 
-To start the server, run `tools/openmrs_run`.
+1.  To start the server:
 
-    This will prompt you for a serverId.  Again, hit Enter to accept the default ID, "server".
+        tools/openmrs_run
 
 ## ---
 
