@@ -33,15 +33,16 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 ## MySQL database setup
 
+1.  Get the Buendia server source code:
+
+        git clone https://github.com/projectbuendia/buendia
+        cd buendia
+
 1.  Configure OpenMRS to use MySQL (instead of the default database, H2), load the current database snapshot into MySQL, and apply the "dev" site configuration:
 
         tools/openmrs_setup dev
 
 ## Building and running the server
-
-1.  Get the Buendia server source code:
-
-        git clone https://github.com/projectbuendia/buendia
 
 1.  Build and install the Buendia module in your OpenMRS server:
 
