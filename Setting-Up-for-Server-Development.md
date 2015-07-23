@@ -65,6 +65,8 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         mvn openmrs-sdk:run
 
+    This will prompt you for a serverId.  Again, hit Enter to accept the default ID, "server".
+
 1.  Go to http://localhost:8080/openmrs/ in a browser.
 
 1.  Wait while OpenMRS sets up its database.
