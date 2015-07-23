@@ -10,11 +10,12 @@ This page will walk you through setting up your OpenMRS development environment.
   * Visit https://maven.apache.org/download.cgi and download the **Binary zip archive**.
   * Unzip the archive in your home directory.
   * Add the `bin` subdirectory of the unpacked archive (e.g. `$HOME/apache-maven-3.3.3/bin`) to your shell's `PATH`.
+  * Confirm that the `mvn` command works by running `mvn -v`.
 
 ##### IntelliJ IDEA
   * Visit https://www.jetbrains.com/idea/download/, download the Community Edition, and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
 
-## Setting up the OpenMRS development kit
+## Setting up OpenMRS for development
 
 1.  Install the OpenMRS SDK:
 
@@ -24,17 +25,29 @@ This page will walk you through setting up your OpenMRS development environment.
 
         mvn openmrs-sdk:setup-platform
 
+## Building the project
+
 1. Get the Buendia server source code:
 
         git clone --recursive https://github.com/projectbuendia/buendia
+
+1. Install the XForms modules needed to build the server:
+
+        cd buendia
+        modules/install-modules
+
+1. Build and install the Buendia OpenMRS module:
+
+        cd projectbuendia.openmrs
+        mvn install
+
+## Setting up the project in IntelliJ IDEA
 
 1. Launch IntelliJ IDEA and click "Open an existing project".
 
 1. Navigate to the root directory of your `buendia` repo and click "Choose".
 
 1. Wait a few minutes while IntelliJ IDEA attempts to build the project for the first time.
-
-## Setting up the project in IntelliJ IDEA
 
 
 ## Hardware
