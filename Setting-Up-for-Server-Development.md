@@ -45,8 +45,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 1.  Build and install the Buendia OpenMRS module:
 
-        cd projectbuendia.openmrs
-        mvn install
+        mvn -f openmrs install
 
 ## MySQL database setup
 
@@ -60,21 +59,8 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_run
 
-## ---
+2.  You can access the server at http://localhost:9000/openmrs/ using username "buendia" and password "buendia".
 
-1.  Go to http://localhost:9000/openmrs/ in a browser and log in as user "buendia" with password "buendia".
-
-1.  Wait while OpenMRS sets up its database.
-
-1.  Log in with the username "admin" and the password "Admin123".
-
-1.  Click Admin > Manage Modules > Add or Upgrade Modules.
-
-2.  In the search box type "xforms".  Click "Install" and wait until the page reloads.
-
-2.  In the search box type "rest web services".  Click "Install" for the one with the highest version number and wait until the page reloads.
-
-    MAVEN_OPTS=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 mvn openmrs-sdk:run
 
 ## Setting up the project in IntelliJ IDEA
 
