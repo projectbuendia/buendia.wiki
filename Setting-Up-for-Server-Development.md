@@ -25,26 +25,39 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         mvn org.openmrs.maven.plugins:openmrs-sdk-maven-plugin:setup-sdk
 
-1. Set up the OpenMRS server platform:
+1.  Set up the OpenMRS server platform:
 
         mvn openmrs-sdk:setup-platform
 
+    When asked to enter a serverId, hit Enter to accept the default ID, "server".
+    This will install OpenMRS at `$HOME/openmrs/server`.
+
 ## First build
 
-1. Get the Buendia server source code and binary dependencies:
+1.  Get the Buendia server source code:
 
         git clone https://github.com/projectbuendia/buendia
 
-1. Install the XForms modules needed to build the server:
+1.  Install the XForms modules needed to build the server:
 
         cd buendia
         git submodule update --init buendia-libs
         modules/install-modules
 
-1. Build and install the Buendia OpenMRS module:
+1.  Build and install the Buendia OpenMRS module:
 
         cd projectbuendia.openmrs
         mvn install
+
+## MySQL database initialization
+
+1.  Get the current database snapshot:
+
+        git submodule update --init db-snapshot
+
+2.  Configure OpenMRS to use MySQL (instead of the default database, H2) and load initial data into MySQL:
+
+        tools/openmrs_setup
 
 ## First run of the server
 
