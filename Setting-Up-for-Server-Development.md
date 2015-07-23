@@ -13,7 +13,7 @@ Follow these instructions to get your system set up to do Buendia server develop
   * Confirm that the `mvn` command works by running `mvn -v`.
 
 ##### MySQL Server 5.6
-  * Mac OS: Go to http://dev.mysql.com/downloads/mysql/, download the **DMG Archive** for your Mac OS version, open the downloaded file, and open the .pkg file within to install it.  Open System Preferences > MySQL and click Start MySQL server to bring the server up.
+  * Mac OS: Go to http://dev.mysql.com/downloads/mysql/, download the **DMG Archive** for your Mac OS version, open the downloaded file, and open the .pkg file within to install it.  Open System Preferences > MySQL and click **Start MySQL Server** to bring the server up.
   * Debian Linux: `sudo apt-get install mysql-server`
 
 ##### IntelliJ IDEA
