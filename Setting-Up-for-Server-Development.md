@@ -19,7 +19,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 ##### IntelliJ IDEA
   * Visit https://www.jetbrains.com/idea/download/, download the Community Edition, and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
 
-## OpenMRS development setup
+## OpenMRS platform setup
 
 1.  Install the OpenMRS SDK:
 
