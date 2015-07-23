@@ -1,4 +1,4 @@
-This page will walk you through setting up your Android development environment. For details about how the app is designed, see [[Client Application]].
+Follow these instructions to get your system set up to do client development. For details about how the app is designed, see [[Client Application]].
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@ This page will walk you through setting up your Android development environment.
 ##### Android Studio 1.2
   * Visit https://developer.android.com/sdk/installing/studio.html and follow the steps to install Android Studio.
 
-## Setting up the project in Android Studio
+## Android Studio project setup
 
 1.  Get the Buendia client source code:
 
