@@ -50,11 +50,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 ## MySQL database initialization
 
-1.  Get the current database snapshot:
-
-        git submodule update --init db-snapshot
-
-2.  Configure OpenMRS to use MySQL (instead of the default database, H2) and load initial data into MySQL:
+1.  Configure OpenMRS to use MySQL (instead of the default database, H2) and load the current database snapshot into MySQL:
 
         tools/openmrs_setup
 
