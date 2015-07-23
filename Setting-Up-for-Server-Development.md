@@ -45,7 +45,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 1.  Build and install the Buendia OpenMRS module:
 
-        mvn -f openmrs install
+        mvn -f openmrs install openmrs-sdk:install-module
 
 ## MySQL database setup
 
