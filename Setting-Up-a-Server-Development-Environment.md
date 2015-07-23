@@ -41,7 +41,23 @@ This page will walk you through setting up your OpenMRS development environment.
         cd projectbuendia.openmrs
         mvn install
 
-## Running the server
+## First run of the server
+
+1.  Start the server:
+
+        mvn openmrs-sdk:run
+
+1.  Go to http://localhost:8080/openmrs/ in a browser.
+
+1.  Wait while OpenMRS sets up its database.
+
+1.  Log in with the username "admin" and the password "Admin123".
+
+1.  Click Admin > Manage Modules > Add or Upgrade Modules.
+
+2.  In the search box type "xforms".  Click "Install" and wait until the page reloads.
+
+2.  In the search box type "rest web services".  Click "Install" for the one with the highest version number and wait until the page reloads.
 
     MAVEN_OPTS=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 mvn openmrs-sdk:run
 
