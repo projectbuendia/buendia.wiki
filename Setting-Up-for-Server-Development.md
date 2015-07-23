@@ -48,7 +48,7 @@ Follow these instructions to get your system set up to do Buendia server develop
         cd projectbuendia.openmrs
         mvn install
 
-## MySQL database initialization
+## MySQL database setup
 
 1.  Configure OpenMRS to use MySQL (instead of the default database, H2) and load the current database snapshot into MySQL:
 
