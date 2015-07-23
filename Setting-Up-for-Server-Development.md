@@ -27,9 +27,8 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 1.  Set up the OpenMRS server platform:
 
-        mvn openmrs-sdk:setup-platform
+        mvn openmrs-sdk:setup-platform -DserverId=server -Dversion=1.10.2
 
-    When asked to enter a serverId, hit Enter to accept the default ID, "server".
     This will install OpenMRS at `$HOME/openmrs/server`.
 
 ## First build
@@ -59,15 +58,15 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_setup
 
-## First run of the server
+## Running the server
 
-1.  Start the server:
-
-        mvn openmrs-sdk:run
+To start the server, run `tools/openmrs_run`.
 
     This will prompt you for a serverId.  Again, hit Enter to accept the default ID, "server".
 
-1.  Go to http://localhost:8080/openmrs/ in a browser.
+## ---
+
+1.  Go to http://localhost:9000/openmrs/ in a browser and log in as user "buendia" with password "buendia".
 
 1.  Wait while OpenMRS sets up its database.
 
