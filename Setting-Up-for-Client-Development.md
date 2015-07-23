@@ -1,4 +1,4 @@
-Follow these instructions to get your system set up to do client development. For details about how the app is designed, see [[Client Application]].
+Follow these instructions to get your system set up to do Buendia client development. For details about how the app is designed, see [[Client Application]].
 
 ## Prerequisites
 
