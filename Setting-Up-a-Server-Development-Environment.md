@@ -41,6 +41,10 @@ This page will walk you through setting up your OpenMRS development environment.
         cd projectbuendia.openmrs
         mvn install
 
+## Running the server
+
+    MAVEN_OPTS=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 mvn openmrs-sdk:run
+
 ## Setting up the project in IntelliJ IDEA
 
 1. Launch IntelliJ IDEA and click "Open an existing project".
