@@ -1,5 +1,5 @@
 
-This page will walk you through setting up your OpenMRS development environment.
+Follow these instructions to get your system set up to do Buendia server development.
 
 ## Prerequisites
 
@@ -27,13 +27,14 @@ This page will walk you through setting up your OpenMRS development environment.
 
 ## Building the project
 
-1. Get the Buendia server source code:
+1. Get the Buendia server source code and binary dependencies:
 
-        git clone --recursive https://github.com/projectbuendia/buendia
+        git clone https://github.com/projectbuendia/buendia
 
 1. Install the XForms modules needed to build the server:
 
         cd buendia
+        git submodule update --init buendia-libs
         modules/install-modules
 
 1. Build and install the Buendia OpenMRS module:
