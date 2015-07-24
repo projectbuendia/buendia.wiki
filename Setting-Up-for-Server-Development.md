@@ -52,16 +52,26 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_run
 
-1.  You can access the server at http://localhost:9000/openmrs/ using username "buendia" and password "buendia".
+1.  You can access the server at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
 
 
 ## Setting up the project in IntelliJ IDEA
 
-1. Launch IntelliJ IDEA and click "Open an existing project".
+1. Launch IntelliJ IDEA.
 
-1. Navigate to the root directory of your `buendia` repo and click "Choose".
+1. In the "Welcome" dialog, click **Import Project**.
 
-1. Wait a few minutes while IntelliJ IDEA attempts to build the project for the first time.
+1. Select the `openmrs/pom.xml` file inside your `buendia` repo and click **OK**.
 
+1. Turn on **Search for projects recursively** and **Import Maven projects automatically**.  Click **Next**.
+
+1. On the "Select profiles" page, just click **Next**.
+Keep clicking **Next** to accept all the defaults until the import proceeds.
+
+1. On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can turn off the `openmrs-api` checkboxes if you like (they are harmless, but this reduces clutter).
+
+1. Keep clicking **Next** until you get to **Finish**.
+
+1. Wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left, with projectbuendia.openmrs-api and projectbuendia.openmrs-omod underneath.  Most of the interesting code is in `openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest`.
 
 ## Hardware
