@@ -72,6 +72,19 @@ Keep clicking **Next** to accept all the defaults until the import proceeds.
 
 1. Keep clicking **Next** until you get to **Finish**.
 
-1. Wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left, with projectbuendia.openmrs-api and projectbuendia.openmrs-omod underneath.  Most of the interesting code is in `openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest`.
+1. Wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left, with projectbuendia.openmrs-api and projectbuendia.openmrs-omod underneath.
 
-## Hardware
+You're all set!  Most of the interesting code is in `openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest`.
+You can make changes in IntelliJ IDEA, and use the **Build** command to confirm that the module builds correctly.  When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a command shell.
+
+## Debugging a running OpenMRS server
+
+If you start the OpenMRS server from the shell with `tools/openmrs_run`, it will run with remote debugging enabled, so you can debug the running server from within IntelliJ IDEA.  To set this up:
+
+1. Click Run > Edit Configurations...
+
+1. Click the little + button in the top-left corner of the window, and under Add New Configuration select **Remote**.
+
+1. Change "Unnamed" to something recognizable, then click **OK**.
+
+Now when you click **Debug** and use this configuration, IntelliJ IDEA will connect to the currently running OpenMRS server.
