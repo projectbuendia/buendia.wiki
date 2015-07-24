@@ -66,7 +66,6 @@ Follow these instructions to get your system set up to do Buendia server develop
 1. Turn on **Search for projects recursively** and **Import Maven projects automatically**.  Click **Next**.
 
 1. On the "Select profiles" page, just click **Next**.
-Keep clicking **Next** to accept all the defaults until the import proceeds.
 
 1. On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can turn off the `openmrs-api` checkboxes if you like (they are harmless, but this reduces clutter).
 
