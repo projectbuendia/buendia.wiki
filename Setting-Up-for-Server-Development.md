@@ -52,7 +52,11 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_run
 
-1.  You can access the server at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
+1.  When you see the line:
+
+        [INFO] Started Jetty Server
+
+    the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
 
 
 ## Setting up the project in IntelliJ IDEA
