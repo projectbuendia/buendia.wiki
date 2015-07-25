@@ -48,7 +48,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_build
 
-1.  To start the server:
+1.  Start the server:
 
         tools/openmrs_run
 
