@@ -73,10 +73,9 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 1. Keep clicking **Next** until you get to **Finish**, then wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left.
 
-You're all set!  Most of the interesting code is in [openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest](http://github.com/projectbuendia/buendia/openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest),
-You can make changes in IntelliJ IDEA, and use the **Build** command to confirm that the module builds correctly.
+You're all set!  Most of the interesting code resides in [openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest](http://github.com/projectbuendia/buendia/openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest).
 
-When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a Terminal within IntelliJ IDEA or any command shell.
+You can edit the code in IntelliJ IDEA and use the **Build** command to confirm that the module builds correctly.  When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a Terminal within IntelliJ IDEA or any command shell.
 
 ## Debugging a running OpenMRS server
 
