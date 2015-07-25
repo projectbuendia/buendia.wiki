@@ -69,7 +69,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 1. On the "Select profiles" page, just click **Next**.
 
-1. On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`; you can turn off the others to reduce clutter.
+1. On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can deselect the others to reduce clutter.
 
 1. Keep clicking **Next** until you get to **Finish**, then wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left.
 
