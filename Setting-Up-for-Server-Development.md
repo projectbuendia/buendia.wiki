@@ -36,21 +36,23 @@ Follow these instructions to get your system set up to do Buendia server develop
         git clone https://github.com/projectbuendia/buendia
         cd buendia
 
-2.  Build the Buendia module and set up an OpenMRS server with the module installed:
+2.  Set up a OpenMRS server configured to use MySQL and initialize the MySQL database with the "dev" site configuration:
+
+        tools/openmrs_setup dev
+
+3.  Build the Buendia module and set up an OpenMRS server with the module installed:
 
         tools/openmrs_build
 
-3.  Start the server:
+4.  Start the server:
 
         tools/openmrs_run
 
-4.  When you see the line:
+5.  When you see the line:
 
         [INFO] Started Jetty Server
 
-    the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
-
-The first time you run `tools/openmrs_build`, it will also set up the OpenMRS platform, configure it to use MySQL, populate the MySQL database with the current database snapshot, and apply the "dev" site configuration.  If you need to reinitialize the database, `tools/openmrs_setup dev` will do the trick.
+    the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] as "buendia" with password "buendia".
 
 After `tools/openmrs_build` is done, your freshly built module will be an `.omod` file in `openmrs-project/server/openmrs/RELEASE/modules`.  If you need to install it into an OpenMRS server running elsewhere, you can upload this file using the Administration > Manage Modules page.
 
@@ -66,7 +68,7 @@ You're all set!
 
 Most of the interesting code resides in [openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest](http://github.com/projectbuendia/buendia/openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices.rest).  You can make changes in IntelliJ IDEA and use the **Build** command to confirm that the module builds correctly.
 
-When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a Terminal within IntelliJ IDEA or any command shell.
+When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a Terminal within IntelliJ IDEA or any command shell.  You can also do `tools/openmrs_build -DskipTests` to build without running tests (use with care).
 
 
 ## Debugging the server
