@@ -7,7 +7,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 ##### JDK 7
   * If `java -version` does not report a version >= 1.7, install JDK 7:
       * Linux: `sudo apt-get install openjdk-7-jdk`
-      * Mac OS: Download from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
+      * Mac OS: Download from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 
 ##### Apache Maven
 
