@@ -77,7 +77,7 @@ If you start the OpenMRS server from the shell with `tools/openmrs_run`, it will
 
 1. Click Run > Edit Configurations...
 
-2. Click the little **+** button in the top-left corner and select **Remote**.
+2. Click the little plus button (+) in the top-left corner and select **Remote**.
 
 3. Change "Unnamed" to something recognizable, then click **OK**.
 
