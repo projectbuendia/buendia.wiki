@@ -29,34 +29,30 @@ Follow these instructions to get your system set up to do Buendia server develop
   * Download the Community Edition at https://www.jetbrains.com/idea/download/ and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
 
 
-## MySQL database setup
+## Building and running the server
 
 1.  Get the Buendia server source code:
 
         git clone https://github.com/projectbuendia/buendia
         cd buendia
 
-2.  Configure OpenMRS to use MySQL (instead of the default database, H2), load the current database snapshot into MySQL, and apply the "dev" site configuration:
-
-        tools/openmrs_setup dev
-
-## Building and running the server
-
-1.  Build the Buendia module and install it in an OpenMRS server (setting up the OpenMRS platform if needed):
+2.  Build the Buendia module and set up an OpenMRS server with the module installed:
 
         tools/openmrs_build
 
-    The freshly built Buendia module will be placed in `openmrs-project/server/openmrs/RELEASE/modules`.
-
-2.  Start the server:
+3.  Start the server:
 
         tools/openmrs_run
 
-3.  When you see the line:
+4.  When you see the line:
 
         [INFO] Started Jetty Server
 
     the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
+
+The first time you run `tools/openmrs_build`, it will also set up the OpenMRS platform, configure it to use MySQL, populate the MySQL database with the current database snapshot, and apply the "dev" site configuration.  If you need to reinitialize the database, `tools/openmrs_setup dev` will do the trick.
+
+After `tools/openmrs_build` is done, your freshly built module will be an `.omod` file in `openmrs-project/server/openmrs/RELEASE/modules`.  If you need to install it into an OpenMRS server running elsewhere, you can upload this file using the Administration > Manage Modules page.
 
 ## Setting up the project in IntelliJ IDEA
 
