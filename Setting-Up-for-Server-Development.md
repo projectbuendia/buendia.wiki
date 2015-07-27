@@ -19,18 +19,6 @@ Follow these instructions to get your system set up to do Buendia server develop
 ##### IntelliJ IDEA
   * Visit https://www.jetbrains.com/idea/download/, download the Community Edition, and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
 
-## OpenMRS platform setup
-
-1.  Install the OpenMRS SDK:
-
-        mvn org.openmrs.maven.plugins:openmrs-sdk-maven-plugin:setup-sdk
-
-1.  Set up the OpenMRS server platform:
-
-        mvn openmrs-sdk:setup-platform -DserverId=server -Dversion=1.10.2
-
-    This will install OpenMRS at `$HOME/openmrs/server` with platform version 1.10.2 (our database snapshots are only compatible with 1.10.x).
-
 ## MySQL database setup
 
 1.  Get the Buendia server source code:
@@ -44,7 +32,7 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 ## Building and running the server
 
-1.  Build and install the Buendia module in your OpenMRS server:
+1.  Build the Buendia module and install it in an OpenMRS server (setting up the OpenMRS platform if needed):
 
         tools/openmrs_build
 
@@ -61,17 +49,11 @@ Follow these instructions to get your system set up to do Buendia server develop
 
 ## Setting up the project in IntelliJ IDEA
 
-1. Launch IntelliJ IDEA.
+1. In the "Welcome" dialog, click **Import Project** and select the `openmrs/pom.xml` file inside your `buendia` repo.  As you proceed through the import wizard:
+    * Turn on **Search for projects recursively** and **Import Maven projects automatically**.
+    * On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can deselect the others to reduce clutter.
 
-1. In the "Welcome" dialog, click **Import Project** and select the `openmrs/pom.xml` file inside your `buendia` repo.
-
-1. Turn on **Search for projects recursively** and **Import Maven projects automatically**.  Click **Next**.
-
-1. On the "Select profiles" page, just click **Next**.
-
-1. On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can deselect the others to reduce clutter.
-
-1. Keep clicking **Next** until you get to **Finish**, then wait for IntelliJ IDEA to import the project.  In a few moments, the projectbuendia.openmrs module should appear in the Project pane on the left.
+After you click **Finish**, wait a few moments for IntelliJ IDEA to import the project.  The projectbuendia.openmrs module should appear in the Project pane on the left.
 
 You're all set!
 
@@ -81,11 +63,11 @@ When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_
 
 ## Debugging a running OpenMRS server
 
-If you start the OpenMRS server from the shell with `tools/openmrs_run`, it will run with remote debugging enabled, so you can debug the running server from within IntelliJ IDEA.  To set this up:
+If you start the OpenMRS server from the shell with `tools/openmrs_run`, it will run with remote debugging enabled so that you can debug the running server from within IntelliJ IDEA.  To set this up:
 
 1. Click Run > Edit Configurations...
 
-1. Click the little + button in the top-left corner of the window, and under Add New Configuration select **Remote**.
+1. Click the little + button in the top-left corner to add a new configuration and select **Remote**.
 
 1. Change "Unnamed" to something recognizable, then click **OK**.
 
