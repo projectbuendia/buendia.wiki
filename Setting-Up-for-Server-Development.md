@@ -1,23 +1,33 @@
 
 Follow these instructions to get your system set up to do Buendia server development.
 
+
 ## Prerequisites
 
 ##### JDK 7
-  * If `java -version` does not report a version >= 1.7, install JDK 7 (available from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)).
+  * If `java -version` does not report a version >= 1.7, install JDK 7:
+      * Linux: `sudo apt-get install openjdk-7-jdk`
+      * Mac OS: Download from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html))
 
 ##### Apache Maven
-  * Visit https://maven.apache.org/download.cgi and download the **Binary zip archive**.
-  * Unzip the archive in your home directory.
-  * Add the `bin` subdirectory of the unpacked archive (e.g. `$HOME/apache-maven-3.3.3/bin`) to your shell's `PATH`.
-  * Confirm that the `mvn` command works by running `mvn -v`.
+
+  * Linux: `sudo apt-get install maven`
+  * Mac OS:
+      * Visit https://maven.apache.org/download.cgi and download the **Binary zip archive**.
+      * Unzip the archive in your home directory.
+      * Add the `bin` subdirectory of the unpacked archive (e.g. `$HOME/apache-maven-3.3.3/bin`) to your shell's `PATH`.
+      * Confirm that the `mvn` command works by running `mvn -v`.
 
 ##### MySQL Server 5.6
-  * Mac OS: Go to http://dev.mysql.com/downloads/mysql/, download the **DMG Archive** for your Mac OS version, open the downloaded file, and open the .pkg file within to install it.  Open System Preferences > MySQL and click **Start MySQL Server** to bring the server up.
-  * Debian Linux: `sudo apt-get install mysql-server`
+  * Linux: `sudo apt-get install mysql-server`
+  * Mac OS:
+      * Go to http://dev.mysql.com/downloads/mysql/ and download the **DMG Archive** for your Mac OS version.
+      * Open the downloaded file and then open the .pkg file within to install it.
+      * Open System Preferences > MySQL and click **Start MySQL Server** to bring the server up.
 
 ##### IntelliJ IDEA
-  * Visit https://www.jetbrains.com/idea/download/, download the Community Edition, and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
+  * Download the Community Edition at https://www.jetbrains.com/idea/download/ and follow the [setup instructions](https://www.jetbrains.com/idea/help/basics-and-installation.html#d1847332e131).
+
 
 ## MySQL database setup
 
@@ -26,7 +36,7 @@ Follow these instructions to get your system set up to do Buendia server develop
         git clone https://github.com/projectbuendia/buendia
         cd buendia
 
-1.  Configure OpenMRS to use MySQL (instead of the default database, H2), load the current database snapshot into MySQL, and apply the "dev" site configuration:
+2.  Configure OpenMRS to use MySQL (instead of the default database, H2), load the current database snapshot into MySQL, and apply the "dev" site configuration:
 
         tools/openmrs_setup dev
 
@@ -36,24 +46,26 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_build
 
-1.  Start the server:
+2.  Start the server:
 
         tools/openmrs_run
 
-1.  When you see the line:
+3.  When you see the line:
 
         [INFO] Started Jetty Server
 
     the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
 
+If you need to install your freshly built Buendia module into an OpenMRS server running elsewhere, you'll find it at `openmrs-project/server/openmrs/RELEASE/modules/projectbuendia.openmrs-1.0-SNAPSHOT.omod`.
+
 
 ## Setting up the project in IntelliJ IDEA
 
-1. In the "Welcome" dialog, click **Import Project** and select the `openmrs/pom.xml` file inside your `buendia` repo.  As you proceed through the import wizard:
-    * Turn on **Search for projects recursively** and **Import Maven projects automatically**.
-    * On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can deselect the others to reduce clutter.
+1.  In the "Welcome" dialog, click **Import Project** and select the `openmrs/pom.xml` file inside your `buendia` repo.  As you proceed through the import wizard:
+      * Turn on **Search for projects recursively** and **Import Maven projects automatically**.
+      * On the "Select Maven projects to import" page, you only need the project named `org.projectbuendia:projectbuendia.openmrs`.  You can deselect the others to reduce clutter.
 
-After you click **Finish**, wait a few moments for IntelliJ IDEA to import the project.  The projectbuendia.openmrs module should appear in the Project pane on the left.
+2.  After you click **Finish**, wait a few moments for IntelliJ IDEA to import the project.  The projectbuendia.openmrs module should appear in the Project pane on the left.
 
 You're all set!
 
@@ -61,14 +73,15 @@ Most of the interesting code resides in [openmrs/omod/src/main/java/org/openmrs/
 
 When you want to test your module, use `tools/openmrs_build` and `tools/openmrs_run` from a Terminal within IntelliJ IDEA or any command shell.
 
-## Debugging a running OpenMRS server
+
+## Debugging the server
 
 If you start the OpenMRS server from the shell with `tools/openmrs_run`, it will run with remote debugging enabled so that you can debug the running server from within IntelliJ IDEA.  To set this up:
 
 1. Click Run > Edit Configurations...
 
-1. Click the little + button in the top-left corner to add a new configuration and select **Remote**.
+2. Click the little **+** button in the top-left corner to add a new configuration and select **Remote**.
 
-1. Change "Unnamed" to something recognizable, then click **OK**.
+3. Change "Unnamed" to something recognizable, then click **OK**.
 
-Now when you click **Debug** and use this configuration, IntelliJ IDEA will connect to the currently running OpenMRS server.
+Now when you click Run > Debug and use this configuration, IntelliJ IDEA will connect to the currently running OpenMRS server.
