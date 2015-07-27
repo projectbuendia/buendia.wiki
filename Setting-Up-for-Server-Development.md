@@ -46,6 +46,8 @@ Follow these instructions to get your system set up to do Buendia server develop
 
         tools/openmrs_build
 
+    The freshly built Buendia module will be placed in `openmrs-project/server/openmrs/RELEASE/modules`.
+
 2.  Start the server:
 
         tools/openmrs_run
@@ -55,9 +57,6 @@ Follow these instructions to get your system set up to do Buendia server develop
         [INFO] Started Jetty Server
 
     the server is ready, and you can log in at [[http://localhost:9000/openmrs/]] using username "buendia" and password "buendia".
-
-If you need to install your freshly built Buendia module into an OpenMRS server running elsewhere, you'll find it at `openmrs-project/server/openmrs/RELEASE/modules/projectbuendia.openmrs-1.0-SNAPSHOT.omod`.
-
 
 ## Setting up the project in IntelliJ IDEA
 
