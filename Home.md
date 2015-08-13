@@ -29,6 +29,7 @@ _- Dan, Ivan, Ping, Nadav and Astrid - the Project Buendia team_
  * [[Testing]]
  * [[Releases]]
  * [[Processes and Tools]]
+ * [[Some areas volunteers could contribute to]]
  * [[Future Extensions]]
  * [[Areas of Concern]]
 * Build and Deployment
