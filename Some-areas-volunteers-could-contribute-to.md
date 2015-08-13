@@ -10,27 +10,27 @@ These are some things that the core team will be working on that could benefit f
 
 ### DevOps and SysOps
 
-* Set up and configuration of Intel Edison micro-servers - see [[Setting up an Edison]]
-* Code testing (unit testing, integration testing, performance / load testing) - see [[Testing]]
-* Field-ready hardware kit preparation - servers, wi-fi, power, etc. - see [[Upon Receiving Your Gear]]
-* Server hardware testing
+* **Set up and configuration of Intel Edison** micro-servers - see [[Setting up an Edison]]
+* **Code testing** (unit testing, integration testing, performance / load testing) - see [[Testing]]
+* **Field-ready hardware kit preparation** - servers, wi-fi, power, etc. - see [[Upon Receiving Your Gear]]
+* **Server hardware testing**
 
 ### Supporting the software engineer process
 
-* User documentation
-* Code documentation - see [[Getting Started]]
-* System testing / bug hunter (testing the application manually as if you were a user, trying to break it + documenting what goes wrong + approving that a feature is done and works as needed) - see [[Testing]]
+* **User documentation**
+* **Code documentation** - see [[Getting Started]]
+* **System testing / bug hunter** (testing the application manually as if you were a user, trying to break it + documenting what goes wrong + approving that a feature is done and works as needed) - see [[Testing]]
 
 ### Front-end Development
 
-* Web graphing e.g. using SVG in Webview on Android
-* Web view widgets, UI, information visualisation, dashboards, etc. (HTML, Javascript, Pebble templates, Java on Android)
-* Meds and Orders - developing efficient interfaces for prescribing and administration of Orders (Medications, Treatments, etc.) - see [[Meds and Orders Implementation Notes]]
+* **Web graphing** e.g. using SVG in Webview on Android
+* **Web view widgets, UI, information visualisation, dashboards, etc.** (HTML, Javascript, Pebble templates, Java on Android)
+* **Meds and Orders** - developing efficient interfaces for prescribing and administration of Orders (Medications, Treatments, etc.) - see [[Meds and Orders Implementation Notes]]
 
 ### Back-end Development
 
-* Server-server Sync (Debian / MySql / Tomcat / OpenMRS) - see [[Client Sync]]
-* Development of [Buendia OpenMRS module](https://github.com/projectbuendia/buendia/wiki/System-Overview#buendia-server-module)
+* **Server-server Sync** (Debian / MySql / Tomcat / OpenMRS) - see [[Client Sync]]
+* **Development of [Buendia OpenMRS module](https://github.com/projectbuendia/buendia/wiki/System-Overview#buendia-server-module)**
 
 ## Added value tasks
 
@@ -38,28 +38,28 @@ These are tasks where volunteers could take on a small independent feature or pi
 
 ### Design
 
-* Logo design
+* **Logo design**
 
 ### Development
 
-* RFID on Android - see [[RFID Patient Identification notes]]
-* Thumbprint identification (probably as a separate app)
-* Integrating patient photos
-* Building clinical diagnosis tools and widgets e.g. Keith-Edwards (Tuberculosis clinical diagnostic scorecard - maybe using ODK + xforms or webview, HTML, javascript)
-* Auxiliary applications - calculators, timers, etc.
-* Focused purpose applications e.g. just for inputting test results
-* Visualisation and mapping of aggregated data (programme-level) - either directly from an OpenMRS database or from a CSV export
-* Web portal to navigate and visualise aggregate data (field-level - project-level) - for Medical Team Leader [MTL] to analyse 
-* Internationalising (setting up internationalisation framework, converting all strings to translatable strings) - see [Internationalization](https://github.com/projectbuendia/buendia/wiki/Client-Refactoring#internationalization)
-* Building Paediatric Early Warning Score (PEWS) system
+* **RFID on Android** - see [[RFID Patient Identification notes]]
+* **Thumbprint identification** (probably as a separate app)
+* **Integrating patient photos**
+* **Building clinical diagnosis tools** and widgets e.g. Keith-Edwards (Tuberculosis clinical diagnostic scorecard - maybe using ODK + xforms or webview, HTML, javascript)
+* **Auxiliary applications** - calculators, timers, etc.
+* **Focused purpose applications** e.g. just for inputting test results
+* **Visualisation and mapping** of aggregated data (programme-level) - either directly from an OpenMRS database or from a CSV export
+* **Web portal** to navigate and visualise aggregate data (field-level - project-level) - for Medical Team Leader [MTL] to analyse 
+* **Internationalising** (setting up internationalisation framework, converting all strings to translatable strings) - see [Internationalization](https://github.com/projectbuendia/buendia/wiki/Client-Refactoring#internationalization)
+* **Building Paediatric Early Warning Score (PEWS) system**
 
 ### DevOps
 
-* Test server sync speed with photos included
+* **Test server sync speed** with photos included
 
-### Non technical
+### Non-technical
 
-* Translating the app into French, possibly other languages too
+* **Translating the app** into French, possibly other languages too
 
 ## Some longer term ideas
 
