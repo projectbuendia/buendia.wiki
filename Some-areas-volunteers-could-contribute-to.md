@@ -69,3 +69,8 @@ These would be suitable for someone wanting to take on a longer-term piece of wo
 * Fuzzy matching for geography
 * Statistical analysis of aggregate data to understand different types of malnutrition
 * Research IoT (Internet of Things) connected devices to automatically monitor key vital signs in medical humanitarian settings - e.g. networked PulseOx - with alarm to ring when child is deteriorating
+
+Also see:
+
+* [[Future Extensions]]
+* [[Areas of Concern]]
