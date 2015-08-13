@@ -1,5 +1,17 @@
 Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-source medical record system designed for relief missions. It was originally created in collaboration with [MSF](http://msf.org/) in response to the [2014 Ebola epidemic in West Africa](http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa).  This page is the main starting point for all project documentation.
 
+## August 2015 / Welcome new contributors!
+
+Thank you so much for your interest in joining us to adapt Project Buendia for Nutrition.
+
+Right now we are doing the following:
+* Interviewing medical and nutritional experts to understand the context and needs
+* Prototyping new features and testing with users
+* Ramping up the team - first of all we need a **full-time Lead Project Maintainer** to take charge of coordinating the open source contributors, allocating tasks, leading code reviews, and so on - if this sounds like you, please fill in the [application form](http://goo.gl/forms/QpLBc9mYxC).
+* Preparing for a first round of field testing in September
+
+- Dan, Ivan, Ping, Nadav and Astrid - the Project Buendia team
+
 ## For product managers and designers
 * [Product Management and Design](https://drive.google.com/open?id=0B3dUvO2IioA9fl9iTmx0NXVmRE1lV2xOZWlfRjBwblFxSWlXU3NMRnF5YUQ5T2pfSVNIVHc&authuser=0) — the project's history, priorities, goals, user research, design artifacts, and reference materials.
 
