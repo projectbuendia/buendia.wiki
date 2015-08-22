@@ -8,6 +8,7 @@ About the software<br>
 
 For developers<br>
 [[Getting Started]]
+[[Automated Functional Testing]]
 
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
