@@ -4,8 +4,8 @@ Buendia consists of a client app and a server module, developed separately.  For
 
 Instructions for new developers:
 
-* [Setting Up for Client Development](https://github.com/projectbuendia/client/blob/dev/README.md)
+* [Client Development](https://github.com/projectbuendia/client/blob/dev/README.md)
 
-* [Setting Up for Server Development](https://github.com/projectbuendia/buendia/blob/dev/openmrs/README.md)
+* [Server Development](https://github.com/projectbuendia/buendia/blob/dev/openmrs/README.md)
 
 Continue with [[How to Develop]].
