@@ -1,3 +1,5 @@
-[[Releasing a Server Build]]
+See one of the pages below for the relevant procedure to follow.
 
-[[Releasing a Client Build]]
+[[Server Release Procedure]]
+
+[[Client Release Procedure]]
