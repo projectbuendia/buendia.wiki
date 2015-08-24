@@ -7,7 +7,7 @@ About the software<br>
 [[Server Platform]]
 
 For developers<br>
-[[Getting Started]]
+[[Getting Started]]<br>
 [[Automated Functional Testing]]
 
 For field users<br>
