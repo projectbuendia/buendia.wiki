@@ -3,7 +3,8 @@
 #### Fight verbosity
   - Lines and characters are valuable; eliminate or minimize redundant information.
   - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the thing */` for `getThing()`) or the exact semantics of the code (e.g. `/** Increment i. */` for `i += 1`).
-  - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
+  - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).
+  - Avoid using mostly similar names where reasonable.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
 
 #### Line breaks
   - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
