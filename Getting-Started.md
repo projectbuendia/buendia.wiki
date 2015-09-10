@@ -8,4 +8,6 @@ Instructions for new developers:
 
 * [Server Development](https://github.com/projectbuendia/buendia/blob/dev/openmrs/README.md)
 
+* [[Java Style]]
+
 Continue with [[How to Develop]].
