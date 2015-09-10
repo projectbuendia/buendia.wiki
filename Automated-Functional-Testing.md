@@ -4,9 +4,13 @@ To automate this process, we use Jenkins, running at jenkins.projectbuendia.org,
 
 Jenkins has a `integration-dev` job that runs an integration test by installing the latest server build at integration.projectbuendia.org, installing the latest client build on a tablet, and then running all the functional tests on the tablet, with that client running against that server.
 
-For this job to work, there must be a **Jenkins node** set up to run these tests—that is, a Linux machine that remains up all the time, communicates with Jenkins, and has an attached tablet.  Here's how to set up such a node.  This procedure has been tested with Ubuntu 14.04.
+For this job to work, there must be a **Jenkins node** set up to run these tests—that is, a Linux machine that remains up all the time, communicates with Jenkins, and has an attached tablet.
 
-## Logged in as root
+## Setting up a new Jenkins node
+
+If you need to add a new node, this is how to do it.  This procedure has been tested with Ubuntu 14.04.
+
+### Logged in as root
 
   * Install JDK 7 with the command:<br>
     `apt-get install openjdk-7-jdk`
@@ -16,7 +20,7 @@ For this job to work, there must be a **Jenkins node** set up to run these tests
     `/opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter android-21,build-tools-19.1.0,extra-android-support,extras-android-m2repository,platform-tools`
   * Add a user named "buendia" with the home directory `/home/buendia`
 
-## Logged in as buendia
+### Logged in as buendia
 
   * Append this line to `/home/buendia/.bashrc`:
 
@@ -30,7 +34,7 @@ For this job to work, there must be a **Jenkins node** set up to run these tests
 ```ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
 ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out```
 
-## In Jenkins settings
+### In Jenkins settings
 
   * In a browser, go to http://jenkins.projectbuendia.org/ and log in.
 
@@ -42,7 +46,7 @@ ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out``
 
   * Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.
 
-## With your tablet
+### With your tablet
 
   * Connect the tablet to your machine with a USB cable.
   * Answer the prompt to allow USB debugging.
