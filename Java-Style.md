@@ -1,0 +1,25 @@
+
+
+#### Fight verbosity
+  - Lines and characters are valuable; eliminate or minimize redundant information.
+  - Never write JavaDoc or comments that duplicate the name of a class or method.
+  - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).
+
+#### Line breaks
+  - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
+  - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
+  - `/** When JavaDoc fits on one line, write it in single-line style. */`
+  - Generally avoid a line break after `@Override`.
+
+#### Whitespace
+  - Indent with spaces only, never tab characters.
+  - Indent blocks by 4 spaces and also indent continuation lines by 4 spaces.
+  - Never use multiple spaces within code; use just one.
+  - Spaces inside braces that surround code, e.g. `void doNothing() { }`.
+  - No spaces inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
+  - Commas between elements get one space after and no spaces before.
+  - Spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
+
+#### Naming
+  - Use the "m" prefix for names of instance members and "s" for names of static members.
+  - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
