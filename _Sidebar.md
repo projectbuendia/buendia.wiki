@@ -8,6 +8,8 @@ About the software<br>
 
 For developers<br>
 [[Getting Started]]<br>
+[[OpenMRS Basics]]<br>
+[[Buendia and OpenMRS]]<br>
 [[Automated Functional Testing]]
 
 For field users<br>
