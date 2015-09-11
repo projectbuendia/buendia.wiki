@@ -1,6 +1,6 @@
-Running the functional tests once is straightforward in Android Studio: create a Run Configuration that runs all tests in the androidTest/ directory, then plug in a tablet and click Run.
+If you just want to run the functional tests once, it's straightforward in Android Studio: create a Run Configuration that runs all tests in the androidTest/ directory, then plug in a tablet and click Run.
 
-This page is about how we automate this process using Jenkins.  Our Jenkins server at jenkins.projectbuendia.org automatically builds and tests both the client and the server whenever new commits are pushed to GitHub.
+This page is about how we automate the testing process using Jenkins.  Our Jenkins server at jenkins.projectbuendia.org automatically builds and tests both the client and the server whenever new commits are pushed to GitHub, helping us catch bugs quickly.  Although the functional tests take the most work to maintain, they also produce the most value — they save us a great deal of time that would be spent manually tapping and swiping to test everything when we release a new APK.
 
 Jenkins has a `integration-dev` job that runs an integration test by installing the latest server build at integration.projectbuendia.org, installing the latest client build on a tablet, and then running all the functional tests on the tablet, with that client running against that server.
 
