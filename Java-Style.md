@@ -9,7 +9,8 @@
 #### Naming
   - In general, class names should be nouns and method names should be verbs or verb phrases.
   - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
-  - Never use a plural name for a class.  Avoid plural names for variables that are not collections and not iterable.
+  - Avoid plural names for variables that are not collections and not iterable.
+  - Avoid using plural names for instantiated classes.  In general, use plural names for static classes (e.g. `Lists`, `FooUtils`).
   - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
   - Use the "m" prefix for names of instance members and "s" for names of static members.
   - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
