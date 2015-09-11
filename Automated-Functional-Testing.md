@@ -47,19 +47,20 @@ ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out
 
 ### In Jenkins settings
 
-  * In a browser, go to http://jenkins.projectbuendia.org/ and log in.
+In a browser, go to http://jenkins.projectbuendia.org/ and log in.
 
   * Click Jenkins > Manage Jenkins > Manage Nodes > New node
-  * Select Dumb Slave
+  * Enter a name for your node
+  * Select Dumb Slave and click OK
   * For **Remote root directory** enter "/home/buendia"
   * For **Labels** enter "android-test"
+  * Select "Only build jobs with label restrictions matching this node"
   * For **Launch method** select Java Web Start
 
-  * Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.
+Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.
 
 ### With your tablet
 
-  * Connect the tablet to your machine with a USB cable.
-  * Answer the prompt to allow USB debugging.
+Connect the tablet to your machine with a USB cable and answer the prompt to allow USB debugging.
 
 Now you're all set.  Just make sure `slave.jar` is always running.  When Jenkins has an Android test job to run, it will launch the job on your machine.
