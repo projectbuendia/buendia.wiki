@@ -12,27 +12,38 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
 ### Logged in as root
 
-  * Install JDK 7 with the command:<br>
-    `apt-get install openjdk-7-jdk`
+  * Install JDK 7 with the command:
+    ```apt-get install openjdk-7-jdk```
+
   * Download the [Android SDK for Linux](https://developer.android.com/sdk/index.html#Other) ("SDK Tools Only").
+
   * Go to the `/opt` directory and unpack the tar file you downloaded.
-  * Install the necessary platform packages with the command:<br>
-    `/opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter android-21,build-tools-19.1.0,extra-android-support,extras-android-m2repository,platform-tools`
+
+  * Install the necessary platform packages with the command:
+    ```
+    /opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter \
+        android-21,build-tools-19.1.0,extra-android-support,extras-android-m2repository,platform-tools
+    ```
+
   * Add a user named "buendia" with the home directory `/home/buendia`
 
 ### Logged in as buendia
 
   * Append this line to `/home/buendia/.bashrc`:
 
-```export ANDROID_HOME=/opt/android-sdk-linux```
+    ```
+    export ANDROID_HOME=/opt/android-sdk-linux
+    ```
 
   * Run `ssh-keygen -t dsa` to generate an SSH key (and don't enter any passphrase, just hit Enter twice)
 
   * Get your key in `.ssh/id_dsa.pub` added to the `.ssh/authorized_keys` files for the "jenkins" user on both jenkins.projectbuendia.org and integration.projectbuendia.org.
 
   * Log in to each of those accounts once, answering yes to accept the new host
-```ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
-ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out```
+    ```
+ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
+ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out
+```
 
 ### In Jenkins settings
 
