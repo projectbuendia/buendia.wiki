@@ -8,9 +8,9 @@ About the software<br>
 
 For developers<br>
 [[Getting Started]]<br>
-[[Java Style]]<br>
 [[OpenMRS Basics]]<br>
-[[Buendia and OpenMRS]]
+[[Buendia and OpenMRS]]<br>
+[[Java Style]]<br>
 
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
