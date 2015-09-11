@@ -28,5 +28,5 @@
   - Never use multiple spaces within code; use just one.
   - Spaces inside braces that surround code, e.g. `void doNothing() { }`.
   - No spaces inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
-  - Commas between elements get one space after and no spaces before.
+  - No spaces before and one space after each comma.
   - Spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
