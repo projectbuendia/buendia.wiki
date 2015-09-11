@@ -10,8 +10,7 @@ For developers<br>
 [[Getting Started]]<br>
 [[Java Style]]<br>
 [[OpenMRS Basics]]<br>
-[[Buendia and OpenMRS]]<br>
-[[Automated Functional Testing]]
+[[Buendia and OpenMRS]]
 
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
