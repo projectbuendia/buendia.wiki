@@ -19,7 +19,7 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
   * Go to the `/opt` directory and unpack the tar file you downloaded.
 
-  * Install the necessary platform packages with the command:
+  * Install the necessary platform packages with this command (and type "y" to accept the license):
     ```
     /opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter \
         android-21,build-tools-19.1.0,extra-android-support,extras-android-m2repository,platform-tools
