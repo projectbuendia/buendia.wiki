@@ -51,11 +51,13 @@ In a browser, go to http://jenkins.projectbuendia.org/ and log in.
 
   * Click Jenkins > Manage Jenkins > Manage Nodes > New node
   * Enter a name for your node
-  * Select Dumb Slave and click OK
+  * Select Dumb Slave
+  * Click OK
   * For **Remote root directory** enter "/home/buendia"
   * For **Labels** enter "android-test"
   * Select "Only build jobs with label restrictions matching this node"
   * For **Launch method** select Java Web Start
+  * Click Save
 
 Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.
 
