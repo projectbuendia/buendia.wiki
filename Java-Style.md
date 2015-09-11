@@ -7,8 +7,8 @@
   - Avoid using mostly repetitive names where reasonable.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
 
 #### Naming
-  - In general, class names should be nouns and method names should be verbs or verb phrases.
-  - Avoid using plural names for instantiated classes.  In general, use plural names for static classes (e.g. `Lists`, `FooUtils`).
+  - Class names should be nouns and method names should be verbs or verb phrases.
+  - For normal classes, never use plural names.  For static classes, generally use plural names (e.g. `Lists`, `FooUtils`).
   - If a package name describes what the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
   - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
   - Avoid plural names for variables that are not collections and not iterable.
