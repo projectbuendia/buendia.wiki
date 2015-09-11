@@ -1,5 +1,6 @@
 The pages below give more information about the OpenMRS server and the Buendia server module that runs on the OpenMRS server.
 
+* [[OpenMRS Basics]]
 * [[Buendia REST API Spec]]
 * [[Mapping to the OpenMRS Data Model]]
 * [[Rationale for the XForms/REST Hybrid Design]]
