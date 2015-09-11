@@ -7,10 +7,12 @@
   - Avoid using mostly repetitive names where reasonable.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
 
 #### Naming
+  - In general, class names should be nouns and method names should be verbs or verb phrases.
+  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
+  - Never use a plural name for a class.  Avoid plural names for variables that are not collections and not iterable.
+  - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
   - Use the "m" prefix for names of instance members and "s" for names of static members.
   - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
-  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.  Avoid plural names for things that are not collections and not iterable.
-  - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
 
 #### Line breaks
   - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
