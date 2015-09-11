@@ -1,5 +1,11 @@
 OpenMRS provides a large and quite complex data model for medical records.  The data is stored (using Hibernate) in a SQL database; Buendia deployments configure OpenMRS to use MySQL.
 
+Handy places to look for information:
+  - Descriptions of all the service interfaces: [JavaDoc for org.openmrs.api](http://resources.openmrs.org/doc/org/openmrs/api/package-summary.html)
+  - Service implementations: [org.openmrs.api.impl.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/api/impl)
+  - Validation rules: [org.openmrs.validator.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/validator)
+  - [OpenMRS Talk](https://talk.openmrs.org/), where you can ask technical questions and search previous discussions
+
 ## Services and models
 
 The OpenMRS API consists mainly of **service interfaces**, each of which provides access to instances of related **model classes**.  For example, there is a `Person` model class, and among other properties it has a birthdate accessed via `getBirthdate()` and `setBirthDate(Date)`.  There is a corresponding `PersonService` interface for getting `Person` objects from the database and storing them into the database, and the implementation of this interface is obtainable from the global `Context` object.  Thus, setting the birthdate of an existing `Person` looks like this:
@@ -18,11 +24,7 @@ person.setBirthdate(new Date(2000, 1, 1));
 service.savePerson(person);
 ```
 
-The model classes and services all follow this basic pattern.  Handy places to look for information:
-  - Descriptions of all the service interfaces: [JavaDoc for org.openmrs.api](http://resources.openmrs.org/doc/org/openmrs/api/package-summary.html)
-  - Service implementations: [org.openmrs.api.impl.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/api/impl)
-  - Validation rules: [org.openmrs.validator.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/validator)
-  - [OpenMRS Talk](https://talk.openmrs.org/), where you can ask technical questions and search previous discussions
+The model classes and services all follow this basic pattern.
 
 See [[Buendia and OpenMRS]] for more on how we make use of the OpenMRS data model in this project.
 
@@ -35,4 +37,3 @@ These IDs are small and convenient for the SQL database to use, but they are onl
 Although OpenMRS uses the term "UUID" throughout, be warned that the name is misleading!  **This identifier is not a UUID** in the standard sense (i.e. a [128-bit value with a specific canonical representation](https://en.wikipedia.org/wiki/Universally_unique_identifier) as defined in [RFC 4122](https://tools.ietf.org/html/rfc4122).  It is in fact **an arbitrary string**.  Many of the UUIDs you will come across in OpenMRS do look like standard UUIDs in the form "de305d54-75b4-431b-adb2-eb6b9e546014"  There are also others that are nothing like UUIDs, such as "5088AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA".
 
 ## Concepts
-
