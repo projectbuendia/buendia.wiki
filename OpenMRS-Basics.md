@@ -18,20 +18,10 @@ person.setBirthdate(new Date(2000, 1, 1));
 service.savePerson(person);
 ```
 
-The model classes and services all follow this basic pattern.  Useful places to look for information:
+The model classes and services all follow this basic pattern.  Handy places to look for information:
   - Descriptions of all the service interfaces: [JavaDoc for org.openmrs.api](http://resources.openmrs.org/doc/org/openmrs/api/package-summary.html)
-  - Service implementations: [GitHub in org.openmrs.api.impl](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/api/impl)
-  - Validation rules: [GitHub in org.openmrs.validator](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/validator)
+  - Service implementations: [org.openmrs.api.impl.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/api/impl)
+  - Validation rules: [org.openmrs.validator.* on GitHub](https://github.com/openmrs/openmrs-core/tree/master/api/src/main/java/org/openmrs/validator)
+  - [OpenMRS Talk](https://talk.openmrs.org/), where you can ask technical questions and search previous discussions
 
-## 
-
-The core parts of the OpenMRS data model that we use are:
-  - Personal details of patients: `PersonService` (`Person`, `PersonName`, `PersonAttribute`) and `PatientService` (`Patient`, `PatientIdentifier`)
-  - Rooms or buildings where patients are placed: `LocationService` (`Location`)
-  - Medical observations, such as vital signs and symptoms: `EncounterService` (`Encounter`, `Obs`)
-  - Forms, for entering observations and customizing the UI: `FormService` (`Form`, `Field`, `FormField`)
-  - Orders, such as treatments, medications, tests, or other procedures: `OrderService` (`Order`)
-  - Clinicians, to identify who made observations or gave orders: `ProviderService` (`Provider`)
-  - Concepts, which represent the observed information: `ConceptService` (`Concept`, `ConceptName`)
-
-There is much more to these services, but we primarily use just these parts, and also simplify and consolidate them to some extent in our UX to keep things easy for our users.
+See [[OpenMRS and Buendia]] for more on how we make use of the OpenMRS data model in this project.
