@@ -22,9 +22,12 @@
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Generally avoid a line break after `@Override`.
 
-#### Whitespace
+#### Indentation
   - Indent with spaces only, never tab characters.
   - Indent blocks by 4 spaces; also indent continuation lines by 4 spaces.
+  - If parentheses become deeply nested, feel free to indent their contents and arrange the parentheses as you would do with braces (line break immediately after the open paren, indent the contents, closing paren at the beginning of a new line).
+
+#### Whitespace
   - Never use multiple spaces within code; use just one.
   - Spaces inside braces that surround code, e.g. `void doNothing() { }`.
   - No spaces inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
