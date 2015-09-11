@@ -24,7 +24,7 @@ If you need to add a new node, this is how to do it.  This procedure has been te
   * Install the necessary platform packages with this command (and type "y" to accept the license):
     ```
     /opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter \
-        android-21,build-tools-19.1.0,extra-android-support,extras-android-m2repository,platform-tools
+        android-21,build-tools-19.1.0,extra-android-support,extra-android-m2repository,platform-tools
     ```
 
   * Add a user named "buendia" with the home directory `/home/buendia`
