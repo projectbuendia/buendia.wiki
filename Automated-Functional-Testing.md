@@ -19,6 +19,8 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
   * Go to the `/opt` directory and unpack the tar file you downloaded.
 
+  * Try `/opt/android-sdk-linux/platform-tools/adb`.  If you see "No such file or directory" even though the file exists, you might need to install libraries with `apt-get install libc6-i386 lib32stdc++6`. 
+
   * Install the necessary platform packages with this command (and type "y" to accept the license):
     ```
     /opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter \
