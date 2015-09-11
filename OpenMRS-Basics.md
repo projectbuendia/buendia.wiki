@@ -1,7 +1,5 @@
 OpenMRS provides a large and quite complex data model for medical records.  The data is stored (using Hibernate) in a SQL database; Buendia deployments configure OpenMRS to use MySQL.
 
-## Services and models
-
 The OpenMRS API consists mainly of **service interfaces**, each of which provides access to instances of related **model classes**.  For example, there is a `Person` model class, and among other properties it has a birthdate accessed via `getBirthdate()` and `setBirthDate(Date)`.  There is a corresponding `PersonService` interface for getting `Person` objects from the database and storing them into the database, and the implementation of this interface is obtainable from the global `Context` object.  Thus, setting the birthdate of an existing `Person` looks like this:
 
 ```
