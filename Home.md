@@ -41,7 +41,9 @@ _- Dan, Ivan, Ping, Nadav and Astrid - the Project Buendia team_
  * [[QA]]
 
 ## For gear prep staff
-* [Production](https://drive.google.com/open?id=0B3dUvO2IioA9fkU3UmYtb3JrZWFtTV8tV24yYTI5NUpLUmNUenZJNWpLSDBlV01KWUNxcmc&authuser=0) (work in progress) — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
+— Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
+ * [[Setting Up an Edison]]
+ * [[Software Install and Configuration]]
 
 ## For field users
 * [[Upon Receiving Your Gear]]
