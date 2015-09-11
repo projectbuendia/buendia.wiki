@@ -1,4 +1,4 @@
-OpenMRS provides a large and quite complex relational data model for medical records, and a Java implementation that uses Hibernate and can work with a few different SQL databases.  Buendia deployments use MySQL.
+OpenMRS provides a large and quite complex relational data model for medical records, and a Java implementation that uses Hibernate to integrate with a few different SQL databases.  Buendia deployments use MySQL.
 
 Handy places to look for information:
   - Descriptions of all the service interfaces: [JavaDoc for org.openmrs.api](http://resources.openmrs.org/doc/org/openmrs/api/package-summary.html)
