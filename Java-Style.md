@@ -6,6 +6,12 @@
   - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).
   - Avoid using mostly repetitive names where reasonable.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
 
+#### Naming
+  - Use the "m" prefix for names of instance members and "s" for names of static members.
+  - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.
+  - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should usually be named `conceptsByUuid`.  The shorter name `concepts` is also good for a map if there are no other collections of Concepts in scope.
+
 #### Line breaks
   - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
@@ -20,7 +26,3 @@
   - No spaces inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
   - Commas between elements get one space after and no spaces before.
   - Spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
-
-#### Naming
-  - Use the "m" prefix for names of instance members and "s" for names of static members.
-  - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
