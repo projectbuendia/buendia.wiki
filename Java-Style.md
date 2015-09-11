@@ -9,7 +9,7 @@
 #### Naming
   - Use the "m" prefix for names of instance members and "s" for names of static members.
   - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
-  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.
+  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Avoid plural names for things that are not collections and not iterable.
   - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should usually be named `conceptsByUuid`.  The shorter name `concepts` is also good for a map if there are no other collections of Concepts in scope.
 
 #### Line breaks
