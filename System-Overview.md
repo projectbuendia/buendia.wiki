@@ -1,6 +1,6 @@
 The Buendia application software consists of these components, described in detail in later sections:
 * **OpenMRS server**: an open-source medical records system that is designed for extensibility, data uniformity, and ease of data collection
-  * [[Buendia and the OpenMRS data model]]
+  * [[Buendia and OpenMRS]]
   * [[Concepts and their UI strings]]
 * **Buendia server module**: an OpenMRS module used to provide a custom REST interface to OpenMRS data
 * **Buendia Android client**: Android application for recording and viewing patient records
