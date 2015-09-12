@@ -38,7 +38,7 @@ Each patient can have an arbitrary number of identifiers, as well, to accommodat
 
 ## 3. Locations
 
-OpenMRS locations can have other locations as their parents, so locations can be arranged in an arbitrary tree hierarchy.  To keep things simple and easy to configure, Buendia assumes that there are just two levels in the tree.  For an Ebola center this represents tents within zones; in a hospital setting it could represent rooms within wards.  The top level typically corresponds to some kind of difference in the type of care that a patient is getting (e.g. in the ICU or not).
+OpenMRS locations can have other locations as their parents, so locations can be arranged in an arbitrary tree hierarchy.  However, to keep things simpler and easier to configure, Buendia assumes that there are exactly two levels in the tree.  For an Ebola center this represents tents within zones; in a hospital setting it could represent rooms within wards.  The top level typically corresponds to some kind of difference in the type of care that a patient is getting (e.g. in the ICU or not).
 
 ## 4. Observations
 
