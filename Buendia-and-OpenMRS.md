@@ -1,15 +1,32 @@
 The core parts of the OpenMRS data model that we use are:
-  - Personal details of patients: `PersonService` (`Person`, `PersonName`, `PersonAttribute`) and `PatientService` (`Patient`, `PatientIdentifier`)
-  - Rooms or buildings where patients are placed: `LocationService` (`Location`)
-  - Medical observations, such as vital signs and symptoms: `EncounterService` (`Encounter`, `Obs`)
-  - Forms, for entering observations and customizing the UI: `FormService` (`Form`, `Field`, `FormField`)
-  - Orders, such as treatments, medications, tests, or other procedures: `OrderService` (`Order`)
-  - Clinicians, to identify who made observations or gave orders: `ProviderService` (`Provider`)
-  - Concepts, which represent the observed information: `ConceptService` (`Concept`, `ConceptName`)
+
+1. Clinicians, to identify who made observations or gave orders:
+   - `ProviderService` (`Provider`)
+2. Personal details of patients:
+   - `PersonService` (`Person`, `PersonName`, `PersonAttribute`)
+   - `PatientService` (`Patient`, `PatientIdentifier`)
+3. Rooms or buildings where patients are placed:
+   - `LocationService` (`Location`)
+4. Medical observations, such as vital signs and symptoms:
+   - `EncounterService` (`Encounter`, `Obs`)
+5. Concepts, which represent the observed information:
+   - `ConceptService` (`Concept`, `ConceptName`)
+6. Orders, such as treatments, medications, tests, or other procedures:
+   - `OrderService` (`Order`)
+7. Forms, for entering observations and customizing the UI:
+   - `FormService` (`Form`, `Field`, `FormField`)
 
 There is much more to these services, but we primarily use just these parts, and also simplify and consolidate them to some extent in our UX to keep things easy for our users.
 
-## Patients
+## 1. Clinicians
+
+The tablet app is designed to be used by all people involved in providing medical care to patients ("clinicians" is a convenient shorthand for "doctors and nurses", though the user audience might also include other people who carry out procedures such as lab technicians or sanitation staff).  In the app's user interface and source code, these are called "users".
+
+In OpenMRS, the `Provider` class is what represents these people (think of "care provider").  Our "users" are OpenMRS "providers"; the `users` table in the app corresponds to `Provider` models accessed through the `ProviderService`.
+
+OpenMRS also has a `UserService` and a `User` model class, which represent the accounts (with usernames and passwords) that are used to log in to the OpenMRS web UI and to authenticate requests to OpenMRS REST APIs.  These accounts are **not** related to our app's users.  Because all our users log in without passwords, it doesn't make sense for each of them to have their own OpenMRS username and password.  Instead we have just a single OpenMRS `User`, with one username and one password, used for all API requests by all tablets.  During the ebola response, we decided that the convenience and speed of one-click login (just tap your initials) outweighed the security benefits of passwords, and in our threat model the tablets were interchangeable (tablets move arbitrarily around the facility, and anybody can grab any tablet), so security was based on physical control of the tablets themselves.  In future, changes to these assumptions and security priorities might lead to using a separate OpenMRS `User` for each clinician, though that's only one of several possible ways to implement per-clinician passwords.
+
+## 2. Patients
 
 The OpenMRS `Person` class is used to represent personal details of both patients and clinicians.  The `Patient` class just extends this a bit by adding a patient identifier.
 
