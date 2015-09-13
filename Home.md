@@ -15,7 +15,6 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
  * [[Testing]]
  * [[Releases]]
  * [[Processes and Tools]]
- * [[Some areas volunteers could contribute to]]
  * [[Future Extensions]]
  * [[Areas of Concern]]
 * Build and Deployment
