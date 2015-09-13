@@ -33,6 +33,7 @@
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Avoid a line break after `@Override`.
+  - Place the `@Nullable` or `@NonNull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@NonNull String bar)`.
 
 #### Indentation
   - Indent with spaces only, never tab characters.
