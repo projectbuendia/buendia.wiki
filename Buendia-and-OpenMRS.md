@@ -1,4 +1,4 @@
-The core parts of the OpenMRS data model that we use are:
+These are the kinds of information we store in OpenMRS, together with the relevant service interfaces and model classes in the OpenMRS API that we use:
 
 1. Clinicians, to identify who made observations or gave orders:
    - `ProviderService` (`Provider`)
@@ -16,7 +16,7 @@ The core parts of the OpenMRS data model that we use are:
 7. Forms, for entering observations and customizing the UI:
    - `FormService` (`Form`, `Field`, `FormField`)
 
-There is much more to these services, but we primarily use just these parts, and also simplify and consolidate them to some extent in our UX to keep things easy for our users.
+There is much more to these services, but we primarily use just these parts, and also simplify and consolidate them to some extent to keep the user experience clean and easy.
 
 ## 1. Clinicians
 
