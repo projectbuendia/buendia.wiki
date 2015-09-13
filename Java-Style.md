@@ -31,10 +31,8 @@
   - Within methods, define variables as close as possible to the scope in which they are used.
   - Place the `@Nullable` or `@NonNull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@NonNull String bar)`.
 
-
-
 #### Line breaks
-  - Use single-line `if` or `else` when the entire body is just `break`, `continue`, or `return`.
+  - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return`.
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Avoid a line break after `@Override`.
