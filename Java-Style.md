@@ -1,5 +1,3 @@
-
-
 #### Fight verbosity
   - Lines and characters are valuable; eliminate or minimize redundant information.
   - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the thing */` for `getThing()`) or the semantics of the code (e.g. `/** Increment i. */` for `i += 1`).
@@ -14,22 +12,36 @@
   - Avoid plural names for variables that are not collections and not iterable.
   - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
   - Use the "m" prefix for names of instance members and "s" for names of static members.
-  - Form camel-case names by capitalizing based on where you would put spaces in normal writing, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+  - Form camel-case names by capitalizing based on where spaces would go between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+
+#### Arranging code
+  - Arrange class members in the following order at the top of the class:
+      - public static
+      - public
+      - private static
+      - private
+  - Arrange methods in the following order:
+      - constructor
+      - public static methods
+      - public methods
+      - private static methods
+      - private methods
+  - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
 
 #### Line breaks
   - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
-  - Generally avoid a line break after `@Override`.
+  - Avoid a line break after `@Override`.
 
 #### Indentation
   - Indent with spaces only, never tab characters.
   - Indent blocks by 4 spaces; also indent continuation lines by 4 spaces.
-  - If parentheses become deeply nested, feel free to indent their contents and arrange the parentheses as you would do with braces (line break immediately after the open paren, indent the contents, closing paren at the beginning of a new line).
+  - When there are many indented lines enclosed in parentheses, arrange the parentheses as you would do with braces (line break immediately after the open paren, indented contents, line break immediately before the unindented closing paren).
 
 #### Whitespace
   - Never use multiple spaces within code; use just one.
-  - Spaces inside braces that surround code, e.g. `void doNothing() { }`.
-  - No spaces inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
-  - No spaces before and one space after each comma.
-  - Spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
+  - Use spaces inside braces that surround code, e.g. `void doNothing() { }`.
+  - Do not use spaces immediately inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
+  - Use no spaces before and one space after each comma.
+  - In general, use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
