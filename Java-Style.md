@@ -18,14 +18,14 @@
   - Arrange class members in the following order at the top of the class:
       - public static
       - public
-      - private static
-      - private
+      - non-public static
+      - non-public
   - Arrange methods in the following order:
       - constructor
       - public static methods
       - public methods
-      - private static methods
-      - private methods
+      - non-public static methods
+      - non-public methods
   - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
 
 #### Line breaks
