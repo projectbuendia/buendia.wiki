@@ -37,4 +37,4 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
 * **Advanced**: [[Changing Wifi Settings]]
 
 ## For new contributors
-* Recently joined the project?  See the (slightly out of date) [[Welcome new contributors]] page.
+* Recently joined the project?  See the (slightly out of date) [[Welcome new contributors!]] page.
