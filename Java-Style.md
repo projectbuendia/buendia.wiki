@@ -38,6 +38,7 @@
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Avoid a line break after `@Override`.
+  - When line-breaking a long expression, put the operator (e.g. `+`, `&&`, `.`) at the beginning of the next line.
 
 #### Indentation
   - Indent with spaces only, never tab characters.
