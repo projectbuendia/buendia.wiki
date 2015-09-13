@@ -3,6 +3,7 @@
   - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the thing */` for `getThing()`) or the semantics of the code (e.g. `/** Increment i. */` for `i += 1`).
   - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).
   - Avoid using highly repetitive names, as they are harder to tell apart.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
+  - If a variable is defined and then used only once, consider eliminating the variable and substituting it into the place where it is used.
 
 #### Naming
   - Class names should be nouns and method names should be verbs or verb phrases.
@@ -27,13 +28,16 @@
       - non-public static methods
       - non-public methods
   - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
+  - Within methods, define variables as close as possible to the scope in which they are used.
+  - Place the `@Nullable` or `@NonNull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@NonNull String bar)`.
+
+
 
 #### Line breaks
-  - Single-line `if` or `else` is permitted with `break`, `continue`, or `return`.
+  - Use single-line `if` or `else` when the entire body is just `break`, `continue`, or `return`.
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Avoid a line break after `@Override`.
-  - Place the `@Nullable` or `@NonNull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@NonNull String bar)`.
 
 #### Indentation
   - Indent with spaces only, never tab characters.
