@@ -11,7 +11,7 @@ The tablet should be configured to automatically update itself from the server i
 To update the tablet with the latest version of the app:
 
 * You should have a shortcut to "Jenkins" on the home screen of your app. Click on it
-![Jenkins](https://wiki.jenkins-ci.org/download/attachments/2916393/headshot.png =50x)
+<img src="https://wiki.jenkins-ci.org/download/attachments/2916393/headshot.png" width="50" alt="Jenkins"/>
 * That should take you to http://jenkins.projectbuendia.org/job/client-dev/
 * On that page, under "Last Successful Artifacts" there should be a link to "app-debug.apk" - that's the installation file for the latest version of the app
 * Click on app-debug.apk to download it
