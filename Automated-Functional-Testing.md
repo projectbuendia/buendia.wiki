@@ -43,15 +43,15 @@ If you need to add a new node, this is how to do it.  This procedure has been te
     export ANDROID_HOME=/opt/android-sdk-linux
     ```
 
-  * Run `ssh-keygen -t dsa` to generate an SSH key (and don't enter any passphrase, just hit Enter twice)
+  * Run `ssh-keygen -t dsa` to generate an SSH key and don't enter any passphrase; just hit Enter twice.
 
   * Get your key in `.ssh/id_dsa.pub` added to the `.ssh/authorized_keys` files for the "jenkins" user on both jenkins.projectbuendia.org and integration.projectbuendia.org.
 
-  * Log in to each of those accounts once, answering "yes" to accept the new host.  (So that when Jenkins tries to ssh into these machines, it doesn't get stuck at the ssh prompt waiting for a "yes".)
+  * Log in to each of those accounts once, answering "yes" to accept the new host (so that when Jenkins tries to ssh into these machines, it doesn't get stuck at the ssh prompt waiting for a "yes").  After you've done this once, the host keys will get saved and ssh won't ask for confirmation again.
     ```
-ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
-ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out
-```
+    ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
+    ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out
+    ```
 
 ### In Jenkins settings
 
