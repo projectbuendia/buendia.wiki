@@ -18,16 +18,10 @@ Choose and Download a Virtual Machine Image:
 Buendia Server installed on Ubuntu 15.04 (Vivid Vervet) Server
 (Terminal Only Version ~1.6GB Zipped)
 
-1. **(under construction)** Buendia_Server_Debian
-Buendia Server installed on Debian.
 
-1. **(under construction)** Buendia_Server_Desktop_Ubuntu_Dev
-Buendia Server development environment installed on Ubuntu 15.04 Server
-with Ubuntu Desktop and IntelliJ.
-
-1. **(under construction)** Buendia_Desktop_Ubuntu_Dev
+1. **(under construction)** Buendia_Ubuntu_Dev
 Buendia Client development environment installed on Ubuntu 15.04 Desktop
-with Android Studio.
+with Buendia Server, Buendia Client, Android Studio and IntelliJ.
 
 
 ***
