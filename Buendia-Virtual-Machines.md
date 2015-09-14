@@ -1,6 +1,6 @@
 ***
 # Buendia Virtual Machines
-***
+
 In order to expedite and facilitate the process of development and testing we are creating virtual machines ready for use.
 
 ***
@@ -96,6 +96,5 @@ executed the following commands:
 *  `/buendia/tools/openmrs_setup dev`
 *  `/buendia/tools/openmrs_build`
 
-[ ]'s
 
 Rodrigo
