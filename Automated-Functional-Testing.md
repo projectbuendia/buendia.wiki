@@ -79,8 +79,6 @@ Now you're all set.  Just make sure `slave.jar` is always running.  When Jenkins
 
 If you want to try running the functional tests on your machine directly (without involving Jenkins) to confirm that communication with the tablet is working, you can clone the repo and run `gradlew` like this:
 
-    ```
     git clone --recursive https://github.com/projectbuendia/client
     cd client
     ./gradlew connectedAndroidTest
-    ````
