@@ -1,4 +1,4 @@
-To help you with these style conventions, it is strongly suggested that you import the settings file for your project.  In the "buendia" repo, there is `intellij-idea-settings.jar` for IntelliJ IDEA and in the "client" repo, there is `android-studio-settings.jar` for Android Studio.  You can import them with the File > Import Settings... command, available in both IntelliJ IDEA and in Android Studio.
+To help you with these style conventions, it is strongly suggested that you import the settings file for your project.  In the [buendia repo](https://github.com/projectbuendia/buendia), there is `intellij-idea-settings.jar` for IntelliJ IDEA and in the [client repo](https://github.com/projectbuendia/client) for Android Studio.  You can import them with the **File** > **Import Settings...** command, available in both IntelliJ IDEA and in Android Studio.
 
 #### Fight verbosity
   - Lines and characters are valuable; eliminate or minimize redundant information.
