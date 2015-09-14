@@ -1,5 +1,6 @@
 
 * [[Continuous Integration | Jenkins]]
+* [[Automated Functional Testing]]
 
 The pages below describe the testing strategies for individual components of Buendia.
 
