@@ -65,6 +65,8 @@ share clipboard, use drag and drop and so on.
 ***
 ### Acessing OpenMRS from VM Host
 
+Ubuntu is configured for DHCP. So your IP can change.
+
 Find out your VMs IP address:
 In the VM Guest open a terminal, run `ifconfig` and copy your **IP Address**.
 
