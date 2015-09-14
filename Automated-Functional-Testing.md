@@ -67,7 +67,14 @@ In a browser, go to http://jenkins.projectbuendia.org/ and log in.
   * For **Launch method** select Java Web Start
   * Click Save
 
-Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.
+Then go to the settings page for your newly created node and follow the instructions there to download `slave.jar` and run it on your machine.  To keep it running all the time, you could use a small shell script like this (you'll need to fill in the appropriate URL and secret provided by Jenkins):
+
+    #!/bin/bash
+
+    while true; do
+        java -jar slave.jar -jnlpUrl http://jenkins.projectbuendia.org/computer/.../slave-agent.jnlp -secret ...
+        sleep 1
+    done
 
 ### With your tablet
 
