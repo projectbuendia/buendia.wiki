@@ -74,3 +74,13 @@ Then go to the settings page for your newly created node and follow the instruct
 Connect the tablet to your machine with a USB cable and answer the prompt to allow USB debugging.
 
 Now you're all set.  Just make sure `slave.jar` is always running.  When Jenkins has an Android test job to run, it will launch the job on your machine.
+
+### Troubleshooting
+
+If you want to try running the functional tests on your machine directly (without involving Jenkins) to confirm that communication with the tablet is working, you can clone the repo and run `gradlew` like this:
+
+    ```
+    git clone --recursive https://github.com/projectbuendia/client
+    cd client
+    ./gradlew connectedAndroidTest
+    ````
