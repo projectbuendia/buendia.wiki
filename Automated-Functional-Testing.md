@@ -12,6 +12,9 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
 ### Logged in as root
 
+  * Make sure basic tools are installed:
+    ```apt-get install git```
+
   * Install JDK 7 with the command:
     ```apt-get install openjdk-7-jdk```
 
@@ -19,7 +22,10 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
   * Go to the `/opt` directory and unpack the tar file you downloaded.
 
-  * Try `/opt/android-sdk-linux/platform-tools/adb`.  If you are running 64-bit Ubuntu and see "No such file or directory" even though the file exists, you probably need to install libraries with `apt-get install libc6-i386 lib32stdc++6 zlib1g:i386`. 
+  * Try `/opt/android-sdk-linux/platform-tools/adb`.  If you are running 64-bit Ubuntu and see "No such file or directory" even though the file exists, you probably need to install 32-bit libraries:
+    ```
+    apt-get install libc6-i386 lib32stdc++6 zlib1g:i386
+    ``` 
 
   * Install the necessary platform packages with this command (and type "y" to accept the license):
     ```
