@@ -22,7 +22,7 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
   * Go to the `/opt` directory and unpack the tar file you downloaded.
 
-  * Try `/opt/android-sdk-linux/platform-tools/adb`.  If you are running 64-bit Ubuntu and see "No such file or directory" even though the file exists, you probably need to install 32-bit libraries:
+  * Try `/opt/android-sdk-linux/platform-tools/adb`.  It should print out a long page of help on its various commands and options.  If you are running 64-bit Ubuntu and get a "No such file or directory" error even though the file exists, you probably need to install 32-bit libraries:
     ```
     apt-get install libc6-i386 lib32stdc++6 zlib1g:i386
     ``` 
