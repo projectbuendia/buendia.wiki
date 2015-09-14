@@ -95,6 +95,3 @@ executed the following commands:
 *  `git clone https://github.com/projectbuendia/buendia`
 *  `/buendia/tools/openmrs_setup dev`
 *  `/buendia/tools/openmrs_build`
-
-
-Rodrigo
