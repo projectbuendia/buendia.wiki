@@ -47,7 +47,7 @@ If you need to add a new node, this is how to do it.  This procedure has been te
 
   * Get your key in `.ssh/id_dsa.pub` added to the `.ssh/authorized_keys` files for the "jenkins" user on both jenkins.projectbuendia.org and integration.projectbuendia.org.
 
-  * Log in to each of those accounts once, answering yes to accept the new host
+  * Log in to each of those accounts once, answering "yes" to accept the new host.  (So that when Jenkins tries to ssh into these machines, it doesn't get stuck at the ssh prompt waiting for a "yes".)
     ```
 ssh jenkins@jenkins.projectbuendia.org  # answer yes, then log out
 ssh -p 9022 jenkins@integration.projectbuendia.org  # answer yes, then log out
