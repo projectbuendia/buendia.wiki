@@ -16,20 +16,18 @@
   - Form camel-case names by capitalizing based on where spaces would go between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
 
 #### Arranging code
-  - Arrange class members in the following order at the top of the class:
-      - public static
-      - public
-      - non-public static
-      - non-public
-  - Arrange methods in the following order:
-      - constructor
-      - public static methods
-      - public methods
-      - non-public static methods
-      - non-public methods
+  - Arrange the contents of classes in the following order:
+      - public members (static first)
+      - non-public members (static first)
+      - public inner types (enums, interfaces, classes)
+      - public constructor
+      - public methods (static first)
+      - non-public inner types (enums, interfaces, classes)
+      - non-public constructor
+      - non-public methods (static first)
   - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
   - Within methods, define variables as close as possible to the scope in which they are used.
-  - Place the `@Nullable` or `@NonNull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@NonNull String bar)`.
+  - Place the `@Nullable` or `@Nonnull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@Nonnull String bar)`.  Use javax.annotation.Nullable and javax.annotation.Nonnull.
 
 #### Line breaks
   - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return`.
@@ -37,6 +35,7 @@
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
   - Avoid a line break after `@Override`.
   - When line-breaking a long expression, put the operator (e.g. `+`, `&&`, `.`) at the beginning of the next line.
+  - Keep lines less than 100 characters long.
 
 #### Indentation
   - Indent with spaces only, never tab characters.
