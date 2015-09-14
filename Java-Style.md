@@ -1,21 +1,27 @@
 To help you with these style conventions, it is strongly suggested that you import the settings file for your project.  In the [buendia repo](https://github.com/projectbuendia/buendia), there is `intellij-idea-settings.jar` for IntelliJ IDEA and in the [client repo](https://github.com/projectbuendia/client) for Android Studio.  You can import them with the **File** > **Import Settings...** command, available in both IntelliJ IDEA and in Android Studio.
 
+Once you have applied these settings, the **Reformat Code** command (Command-Option-L on a Mac) will automatically reformat and rearrange code as described here.
+
 #### Fight verbosity
-  - Lines and characters are valuable; eliminate or minimize redundant information.
-  - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the thing */` for `getThing()`) or the semantics of the code (e.g. `/** Increment i. */` for `i += 1`).
-  - Keep names short when context is obvious.  For example, if you have one instance of `AppPatientDelta` in scope, name it `delta` rather than `appPatientDelta` (unless necessary to distinguish it from something else named "delta" in scope).
+  - Lines and characters are valuable and take up space both on the screen and in the mind; spend them wisely and eliminate or minimize redundant information.
+  - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the colour. */` for `getColour()`) or duplicate the semantics of the code (e.g. `/** Increment i. */` for `i += 1`).
+  - Keep names short when context is obvious.  For example, if you are naming a local instance of `ConcertGrandPiano` and there are no other pianos in scope, don't automatically name the variable `concertGrandPiano`; just call it `piano` (or, if you use more characters, spend the characters to convey useful additional meaning).
   - Avoid using highly repetitive names, as they are harder to tell apart.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
-  - If a variable is defined and then used only once, consider eliminating the variable and substituting it into the place where it is used.
+  - If a variable is defined and then used only once in an expression that is not excessively complex, consider eliminating the variable and substituting it into the place where it is used.
 
 #### Naming
   - Class names should be nouns and method names should be verbs or verb phrases.
-  - For normal classes, never use plural names.  For static classes, generally use plural names (e.g. `Lists`, `FooUtils`).
-  - If a package name describes what the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
-  - Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
-  - Avoid plural names for variables that are not collections and not iterable.
-  - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
-  - Use the "m" prefix for names of instance members and "s" for names of static members.
   - Form camel-case names by capitalizing based on where spaces would go between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+  - Classes:
+      - Static classes should generally have plural names (e.g. `Lists`, `FooUtils`).
+      - All other classes should never have plural names.
+  - Packages:
+      - If a package name describes what the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
+  - Variables:
+      - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
+      - Variables that are not collections and not iterable should never have plural names.
+      - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
+      - Use the "m" prefix for names of non-public instance members and "s" for names of non-public static members.  Do not use these prefixes on public members.
 
 #### Arranging code
   - Arrange the contents of classes in the following order:
