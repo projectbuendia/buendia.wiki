@@ -36,9 +36,9 @@ After connecting to your Vagrant Box execute following commands in **PuTTY**.
 * `sudo apt-get install zip`
 * `sudo apt-get install git`
 * `git clone https://github.com/projectbuendia/buendia`
-* `/buendia/tools/openmrs_setup dev`
-* `/buendia/tools/openmrs_build`
-* `/buendia/tools/openmrs_run`
+* `buendia/tools/openmrs_setup dev`
+* `buendia/tools/openmrs_build`
+* `buendia/tools/openmrs_run`
 
 Then go to your Vagrant Box folder and add the following line to your *Vagrantfile*.
 
