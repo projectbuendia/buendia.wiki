@@ -89,7 +89,6 @@ then followed the [Buendia OpenMRS Module Server Installation Instructions](http
 
 executed the following commands:
 
-*  `sudo apt-get install zip`
 *  `sudo apt-get install openjdk-7-jdk`
 *  `sudo apt-get install maven`
 *  `sudo apt-get install mysql-server`
