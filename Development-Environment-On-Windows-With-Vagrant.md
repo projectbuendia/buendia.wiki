@@ -65,7 +65,7 @@ Remember that this should be done in the folder that contains the Vagrantfile
 ***
 ### How to export your Vagrant Box
 
-For export your Vagrant Box go to terminal and execute following command.
+For export your Vagrant Box go to terminal and execute the following command.
 
 * `vagrant package --output mybox.box`
 
