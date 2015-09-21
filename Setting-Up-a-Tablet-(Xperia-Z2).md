@@ -16,12 +16,12 @@ Use the following procedure to set up a new tablet with buendia.
   2. Delete all four other home screens (long-press an empty space in a home screen, then press the 'X' button in the top right corner)
 3. Get APKs
   1. Go to Wi-Fi (pull down from top-right corner long-press the Wi-Fi button, then click Wi-Fi in the pop-up menu)
-  2. Turn Wi-Fi on and connect to GoogleGuest
+  2. Turn Wi-Fi on and connect to a wi-fi network connecting to the internet
   3. Open Chrome, when asked to sign in, say No thanks
-  4. Go to http://jenkins.projectbuendia.org:1337/
-  5. Download the latest client-master APK.
+  4. Go to http://jenkins.projectbuendia.org/job/client-dev
+  5. Download the latest app-debug.apk file
   6. Go to http://jenkins.projectbuendia.org:1337/pilot
-  7. Download the google-keyboard APK.
+  7. Download the google-keyboard APK
   8. Pull down from top-right corner, tap Wi-fi icon to turn Wi-fi off.
 4. Install APKs
   1. Open Settings, go to Personal > Security, turn on Device Administration > Unknown sources
@@ -36,14 +36,16 @@ Use the following procedure to set up a new tablet with buendia.
     2. Google Play Store
     3. Update Centre
     4. One-Touch Setup
-6. Turn on 'tap to wake up'
-  1. Open Settings, go to Display.
-  2. Click 'Tap to wake up'
+    5. my Xperia
+6. Increase period before sleeping and turn on 'tap to wake up'
+  1. Open Settings, go to Display
+  2. Change 'Sleep' to '10 minutes'
+  3. Click 'Tap to wake up'
 7. Configure wifi
   1. Open Settings, go to wifi, connect to the same network as the Buendia server.
 8. Initial sync (should only be performed for development tablets)
   1. Open the app
-  2. If necessary, go to Settings and change the server URL, username, and password, then close settings
+  2. If necessary, go to Settings and set the Buendia server URL e.g. to 'dev.projectbuendia.org'
   3. Wait for Guest User to appear and tap the Guest User square.  After some loading ("Syncing observations...", etc.) the main list of tents should appear.  This step is optional; it just makes for a snappier first user experience and also helps you confirm that you have the correct username and password.
   4. If this process has been performed on a production tablet, clear the data before shipping by following the instructions in the section below.
 
@@ -53,9 +55,8 @@ Use the following procedure to set up a new tablet with buendia.
 
 To clear the app:
 
-1. Open Settings, then Apps. Scroll down and select "Buendia".
-2. Tap "Clear data".
-3. Go back to the home screen and start the Buendia app.
-4. Tap "Guest User" and wait for first sync ("Syncing patients...", etc.)
+1. Open Settings within the app
+2. Tap 'Buendia server'
+3. Tap 'Apply and clear local data'
 
 Clearing the app is harmless and simply causes it to download a new copy of everything from the server.  No data is truly lost when you clear the app.
