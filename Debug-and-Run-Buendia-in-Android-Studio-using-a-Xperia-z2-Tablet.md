@@ -30,4 +30,4 @@ In order to Debug and Run Buendia in Android Studio using a Xperia z2 Tablet, yo
 
 5. Under Run/Debug Configurations, select Target device>USB Device 
 
-6. Run or debug the app in Abdroid Studio and see the result in the tablet
+6. Run or debug the app in Android Studio and see the result in the tablet
