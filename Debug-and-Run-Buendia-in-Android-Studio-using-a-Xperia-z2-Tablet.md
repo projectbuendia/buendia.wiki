@@ -1,10 +1,12 @@
-In order to Debug and Run Buendia in Android Studio using a Xperia z2 Tablet, you need to follow a few steps:
+In order to Debug and Run Buendia in Android Studio using a Xperia Z2 Tablet, you need to follow a few steps:
 (from - https://developer.android.com/tools/device.html)
 
 1. Enable USB debugging on your device, it's in the Developer Options. 
 
-    Reminder: In android 4.2 developer options is hidden, follow the link to learn how to find it
+    Reminder: In Android 4.2 and above, Developer Options is hidden, follow the link to learn how to find it
     http://www.androidpolice.com/2012/11/13/reminder-tip-developer-options-are-hidden-in-android-4-2-heres-how-to-find-them/
+
+    Tip: it's also handy to enable "Power Button Bug Report" so you have an option to generate a bug report in the menu you get when holding down the power button.
 
 2. Set up your system to detect your device.
 
