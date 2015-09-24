@@ -31,3 +31,5 @@ In order to Debug and Run Buendia in Android Studio using a Xperia z2 Tablet, yo
 5. Under Run/Debug Configurations, select Target device>USB Device 
 
 6. Run or debug the app in Android Studio and see the result in the tablet
+
+**Note:** it's also possible to debug and run Buendia using other Android devices; see [Faking Tablet Resolution on Non Tablet Devices](https://github.com/projectbuendia/buendia/wiki/Faking-Tablet-Resolution-on-Non-Tablet-Devices) for instructions on how to make the screen resolution and DPI the same.
