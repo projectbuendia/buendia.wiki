@@ -2,8 +2,15 @@ To help you with these style conventions, we strongly suggest that you import th
 
 #### Fight verbosity
   - Lines and characters are valuable and take up space both on the screen and in the mind; spend them wisely and eliminate or minimize redundant information.
-  - Never write JavaDoc or comments that duplicate the name of a class or method (e.g. `/** Gets the colour. */` for `getColour()`) or duplicate the semantics of the code (e.g. `i += 1  // Increment i`).
-  - Keep names short when context is obvious.  For example, if you are naming a local instance of `ConcertGrandPiano` and there are no other pianos in scope, don't automatically name the variable `concertGrandPiano`; just call it `piano` (or, if you use more characters, spend the characters to convey useful additional meaning).
+  - Never write JavaDoc or comments that duplicate the name of a class or method or duplicate the semantics of the code.  It is okay to write a comment that summarizes the purpose of a group of statements to help others navigate through the code, but do not write comments like this:
+```
+    /** Gets the colour. */
+    Colour getColour() {
+        ...
+        i += 1;  // Increment i
+    }
+```
+  - Keep names short when context is obvious.  For example, if you are naming a local instance of `ConcertGrandPiano` and there are no other pianos in scope, don't automatically name the variable `concertGrandPiano`; just call it `piano`.  If you must use more characters, spend those characters to convey useful additional meaning.
   - Avoid using highly repetitive names, as they are harder to tell apart.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
   - If a variable is defined and then used only once in an expression that is not excessively complex, consider eliminating the variable and substituting it into the place where it is used.
 
