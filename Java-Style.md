@@ -2,6 +2,7 @@ To help you with these style conventions, we strongly suggest that you import th
 
 #### Fight verbosity
   - Lines and characters are valuable and take up space both on the screen and in the mind; spend them wisely and eliminate or minimize redundant information.
+
   - Never write JavaDoc or comments that duplicate the name of a class or method or duplicate the semantics of the code.  It is okay to write a comment that summarizes the purpose of a group of statements to help others navigate through the code, but do not write comments like this:
 ```
     /** Gets the colour. */
@@ -10,19 +11,27 @@ To help you with these style conventions, we strongly suggest that you import th
         i += 1;  // Increment i
     }
 ```
+
   - Keep names short when context is obvious.  For example, if you are naming a local instance of `ConcertGrandPiano` and there are no other pianos in scope, don't automatically name the variable `concertGrandPiano`; just call it `piano`.  If you must use more characters, spend those characters to convey useful additional meaning.
+
   - Avoid using highly repetitive names, as they are harder to tell apart.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
+
   - If a variable is defined and then used only once in an expression that is not excessively complex, consider eliminating the variable and substituting it into the place where it is used.
 
 #### Naming
+
   - Class names should be nouns and method names should be verbs or verb phrases.
+
   - Form camel-case names by capitalizing based on where spaces would go between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+
   - Classes:
       - Static classes should generally have plural names (e.g. `Lists`, `FooUtils`).
       - All other classes should never have plural names.
+
   - Packages:
       - If a package name describes what the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
       - Otherwise the package name can be an appropriate theme or topic (e.g. `colour` for a package containing various classes related to colour, not `colours` because the classes themselves are not colours).
+
   - Variables:
       - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
       - Variables that are not collections and not iterable should never have plural names.
@@ -30,35 +39,55 @@ To help you with these style conventions, we strongly suggest that you import th
       - Use the "m" prefix for names of non-public instance members and "s" for names of non-public static members.  Do not use these prefixes on public members.
 
 #### Arranging code
+
   - Arrange the contents of classes in the following order:
       - public members (static first)
       - non-public members (static first)
-      - public inner types (enums, interfaces, classes)
+      - public enums and interfaces
       - public constructor
       - public methods (static first)
-      - non-public inner types (enums, interfaces, classes)
+      - public inner classes
+      - non-public enums and interfaces
       - non-public constructor
       - non-public methods (static first)
+      - non-public inner classes
+
   - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
+
   - Within methods, define variables as close as possible to the scope in which they are used.
+
   - Place the `@Nullable` or `@Nonnull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@Nonnull String bar)`.  Use javax.annotation.Nullable and javax.annotation.Nonnull.
 
 #### Line breaks
+
   - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return`.
+
   - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
+
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
+
   - Avoid a line break after `@Override`.
+
   - When line-breaking a long expression, put the operator (e.g. `+`, `&&`, `.`) at the beginning of the next line.
+
   - Keep lines less than 100 characters long.
 
 #### Indentation
+
   - Indent with spaces only, never tab characters.
+
   - Indent blocks by 4 spaces; also indent continuation lines by 4 spaces.
+
   - When there are many indented lines enclosed in parentheses, arrange the parentheses as you would do with braces (line break immediately after the open paren, indented contents, line break immediately before the unindented closing paren).
 
 #### Whitespace
+
   - Never use multiple spaces within code; use just one.
+
   - Use spaces inside braces that surround code, e.g. `void doNothing() { }`.
+
   - Do not use spaces immediately inside all other braces, square brackets, angle brackets, or parentheses, e.g. `new String[] {"foo", "bar"}`.
+
   - Use no spaces before and one space after each comma.
+
   - In general, use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
