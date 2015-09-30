@@ -51,7 +51,7 @@ The new release will appear in [[the list of releases on GitHub|https://github.c
 
 ## Building the release APK
 
-Your push to master (the `git push` command above) will be automatically detected by Jenkins.  Jenkins will then build the `client-master` job and publish the resulting .apk file at both http://packages.projectbuendia.org:9001/ and http://packages.projectbuendia.org:1337/, all using the version number you specified in the tag.  http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates, whereas http://packages.projectbuendia.org:1337/ is a human-friendly download page for the app.  This APK will _not_ be signed.
+Your push to master (the `git push` command above) will be automatically detected by Jenkins.  Jenkins will then build the `client-master` job and publish the resulting .apk file at both http://packages.projectbuendia.org:9001/ and http://builds.projectbuendia.org/, all using the version number you specified in the tag.  http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates, whereas http://builds.projectbuendia.org/ is a human-friendly download page for the app.  This APK will _not_ be signed.
 
 If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `client-master` job in the Jenkins web UI (click "Build Now").
 
