@@ -29,7 +29,7 @@ To help you with these style conventions, we strongly suggest that you import th
       - All other classes should never have plural names.
 
   - Packages:
-      - If a package name describes what the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
+      - If a package name describes what most of the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
       - Otherwise the package name can be an appropriate theme or topic (e.g. `colour` for a package containing various classes related to colour, not `colours` because the classes themselves are not colours).
 
   - Variables:
