@@ -22,7 +22,7 @@ To help you with these style conventions, we strongly suggest that you import th
 
   - Class names should be nouns and method names should be verbs or verb phrases.
 
-  - Form camel-case names by capitalizing based on where spaces would go between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+  - Form camel-case names by capitalizing based on where there would be spaces between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
 
   - Classes:
       - Static classes should generally have plural names (e.g. `Lists`, `FooUtils`).
