@@ -44,12 +44,10 @@ To help you with these style conventions, we strongly suggest that you import th
       - public members (static first)
       - non-public members (static first)
       - public enums and interfaces
-      - public constructor
-      - public methods (static first)
+      - public methods (static first, then constructors, then others)
       - public inner classes
       - non-public enums and interfaces
-      - non-public constructor
-      - non-public methods (static first)
+      - non-public methods (static first, then constructors, then others)
       - non-public inner classes
 
   - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
