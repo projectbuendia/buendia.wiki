@@ -80,7 +80,7 @@ To help you with these style conventions, we strongly suggest that you import th
 
 #### Whitespace
 
-  - Never use multiple spaces within code; use just one.
+  - Never use sequences of two or more spaces within code; use just one.
 
   - Use spaces inside braces that surround code, e.g. `void doNothing() { }`.
 
@@ -88,4 +88,4 @@ To help you with these style conventions, we strongly suggest that you import th
 
   - Use no spaces before and one space after each comma.
 
-  - In general, use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
+  - Use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
