@@ -21,7 +21,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet} {site ID}. Eg devices/server/setup password GoogleGuest msf-mg` 
 
-Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash, and {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to MSF's facility in Magburaka (msf-mg).
+Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash, and {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to Medecins Sans Frontieres' facility in Magburaka (msf-mg).
 
 5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
