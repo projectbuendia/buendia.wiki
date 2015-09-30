@@ -60,7 +60,7 @@ To help you with these style conventions, we strongly suggest that you import th
 
   - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return`.
 
-  - Otherwise, always use braces around `if`, `else`, `for`, and `while` blocks.
+  - Otherwise, always indent and use braces around `if`, `else`, `for`, and `while` blocks.
 
   - `/** When JavaDoc fits on one line, write it in single-line style. */`
 
