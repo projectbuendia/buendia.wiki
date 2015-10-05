@@ -4,8 +4,9 @@ This is the procedure to follow when managing a Buendia server release.
 
 First make sure you have the [[git flow extension|http://danielkummer.github.io/git-flow-cheatsheet/]] installed. On a Mac, `brew install git-flow`, or on Linux, `apt-get install git-flow`.
 
-Then make sure git flow is initialised in your working directory, with master and dev pulled from origin:
+In a new, empty working directory, do a fresh recursive checkout of the repository, and then make sure git flow is initialised, with master and dev pulled from origin:
 ```
+  git clone --recursive http://github.com/projectbuendia/buendia
   git checkout -b master origin/master
   git checkout -b dev origin/dev
   git flow init
