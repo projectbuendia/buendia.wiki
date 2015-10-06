@@ -26,12 +26,12 @@ Basic information about each endpoint supported by the Buendia server are listed
 ChartResource</a>
 <tr valign="top">
     <td>GET
-    <td>/chart[?v=full]
-    <td>Returns the forms deemed relevant for the client (currently hardcoded on the server).
+    <td>/charts[?v=full]
+    <td>Returns the existing chart definitions (stored as OpenMRS Forms on the server).  Without `?v=full`, just returns the name and version number of each chart; with `?v=full`, returns the complete definition of each chart.
 <tr valign="top">
     <td>GET
-    <td>/chart/{UUID}[?v=full]
-    <td>Returns the form with the given UUID.
+    <td>/charts/{UUID}[?v=full]
+    <td>Returns the chart definition with the given UUID.  Without `?v=full`, just returns the name and version number of the chart; with `?v=full`, returns the complete definition of the chart.
 <tr></tr>
 
 <tr><td colspan=3>&nbsp;
@@ -39,11 +39,11 @@ ChartResource</a>
 ConceptResource</a>
 <tr valign="top">
     <td>GET
-    <td>/concept[?locales={en,...}]
-    <td>Returns every concept present in at least one form.
+    <td>/concepts[?locales={en,...}]
+    <td>Returns every concept that is present in at least one form.
 <tr valign="top">
     <td>GET
-    <td>/concept/{UUID}[?locales={en,...}]
+    <td>/concepts/{UUID}[?locales={en,...}]
     <td>Returns the concept with the given UUID.
 
 <tr><td colspan=3>&nbsp;
@@ -51,23 +51,23 @@ ConceptResource</a>
 LocationResource</a>
 <tr valign="top">
     <td>GET
-    <td>/location
+    <td>/locations
     <td>Returns all locations.
 <tr valign="top">
     <td>GET
-    <td>/location/{UUID}
+    <td>/locations/{UUID}
     <td>Returns the location with the given UUID.
 <tr valign="top">
     <td>POST
-    <td>/location
+    <td>/locations
     <td>Creates a new location. Warning: This endpoint is not well tested.
 <tr valign="top">
     <td>POST
-    <td>/location/{UUID} 
+    <td>/locations/{UUID} 
     <td>Updates the location with the given UUID. Warning: This endpoint is not well tested.
 <tr valign="top">
     <td>DELETE
-    <td>/location/{UUID} 
+    <td>/locations/{UUID} 
     <td>Deletes the location with the given UUID. Warning: This endpoint is not well tested.
 
 <tr><td colspan=3>&nbsp;
@@ -75,31 +75,35 @@ LocationResource</a>
 PatientEncountersResource</a>
 <tr valign="top">
     <td>GET
-    <td>/patientencounters[/{UUID}]
+    <td>/encounters[/{UUID}]
     <td>Returns all patient encounters, or the patient encounter with the given UUID.
 <tr valign="top">
     <td>POST
-    <td>/patientencounters
-    <td>Creates a new patient encounter. Ideally, patient encounters should be created by XForm submissions, but this endpoint allows clients to circumvent using XForms.
+    <td>/encounters
+    <td>Creates a new patient encounter. Ideally, patient encounters should be created by XForm submissions, but this endpoint allows clients to circumvent using XForms.  WARNING: the data format for posting observations is different from the data format in which observations are returned.  (This needs to be fixed; see the source code for more details.)
 
 <tr><td colspan=3>&nbsp;
 <tr><td colspan=3><a href="https://github.com/projectbuendia/buendia/tree/dev/projectbuendia.openmrs/omod/src/main/java/org/openmrs/projectbuendia/webservices/rest/PatientResource.java">
 PatientResource</a>
 <tr valign="top">
     <td>GET
-    <td>/patient[?q={query}] 
-    <td>Returns all patients, optionally filtering by a search term. If a search term is provided, the server perform a substring search by family name, given name, and identifier.
+    <td>/patients[?q={query}]
+    <td>Returns all patients, optionally filtering by a search term. If a search term is provided, the server performs a substring search on the patient's full name.
 <tr valign="top">
     <td>GET
-    <td>/patient/{UUID}
+    <td>/patients[?id={ID}]
+    <td>Returns the patient with the given ID, if there is such a patient.
+<tr valign="top">
+    <td>GET
+    <td>/patients/{UUID}
     <td>Returns the patient with the given UUID.
 <tr valign="top">
     <td>POST
-    <td>/patient
+    <td>/patients
     <td>Creates a new patient.
 <tr valign="top">
     <td>POST
-    <td>/patient/{UUID} 
+    <td>/patients/{UUID} 
     <td>Updates the patient with the given UUID.
 
 <tr><td colspan=3>&nbsp;
@@ -107,15 +111,15 @@ PatientResource</a>
 UserResource</a>
 <tr valign="top">
     <td>GET
-    <td>/user[?q={query}] 
+    <td>/users[?q={query}] 
     <td>Returns all users, optionally filtered by a query term. If a query term is provided, the server will perform a substring search on the user's full name.
 <tr valign="top">
     <td>GET
-    <td>/user/{UUID}
+    <td>/users/{UUID}
     <td>Returns the user with the given UUID.
 <tr valign="top">
     <td>POST
-    <td>/user
+    <td>/users
     <td>Creates a new user.
 
 <tr><td colspan=3>&nbsp;
@@ -123,7 +127,7 @@ UserResource</a>
 XformInstanceResource</a>
 <tr valign="top">
     <td>POST
-    <td>/xforminstance
+    <td>/xforminstances
     <td>Submits a filled-in XForm.
 
 <tr><td colspan=3>&nbsp;
@@ -131,7 +135,7 @@ XformInstanceResource</a>
 XformResource</a>
 <tr valign="top">
     <td>GET
-    <td>/xform[/{UUID}][?v=full]
+    <td>/xforms[/{UUID}][?v=full]
     <td>Returns all forms, or the form with the given UUID.
 
 </table>
