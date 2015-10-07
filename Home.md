@@ -27,6 +27,7 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
 — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
  * [[Setting Up an Edison]]
  * [[Software Install and Configuration]]
+ * [[Setting up an OpenWRT router]]
 
 ## For field users
 * [[Upon Receiving Your Gear]]
