@@ -64,3 +64,11 @@ Note: {root password} refers to the root password you wish to set for the server
   4. If you click "Download client app" you should get to a page offering the .apk file for download.
 
   5. In a web browser on your computer go to `http://server:9000/openmrs`. You should see the OpenMRS login page.
+
+## SSH access
+
+If you need to ssh into the working Edison server:
+
+    ssh -p 9022 root@server
+
+If you get a security/permissions error, adding the argument `-o HostKeyAlias=openmrs` may resolve it.
