@@ -50,7 +50,7 @@ You'll use this message when it's time to finish the release.
 
 ## Finishing the release
 
-When you are sufficiently satisfied with the stability and quality of the tip of the release branch, it's time to finish the release with this command:
+When you are sufficiently satisfied with the stability and quality of the tip of the release branch and everything has been thoroughly tested, it's time to finish the release with this command:
 ```
   git flow release finish N.N.N
 ```
