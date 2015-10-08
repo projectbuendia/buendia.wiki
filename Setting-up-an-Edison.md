@@ -12,6 +12,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   git checkout master
   ```
 
+  Note: if you are trying to build a server with a development release, you need to use the latest successful build on the Jenkins server. So instead of git checkout master, you will use git checkout tags/vX.X.X (the X's representing the relevant version number).
+
 3. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet:wifi password} {site ID}. Eg devices/server/setup password GoogleGuest:googlepassword msf-mg`  
 
   Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  If the local wifi network has no password, simply provide it, but if it has a password, add a colon at the end of the network ssid and then the password.  The {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).  This must correspond to a profile that has been included in a release and successfully built by the Jenkins server (see the [[Server Release Procedure]] page for more details).
