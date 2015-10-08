@@ -32,7 +32,7 @@ When it's time to freeze new feature development, start a release branch for wor
   git flow release start N.N.N  # start a release
   git flow release publish N.N.N  # make the release available to others
 ```
-Replace N.N.N with the release number.  Release numbers generally consist of two or three numbers, joined with periods (digits only, no letters).
+Replace `N.N.N` with the release number.  Release numbers generally consist of two or three numbers, joined with periods (digits only, no letters).
 
 After this point, new feature development continues on the `dev` branch, and only bugfixes should be committed to the release branch.
 
