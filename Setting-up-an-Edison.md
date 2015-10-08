@@ -10,7 +10,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   git clone http://github.com/projectbuendia/buendia
   cd buendia
   git checkout master
-  OR
+  - OR -
   git checkout tags/vX.X.X
   ```
 
