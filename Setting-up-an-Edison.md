@@ -21,7 +21,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
   Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  If the local wifi network has no password, simply provide it, but if it has a password, add a colon at the end of the network ssid and then the password.  The {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).  This must correspond to a profile that has been included in a release and successfully built by the Jenkins server (see the [[Server Release Procedure]] page for more details).
 
-5. Follow the instructions in your terminal.  First it will ask you to plug in the Edison; at this point plug the two USB cables attached to the Edison into your computer. Flashing should be done after about 45 minutes.
+5. Follow the instructions in your terminal.  First it will ask you to plug in the Edison; at this point plug the two USB cables attached to the Edison into your computer. Flashing should be done after about 45 minutes. During this time, look at step 6 where you will see how to follow the progress of the flashing.
 
 6. In a new terminal window on your flash station, connect to the console so you can see what is going on:
 
