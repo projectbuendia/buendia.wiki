@@ -5,7 +5,11 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 1. Prepare two micro USB cables (make sure they are data cables, not just charging cables). Plug them into the Edison, but not into your flash station yet (you will plug it into the computer after the flash script starts running). If you have a battery on the Edison, turn it off; you don't want the Edison running as you plug it in to flash it.
 
-2. On your computer (the flash station) run the script: /devices/server/setup. Once it begins running, it will request that you plug in the Edison, at this point you should plug both USB cables into the computer.
+2. On your computer (the flash station) run the script: 
+
+    /devices/server/setup
+
+Once it begins running, it will request that you plug in the Edison. At this point you should plug both USB cables into the computer.
 
 3. In a new terminal window on your flash station, connect to the console so you can see what is going on:
 
