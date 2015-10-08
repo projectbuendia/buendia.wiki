@@ -3,39 +3,54 @@ To help you with these style conventions, we strongly suggest that you import th
 #### Fight verbosity
   - Lines and characters are valuable and take up space both on the screen and in the mind; spend them wisely and eliminate or minimize redundant information.
 
-  - Never write JavaDoc or comments that duplicate the name of a class or method or duplicate the semantics of the code.  It is okay to write a comment that summarizes the purpose of a group of statements to help others navigate through the code, but do not write comments like this:
-```
-    /** Gets the colour. */
-    Colour getColour() {
-        ...
+  - Never write JavaDoc or comments that duplicate the name of a class or method or duplicate the semantics of the code.  It is okay to write a comment as a section heading that summarizes the purpose of a group of statements, to help others navigate through the code.  But never write a comment like this:
+    ```
         i += 1;  // Increment i
-    }
-```
+    ```
+    And do not document methods like this:
+    ```
+        /** Returns the colour. */
+        Colour getColour() {
+            ...
+        }
+    ```
+    For a method with an obvious name like `getColour`, it is better to not write any JavaDoc at all than to waste space on a useless comment like `/** Returns the colour. */`
 
   - Keep names short when context is obvious.  For example, if you are naming a local instance of `ConcertGrandPiano` and there are no other pianos in scope, don't automatically name the variable `concertGrandPiano`; just call it `piano`.  If you must use more characters, spend those characters to convey useful additional meaning.
 
   - Avoid using highly repetitive names, as they are harder to tell apart.  For a method to compute a GCD, `int gcd(int a, int b)` is better than `int gcd(int number1, int number2)`.
 
-  - If a variable is defined and then used only once in an expression that is not excessively complex, consider eliminating the variable and substituting it into the place where it is used.
+  - If a variable is defined and then used only once in an expression, eliminate the variable and substitute it at the place where it is used (unless the expression is too complex).  For example, do not write:
+    ```
+    String message = "The time is " + new SimpleDateFormat("HH:mm").format(new Date()) + ".";
+    return message;
+    ```
+Instead, simply write:
+    ```
+    return "The time is " + new SimpleDateFormat("HH:mm").format(new Date()) + ".";
+    ```
 
 #### Naming
 
-  - Class names should be nouns and method names should be verbs or verb phrases.
-
-  - Form camel-case names by capitalizing based on where there would be spaces between words in normal writing, treating initialisms and acronyms as regular words, e.g. `XmlHttpRequest` is correct, `XMLHTTPRequest` is not.
+  - Form camel-case names by capitalizing based on where there would be spaces between words in normal writing, treating initialisms and acronyms as regular words.  For example, there are three words in the phrase "XML HTTP request", so `XmlHttpRequest` is correct and `XMLHTTPRequest` is not.
 
   - Classes:
+      - Class names should be nouns.
       - Static classes should generally have plural names (e.g. `Lists`, `FooUtils`).
       - All other classes should never have plural names.
 
+  - Methods:
+      - Method names should be verbs or verb phrases.
+      - The JavaDoc for a method should be a third-person verb phrase, e.g. "Changes the background colour" is correct; "Change the background colour" is incorrect (because it is unclear whether it describes what the method itself does or what one should do when calling the method).
+
   - Packages:
-      - If a package name describes what most of the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package containing widget classes).
+      - If a package name describes what most of the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package of widget classes).
       - Otherwise the package name can be an appropriate theme or topic (e.g. `colour` for a package containing various classes related to colour, not `colours` because the classes themselves are not colours).
 
   - Variables:
       - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
       - Variables that are not collections and not iterable should never have plural names.
-      - Maps often have names in the form "valuesByKey", e.g. a Map of Concepts keyed by their UUIDs should be named `conceptsByUuid` or simply `concepts` if there are no other collections of Concepts in scope.
+      - Maps can be named with a plural noun that describes the values (not the keys), or a name of the form "valuesByKey".  For example, a Map of Concepts keyed by their UUIDs could be named `concepts` or `conceptsByUuid`.
       - Use the "m" prefix for names of non-public instance members and "s" for names of non-public static members.  Do not use these prefixes on public members.
 
 #### Arranging code
@@ -50,7 +65,7 @@ To help you with these style conventions, we strongly suggest that you import th
       - non-public methods (static first, then constructors, then others)
       - non-public inner classes
 
-  - In general, put higher-level code before lower-level code; make calls point downward in the file rather than upward.  For example, if a method x() calls methods y() and z(), put x() first.
+  - In general, put higher-level code before lower-level code; try to make calls point downward in the file rather than upward.  For example, if method `x()` calls `y()`, put `x()` before `y()`.
 
   - Within methods, define variables as close as possible to the scope in which they are used.
 
@@ -58,7 +73,7 @@ To help you with these style conventions, we strongly suggest that you import th
 
 #### Line breaks
 
-  - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return`.
+  - Use single-line `if` or `else` without braces when the entire body is just `break`, `continue`, or `return` with a simple expression.
 
   - Otherwise, always indent and use braces around `if`, `else`, `for`, and `while` blocks.
 
@@ -81,6 +96,10 @@ To help you with these style conventions, we strongly suggest that you import th
 #### Whitespace
 
   - Never use sequences of two or more spaces within code; use just one.
+
+  - Never use spaces between a method name and an immediately following open-parenthesis.
+
+  - Always use one space between a keyword and an immediately following open-parenthesis.
 
   - Use spaces inside braces that surround code, e.g. `void doNothing() { }`.
 
