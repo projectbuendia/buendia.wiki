@@ -10,4 +10,6 @@ Instructions for new developers:
 
 * [[Java Style]]
 
+* [[Releases]]
+
 Continue with [[How to Develop]].
