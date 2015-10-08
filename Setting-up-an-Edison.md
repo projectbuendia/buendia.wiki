@@ -12,7 +12,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 3. If you are trying to build a server from release, you need to use the latest successful build on the Jenkins server. So instead of git checkout master, you will use git checkout tags/vX.X.X (the X's representing the relevant version number).
 
-  Do a fetch and check out the latest release tag:
+Do a fetch and check out the latest release tag:
+
   ```
   git fetch
   git checkout tags/vX.X.X
