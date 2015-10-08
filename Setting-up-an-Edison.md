@@ -3,27 +3,29 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 ## Flash the Edison
 
-1. Connect the Edison to your flash station with two USB cables (make sure they are data cables, not just charging cables).
+1. Prepare two micro USB cables (make sure they are data cables, not just charging cables). Plug them into the Edison, but not into your flash station yet (you will plug it into the computer after the flash script starts running). If you have a battery on the Edison, turn it off; you don't want the Edison running as you plug it in to flash it.
 
-2. In a new terminal window on your flash station, connect to the console so you can see what is going on:
+2. On your computer (the flash station) run the script: /devices/server/setup. Once it begins running, it will request that you plug in the Edison, at this point you should plug both USB cables into the computer.
+
+3. In a new terminal window on your flash station, connect to the console so you can see what is going on:
 
   ```
   screen /dev/tty.usbserial* 115200   # on Mac, or
   screen /dev/ttyUSB* 115200          # on Linux
   ```
 
-3. Open another terminal window.  Clone the Buendia repository and check out the master branch:
+4. Open another terminal window.  Clone the Buendia repository and check out the master branch:
   ```
   git clone http://github.com/projectbuendia/buendia
   cd buendia
   git checkout master
   ```
 
-4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet:wifi password} {site ID}. Eg devices/server/setup password GoogleGuest:googlepassword msf-mg`  
+5. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet:wifi password} {site ID}. Eg devices/server/setup password GoogleGuest:googlepassword msf-mg`  
 
 Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  If the local wifi network has no password, simply provide it, but if it has a password, add a colon at the end of the network ssid and then the password.  The {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).  This must correspond to a profile that has been included in a release and successfully built by the Jenkins server (see the [[Server Release Procedure]] page for more details).
 
-5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
+6. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
 ## Do a few final configuration steps
 
