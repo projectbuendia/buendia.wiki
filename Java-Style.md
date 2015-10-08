@@ -95,8 +95,6 @@ Instead, simply write:
 
 #### Whitespace
 
-  - Never use sequences of two or more spaces within code; use just one.
-
   - Never use spaces between a method name and an immediately following open-parenthesis.
 
   - Always use one space between a keyword and an immediately following open-parenthesis.
@@ -108,3 +106,5 @@ Instead, simply write:
   - Use no spaces before and one space after each comma.
 
   - Use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.
+
+  - Never use sequences of two or more spaces within code; use just one.
