@@ -105,6 +105,6 @@ Instead, simply write:
 
   - Use no spaces before and one space after each comma.
 
-  - Use spaces around operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.  Do not put a space after unary operators such as `!`, `-`, `+`.
+  - Use spaces around binary operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.  Do not put a space after unary operators such as `!`, `-`, `+`.
 
   - Never use sequences of two or more spaces within code; use just one.
