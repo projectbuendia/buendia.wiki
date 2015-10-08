@@ -37,6 +37,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   screen -L /dev/ttyUSB* 115200          # on Linux
   ```
 
+7. If it gets stuck at the first power on, you may need to set it to have IP address 192.168.2.1 which is what the script expects. On a Mac, go to Network Preferences and you will see a device called "Edison". For "Configure IPv4" select "Manually" and enter `192.168.2.1` as the IP address.
+
 ## Do a few final configuration steps
 
   1. First check that you can ping the Edison: `ping 192.168.2.15`
