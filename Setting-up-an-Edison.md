@@ -37,7 +37,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   screen -L /dev/ttyUSB* 115200          # on Linux
   ```
 
-7. If it gets stuck at the first power on, you may need to set it to have IP address 192.168.2.1 which is what the script expects. On a Mac, go to Network Preferences and you will see a device called "Edison". For "Configure IPv4" select "Manually" and enter `192.168.2.1` as the IP address.
+7. If using a Mac as a flash station, the process may get stuck at the first power on as the newly flashed Edison is no longer seen as the same device by the Network Preferences (see the [[Preparing a flash station]] page.  You may need to set it to have IP address 192.168.2.1 which is what the script expects. On a Mac, go to Network Preferences and you will see a device called "Edison". For "Configure IPv4" select "Manually" and enter `192.168.2.1` as the IP address.
 
 ## Do a few final configuration steps
 
