@@ -39,7 +39,10 @@ After this point, new feature development continues on the `dev` branch, and onl
 ## Choosing a release message
 
 Compose a one-line description of the most important change or improvement in this release.  Most releases should have one main purpose.  The message should be a complete sentence that states what the release accomplishes, for example:
-```Release N.N.N brings about world peace.```
+
+```
+Release N.N.N brings about world peace.
+```
 
 For examples of good release messages, you can see all the previous messages with `git tag -n1`.
 
