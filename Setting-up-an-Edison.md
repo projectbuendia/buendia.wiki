@@ -19,9 +19,9 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   git checkout master
   ```
 
-4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet} {site ID}. Eg devices/server/setup password GoogleGuest msf-mg` 
+4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet:wifi password} {site ID}. Eg devices/server/setup password GoogleGuest:googlepassword msf-mg`  
 
-Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash, and {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).
+Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  If the local wifi network has no password, simply provide it, but if it has a password, add a colon at the end of the network ssid and then the password.  The {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).  This must correspond to a profile that has been included in a release and successfully built by the Jenkins server (see the [Server Release Procedure] page for more details).
 
 5. Follow the instructions in your terminal.  Flashing should be done after about 45 minutes.
 
