@@ -12,7 +12,7 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   screen /dev/ttyUSB* 115200          # on Linux
   ```
 
-Note: if you want to read the install logs later to check for bugs, use the -L option in screen as below:
+  Note: if you want to read the install logs later to check for bugs, use the -L option in screen as below:
 
   ```
   screen -L /dev/tty.usbserial* 115200   # on Mac, or
