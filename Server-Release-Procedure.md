@@ -55,7 +55,7 @@ When you are sufficiently satisfied with the stability and quality of the tip of
   git flow release finish N.N.N
 ```
 
-(This will merge the release branch to both `master` and `dev` and tag the commit on `master`.)
+This will merge the release branch to both `master` and `dev` and tag the commit on `master`.
 
 You'll be asked to enter a merge message and also a tag description.  For both of these, enter the release message you composed.
 
