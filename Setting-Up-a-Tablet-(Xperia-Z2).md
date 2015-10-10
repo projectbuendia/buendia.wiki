@@ -21,7 +21,7 @@ Use the following procedure to set up a new tablet with buendia.
   4. Go to http://jenkins.projectbuendia.org/job/client-dev
   5. Go to Menu -> Add to Home Screen to add this page to your home screen for easy updating of the app later
   6. Download the latest app-debug.apk file
-  7. Go to http://jenkins.projectbuendia.org:1337/pilot
+  7. Go to http://builds.projectbuendia.org/pilot/
   8. Download the google-keyboard APK
   9. Pull down from top-right corner, tap Wi-fi icon to turn Wi-fi off.
 4. Install APKs
