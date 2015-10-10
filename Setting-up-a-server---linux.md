@@ -1,4 +1,4 @@
-### Setting up a server: Linux
+# Setting up a server: Linux
 
 Dump from this Google Doc: https://docs.google.com/document/d/1OpFTpXLBWvnyaCYebZfBO0OxjrPU1JtuvyDhxqr0cYM/edit#heading=h.v10gzaefd94o
 
@@ -6,16 +6,16 @@ In this document we will describe setting up Buendia on Google Compute Engine (G
 
 If you are reasonably familiar with Linux it should be easy to adapt these instructions to your own machine. Or to try it out, just get your own GCE instance.
 
-# Get a GCE instance
+### Get a GCE instance
 TODO
 
-#Install OpenMRS, MySQL and Tomcat
+###Install OpenMRS, MySQL and Tomcat
 TODO(kpy)
 
-#Install the MVP/CIEL dictionary and Buendia data
+###Install the MVP/CIEL dictionary and Buendia data
 TODO(kpy)
 
-#Install the Buendia Module
+###Install the Buendia Module
 The Buendia module is what allows the Buendia client app to talk to your OpenMRS database.
 Download the latest master buendia module from builds.projectbuendia.org. The link will say something like release 0.3.4 .omod and the file will be called buendia-server-master-0.3.4.omod (about 200kb)
 
@@ -35,7 +35,7 @@ Click on Upload
 
 You should now be ready to go.
 
-#Test with an Android device
+###Test with an Android device
 Take your android device (ideally a Sony Experia Z2 tablet).
 In a web browser on the tablet, go to http://builds.projectbuendia.org
 Download client master to your device 
