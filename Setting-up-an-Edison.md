@@ -3,23 +3,29 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
 
 ## Flash the Edison
 
-1. Prepare two micro USB cables (make sure they are data cables, not just charging cables). Plug them into the Edison, but not into your flash station yet (you will plug it into the computer after the flash script starts running). If you have a battery on the Edison, turn it off; you don't want the Edison running as you plug it in to flash it.
+1. Prepare two micro-USB cables (make sure they are data cables, not just charging cables). Plug them into the Edison, but not into your flash station yet (you will plug it into the computer after the flash script starts running). If you have a battery on the Edison, turn it off; you don't want the Edison running as you plug it in to flash it.
 
-2. Open a terminal window. cd into the buendia repository. If you don't have the buendia repo locally, clone it:
-  ```
-  git clone http://github.com/projectbuendia/buendia
-  cd buendia
-  ```
+2. Open a terminal window and `cd` into your `buendia` repository. If you don't have the `buendia` repo locally, clone it:
+    ```
+    git clone http://github.com/projectbuendia/buendia
+    cd buendia
+    ```
 
-3. If you are trying to build a server from release, you need to use the latest successful build on the Jenkins server. So instead of git checkout master, you will use git checkout tags/vX.X.X (the X's representing the relevant version number). Do a fetch and check out the latest release tag:
-  ```
-  git fetch
-  git checkout tags/vX.X.X
-  ```
+3. If you are trying to build a server from a release, you need to use the latest successful build on the Jenkins server. So instead of `git checkout master`, you will use `git checkout vN.N.N` (where N.N.N is the relevant version number). Do a fetch and check out the latest release tag:
+    ```
+    git fetch
+    git checkout vN.N.N
+    ```
 
-4. Start the flash script by typing `devices/server/setup {root password} {wifi network with Internet:wifi password} {site ID}. Eg devices/server/setup password GoogleGuest:googlepassword msf-mg`  
-
-  Note: {root password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  If the local wifi network has no password, simply provide it, but if it has a password, add a colon at the end of the network ssid and then the password.  The {site ID} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Medecins Sans Frontieres facility in Magburaka (msf-mg).  This must correspond to a profile that has been included in a release and successfully built by the Jenkins server (see the [[Server Release Procedure]] page for more details).
+4. Start the flash script by typing:
+    ```
+    devices/server/setup {root_password} {wifi_network_name:wifi_password} {site_id}
+    ```
+    For example:
+    ```
+    devices/server/setup password GoogleGuest:googlepassword msf-mg
+    ```
+    Note: {root_password} refers to the root password you wish to set for the server, not the password on the machine you are using to flash.  The {wifi_network_name} should be the name of a currently available wifi network with Internet access.  If the local wifi network has no password, just give the network name; if it has a password, give the network name followed by a colon and then the password.  The {site_id} refers to the name of the facility where the server is expected to be deployed; in the example above it refers to a Médecins Sans Frontières facility in Magburaka (`msf-mg`).  The {site_id} must correspond to a `buendia-site-{site_id}` package that has been included in a release and successfully built by the Jenkins server (see the [[Server Release Procedure]] page for more details).
 
 5. Follow the instructions in your terminal.  First it will ask you to plug in the Edison; at this point plug the two USB cables attached to the Edison into your computer. Flashing should be done after about 45 minutes. During this time, look at step 6 where you will see how to follow the progress of the flashing.
 
