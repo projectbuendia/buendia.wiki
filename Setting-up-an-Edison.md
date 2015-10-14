@@ -92,3 +92,14 @@ If you need to ssh into the working Edison server:
     ssh -p 9022 root@server
 
 If you get a security/permissions error, adding the argument `-o HostKeyAlias=openmrs` may resolve it.
+
+## Backing-up and restoring Edison images
+
+This is still work in progress, so the code here isn't tested.  Source: https://communities.intel.com/thread/55807
+
+#### Back up Edinson image to *.img on micro SD card
+dd if=/dev/mmcblk0 of=/home/edison/sd/missingmaps_backup.img bs=1M
+
+#### Flash image to Edison
+dd if=/home/edison/sd/missingmaps_backup.img of=/dev/mmcblk0
+
