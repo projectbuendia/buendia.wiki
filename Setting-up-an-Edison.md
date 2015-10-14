@@ -98,9 +98,9 @@ If you get a security/permissions error, adding the argument `-o HostKeyAlias=op
 This is still work in progress, so the code here isn't tested.  Source: https://communities.intel.com/thread/55807
 
 #### Back up Edinson image to *.img on a micro SD card that is mounted at `/home/edison/sd`
-dd if=/dev/mmcblk0 of=/home/edison/sd/missingmaps_backup.img bs=1M
+    dd if=/dev/mmcblk0 of=/home/edison/sd/edison_backup.img bs=1M
 
 #### Flash image to Edison
-dd if=/home/edison/sd/missingmaps_backup.img of=/dev/mmcblk0
+    dd if=/home/edison/sd/edison_backup.img of=/dev/mmcblk0
 
 The back-up line has been tested and appears to work.  The re-flash line hasn't been tested, but apparently has worked for someone when the line was called from command line of an already working Edison system.  Hence this isn't a comprehensive flash method.
