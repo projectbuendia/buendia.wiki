@@ -41,14 +41,14 @@ Instead, simply write:
 
   - Methods:
       - Method names should be verbs or verb phrases.
-      - The JavaDoc for a method should be a third-person verb phrase, e.g. "Changes the background colour" is correct; "Change the background colour" is incorrect (because it is unclear whether it describes what the method itself does or what one should do when calling the method).
+      - For JavaDoc, use a third-person declarative phrase, not a second-person imperative phrase (e.g. write "Changes the background colour" instead of "Change the background colour").
 
   - Packages:
       - If a package name describes what most of the classes in it are examples of, the package name should be plural (e.g. `widgets` for a package of widget classes).
-      - Otherwise the package name can be an appropriate theme or topic (e.g. `colour` for a package containing various classes related to colour, not `colours` because the classes themselves are not colours).
+      - Otherwise use an appropriate singular theme or topic (e.g. for a package containing various classes related to colour, the name `colour` is better than `colours` because the classes themselves are not colours).
 
   - Variables:
-      - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a compelling reason otherwise.  Prefer `concepts` to `conceptList`.
+      - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a specific reason otherwise.  Prefer `concepts` to `conceptList`.
       - Variables that are not collections and not iterable should never have plural names.
       - Maps can be named with a plural noun that describes the values (not the keys), or a name of the form "valuesByKey".  For example, a Map of Concepts keyed by their UUIDs could be named `concepts` or `conceptsByUuid`.
       - Use the "m" prefix for names of non-public instance members and "s" for names of non-public static members.  Do not use these prefixes on public members.
@@ -107,4 +107,6 @@ Instead, simply write:
 
   - Use spaces around binary operators in general, e.g. `a + b`.  You may omit spaces to convey precedence, e.g. `2*a + 3*c`.  Do not put a space after unary operators such as `!`, `-`, `+`.
 
-  - Never use sequences of two or more spaces within code; use just one.
+  - In code, never use multiple consecutive spaces; use just one.
+
+  - In comments, use two spaces between sentences.
