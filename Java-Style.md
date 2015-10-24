@@ -48,7 +48,7 @@ Instead, simply write:
       - Otherwise use an appropriate singular theme or topic (e.g. for a package containing various classes related to colour, the name `colour` is better than `colours` because the classes themselves are not colours).
 
   - Variables:
-      - Instances of Collections (arrays, lists, sets, maps) should always have plural names, e.g. a List of Concepts should be named `concepts` unless there is a specific reason otherwise.  Prefer `concepts` to `conceptList`.
+      - Instances of Collections (arrays, lists, sets, maps) should have plural names, e.g. a List of Concepts should be named `concepts` unless there is a specific reason otherwise.  Prefer `concepts` to `conceptList`.
       - Variables that are not collections and not iterable should never have plural names.
       - Maps can be named with a plural noun that describes the values (not the keys), or a name of the form "valuesByKey".  For example, a Map of Concepts keyed by their UUIDs could be named `concepts` or `conceptsByUuid`.
       - Use the "m" prefix for names of non-public instance members and "s" for names of non-public static members.  Do not use these prefixes on public members.
@@ -56,8 +56,8 @@ Instead, simply write:
 #### Arranging code
 
   - Arrange the contents of classes in the following order:
-      - public members (static first)
-      - non-public members (static first)
+      - public fields (static first)
+      - non-public fields (static first)
       - public enums and interfaces
       - public methods (static first, then constructors, then others)
       - public inner classes
