@@ -69,7 +69,7 @@ Instead, simply write:
 
   - Within methods, define variables as close as possible to the scope in which they are used.
 
-  - Place the `@Nullable` or `@Nonnull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@Nonnull String bar)`.  Use javax.annotation.Nullable and javax.annotation.Nonnull.
+  - Use `javax.annotation.Nullable` and `javax.annotation.Nonnull` to help [IntelliJ flag potential NPEs](http://blog.jetbrains.com/idea/2011/03/more-flexible-and-configurable-nullublenotnull-annotations/).  Place the `@Nullable` or `@Nonnull` annotation immediately before the type of the variable or method, e.g. `public @Nullable String foo(@Nonnull String bar)`.  
 
 #### Line breaks
 
