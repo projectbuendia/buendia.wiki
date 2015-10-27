@@ -12,7 +12,7 @@ On profile page, if no error message is been showing, the openmrs server configu
 
 You can get a valid profile on the [profile project repository](https://github.com/projectbuendia/profiles). 
 
-  * To upload a profile, please click on **Upload a CSV file** button and select the profile file you want to upload (**TODO** Refer to a valid profile example in the repository). The uploaded file will be validated:
+  * To upload a profile, please click on **Upload a CSV file** button and select the profile file you want to upload. The uploaded file will be validated:
  - If the file is valid, you'll see the `Success adding profile: XXX.csv` message and the uploaded profile on the profile grid. Otherwise, please check the validation message error, fix the erros and upload it again. 
   * If the server is not properly set up, here are some known message errors and how to tackle them:
  - The message `Cannot run program "XXX"`, such as XXX is `buendia-settings`, `buendia-profile-validate` or `buendia-profile-apply`, means that `tools/openmr_setup` script was not succeeded executed. Please run it again, so that the missing script will be copied properly (see more informations how to build the server [here](https://github.com/projectbuendia/buendia/blob/dev/openmrs/README.md#building-and-running-the-server)).
