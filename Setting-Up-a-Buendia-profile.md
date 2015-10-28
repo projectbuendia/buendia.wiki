@@ -14,7 +14,7 @@ On profile page, if no error message is been showing, the openmrs server configu
 You can get a valid profile on the [profile project repository](https://github.com/projectbuendia/profiles). 
 
   * To upload a profile, please click on **Upload a CSV file** button and select the profile file you want to upload. The uploaded file will be validated:
- - If the file is valid, you'll see the `Success adding profile: XXX.csv` message and the uploaded profile on the profile grid. Otherwise, please check the validation message error, fix the erros and upload it again. 
+ - If the file is valid, you'll see the `Success adding profile: XXX.csv` message and the uploaded profile on the profile grid. Then, select the uploaded profile and click on **apply**. This will load the profile changes into the server. If the file is not valid, please check the validation message error, fix the erros and upload it again. 
 
 # Troubleshooting
 
