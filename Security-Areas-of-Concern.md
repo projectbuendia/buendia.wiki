@@ -19,3 +19,12 @@ Areas of concern and potential vulnerabilities:
 * PIN to unlock tablets? (at Android OS level)
 * PIN within app to log in as a user?
 * Automatic log out after a period of inactivity?
+
+## Storage and sharing of patient data
+
+* Who has real patient data on tablets?
+* Access to Google Compute Engine machine with real patient data
+* Documents stored in Google Drive
+* Documents stored in Dropbox
+* Documents shared on Slack
+* Documents/photos stored locally on cameras, laptops, harddrives, USB sticks, tablets, mobiles?
