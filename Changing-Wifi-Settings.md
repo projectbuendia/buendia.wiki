@@ -35,6 +35,13 @@ NETWORKING_PASSWORD=xyzpassword
 
 (This example sets the network name to `xyz` and the password to `xyzpassword`.)
 
+You can also change whether the Buendia server is an AP (i.e. creates its own wifi network) or not (i.e. joins an existing wifi network), and whether it is a DHCP/DNS server or not, by setting these variables to 1 or 0:
+
+```
+NETWORKING_AP=1
+NETWORKING_DHCP_DNS_SERVER=1
+```
+
 Save your file.  Type `buendia-settings` and look for the NETWORKING settings to confirm that your changes have had the intended effect.
 
 Now type:
