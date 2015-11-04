@@ -11,6 +11,7 @@ For developers<br>
 [[OpenMRS Basics]]<br>
 [[Buendia and OpenMRS]]<br>
 [[Java Style]]<br>
+[[Android Style Guide]]<br>
 
 For field users<br>
 [[Upon Receiving Your Gear]]<br>
