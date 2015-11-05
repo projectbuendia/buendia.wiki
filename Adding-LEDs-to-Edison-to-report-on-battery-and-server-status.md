@@ -12,7 +12,7 @@ When you're back up, test the internet with
     curl icanhazip.com
 
 
-# GPIO Setup
+#### GPIO Setup
 
 GPIO appears to only work from Yocto.  Yocto comes pre-installed with the neccessary GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is `opkg`, and work's in pretty much the same way.
 
