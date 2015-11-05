@@ -47,4 +47,11 @@ You should now be blinking.
 
 #### Buendia server status LED
 
-For this we'll use pins `GP44` (pin 31 in the code) for red LED, `GP45` (45) for green, `GP46` (32) for blue, and `GRN` for ground.
+For this we'll use pins the following pins, which are labelled differently on the GPIO block to the code:
+
+| Label on GPIO Block  | pin # in code | LED colour |
+| ------------- | ------------- | ------------- |
+| GPIO44  | 31  | red |
+| GPIO45  | 45  | green |
+| GPIO46  | 32  | blue |
+
