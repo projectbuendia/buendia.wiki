@@ -14,7 +14,7 @@ When it comes back up test internet with
     curl icanhazip.com
 
 
-## GPIO Setup
+# GPIO Setup
 
 GPIO connection appears to only work on the Yocto side.  The Debian OS that Buendia operates on sits on top of Yocto and is accessed via a 'chroot jail'.  You can step into Debian with:
 
@@ -45,14 +45,11 @@ To test GPIO works:
         x.write(0)
         time.sleep(0.5)" > blink.py
 
-# connect an LED to your Edison's GPIO Block - high to 'GPIO44', low to 'GND'
-# make sure you add a e.g. 1k resistor in series to protect the LED
+Connect an LED to your Edison's GPIO Block - high to 'GPIO44', low to 'GND'  Make sure you add a e.g. 1k resistor in series to protect the LED.
 
     python blink.py
 
 You should now be blinking.
 
-
-## 
 
 
