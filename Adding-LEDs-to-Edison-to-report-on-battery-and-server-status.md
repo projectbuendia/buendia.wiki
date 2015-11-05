@@ -1,4 +1,4 @@
-First we need to deactivate the Buendia Server to connect to LAN internet.  This is covered in more detail [here](https://github.com/projectbuendia/buendia/wiki/Setting-up-an-Edison).  To do this connect to the Edison `screen` as documented in setup.  You'll find yourself in _Yocto_ (NB. not the jailed Debian OS that Buendia runs on and is accessible via e.g. `chroot /home/root/debian/ /bin/bash` or directly via `ssh`; `screen` is recommended here as `ssh` will be disrupted).
+First we need to deactivate the Buendia Server to connect to LAN internet.  This is covered in more detail [here](https://github.com/projectbuendia/buendia/wiki/Setting-up-an-Edison).  To do this connect to the Edison using `screen`, as documented in setup.  You'll find yourself in _Yocto_ (NB. not the jailed Debian OS that Buendia runs on and is accessible via e.g. `chroot /home/root/debian/ /bin/bash` or directly via `ssh`; `screen` is recommended here as `ssh` will be disrupted).  Next:
 
     echo "NETWORKING_AP=0
     NETWORKING_DHCP_DNS_SERVER=0
@@ -7,16 +7,16 @@ First we need to deactivate the Buendia Server to connect to LAN internet.  This
     
     reboot
 
-When it comes back up test internet with
+When you're back up, test the internet with
 
     curl icanhazip.com
 
 
 # GPIO Setup
 
-GPIO connection appears to only work on the Yocto side.  Yocto comes pre-installed with GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is opkg, and work's in pretty much the same way.
+GPIO appears to only work from Yocto.  Yocto comes pre-installed with the neccessary GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is `opkg`, and work's in pretty much the same way.
 
-    opkg opkg update
+    opkg update
     opkg install libmraa0
 
 
@@ -39,7 +39,7 @@ To test GPIO works:
         x.write(0)
         time.sleep(0.5)" > blink.py
 
-Connect an LED to your Edison's GPIO Block - high to 'GPIO44', low to 'GND'  Make sure you add a e.g. 1k resistor in series to protect the LED.
+Connect an LED to your Edison's GPIO Block - high to 'GPIO44', low to 'GND'  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
 
     python blink.py
 
