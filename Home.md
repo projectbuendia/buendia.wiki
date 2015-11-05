@@ -28,6 +28,7 @@ Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-sour
  * [[Setting Up an Edison]]
  * [[Software Install and Configuration]]
  * [[Setting up an OpenWRT router]]
+ * [[Adding LEDs to Edison to report on battery and server status]] (optional)
 
 ## For field users
 * [[Upon Receiving Your Gear]]
