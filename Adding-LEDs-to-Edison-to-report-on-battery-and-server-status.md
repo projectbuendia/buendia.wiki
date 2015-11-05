@@ -47,7 +47,7 @@ You should now be blinking.
 
 #### Buendia server status LED
 
-For this we'll use pins the following pins, which are labelled differently on the GPIO block to the code:
+For this we'll use the following pins. Note they're labelled differently on the GPIO block to the code:
 
 | Label on GPIO Block  | pin # in code | LED colour |
 | ------------- | ------------- | ------------- |
