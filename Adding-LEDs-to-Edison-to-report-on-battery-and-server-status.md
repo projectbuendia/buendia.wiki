@@ -38,7 +38,7 @@ Now let's test the GPIO.  Run the following 13 lines together:
         x.write(0)
         time.sleep(0.5)" > blink.py
 
-Connect an LED to your Edison's GPIO Block - high to the 'GPIO44' pin, low to 'GND'  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
+Connect an LED to your Edison's GPIO Block - high to the `GPIO44` pin, low to `GND`  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
 
     python blink.py
 
