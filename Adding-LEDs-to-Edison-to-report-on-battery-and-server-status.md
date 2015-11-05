@@ -14,13 +14,13 @@ When you're back up, test the internet with
 
 #### GPIO Setup
 
-GPIO appears to only work from Yocto.  Yocto comes pre-installed with the neccessary GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is `opkg`, and work's in pretty much the same way.
+GPIO appears to only work from Yocto.  Yocto comes pre-installed with the necessary GPIO libraries, but does require an update.  Yocto's package manager (equivalent of `apt-get`) is `opkg`, and work's in pretty much the same way.
 
     opkg update
     opkg install libmraa0
 
 
-To test GPIO works:
+To test GPIO:
 
     mkdir /home/root/gpio
     cd /home/root/gpio
@@ -39,11 +39,13 @@ To test GPIO works:
         x.write(0)
         time.sleep(0.5)" > blink.py
 
-Connect an LED to your Edison's GPIO Block - high to 'GPIO44', low to 'GND'  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
+Connect an LED to your Edison's GPIO Block - high to the 'GPIO44' pin, low to 'GND'  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
 
     python blink.py
 
 You should now be blinking.
 
+
+#### Buendia server status LED
 
 
