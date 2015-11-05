@@ -1,11 +1,9 @@
-First we need to deactivate the Buendia Server to connect to LAN internet.  This is covered in more detail here.
+First we need to deactivate the Buendia Server to connect to LAN internet.  This is covered in more detail here.  To do this connect to the Edison `screen` as documented in setup.  You'll find yourself in _Yocto_ (NB. not the jailed Debian OS that Buendia runs on and is accessible via e.g. `chroot /home/root/debian/ /bin/bash` or directly via `ssh`; `screen` is recommended here as `ssh` will be disrupted).
 
-    cd /home/root/debian/usr/share/buendia/site/
-    
     echo "NETWORKING_AP=0
     NETWORKING_DHCP_DNS_SERVER=0
     NETWORKING_SSID=MSF_Public
-    NETWORKING_PASSWORD=4MSFwifi" > 99-local
+    NETWORKING_PASSWORD=4MSFwifi" > /home/root/debian/usr/share/buendia/site/99-local
     
     reboot
 
@@ -16,11 +14,7 @@ When it comes back up test internet with
 
 # GPIO Setup
 
-GPIO connection appears to only work on the Yocto side.  The Debian OS that Buendia operates on sits on top of Yocto and is accessed via a 'chroot jail'.  You can step into Debian with:
-
-    chroot /home/root/debian/ /bin/bash
-
-.. and get back to Yocto with 'exit'.  Yocto comes pre-installed with GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is opkg, and work's in pretty much the same way.
+GPIO connection appears to only work on the Yocto side.  Yocto comes pre-installed with GPIO libraries, but does require one to be updated.  Yocto's package manager (equivalent of `apt-get`) is opkg, and work's in pretty much the same way.
 
     opkg opkg update
     opkg install libmraa0
