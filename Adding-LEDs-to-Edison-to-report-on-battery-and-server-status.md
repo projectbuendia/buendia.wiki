@@ -20,12 +20,13 @@ GPIO appears to only work from Yocto.  Yocto comes pre-installed with the necess
     opkg install libmraa0
 
 
-To test GPIO:
+#### Test the GPIO
 
     mkdir /home/root/gpio
     cd /home/root/gpio
     
-    # run the following 13 lines together
+Run the following 13 lines together:
+
     echo "import mraa
     import time
     
