@@ -2,8 +2,8 @@ First we need to deactivate the Buendia Server to connect to LAN internet.  This
 
     echo "NETWORKING_AP=0
     NETWORKING_DHCP_DNS_SERVER=0
-    NETWORKING_SSID=MSF_Public
-    NETWORKING_PASSWORD=4MSFwifi" > /home/root/debian/usr/share/buendia/site/99-local
+    NETWORKING_SSID=your_network_id
+    NETWORKING_PASSWORD=your_network_pwd" > /home/root/debian/usr/share/buendia/site/99-local
     
     reboot
 
