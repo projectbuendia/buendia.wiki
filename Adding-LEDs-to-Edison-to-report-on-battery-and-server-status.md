@@ -1,6 +1,6 @@
 First we need to deactivate the Buendia Server to connect to LAN internet.  This is covered in more detail [here](https://github.com/projectbuendia/buendia/wiki/Setting-up-an-Edison).  To do this connect to the Edison using `screen`, as documented in setup.  You'll find yourself in _Yocto_ (NB. not the jailed Debian OS that Buendia runs on and is accessible via e.g. `chroot /home/root/debian/ /bin/bash` or directly via `ssh`; `screen` is recommended here as `ssh` will be disrupted).  Next:
 
-[[Home]]
+[xx[Home]]
 
     echo "NETWORKING_AP=0
     NETWORKING_DHCP_DNS_SERVER=0
