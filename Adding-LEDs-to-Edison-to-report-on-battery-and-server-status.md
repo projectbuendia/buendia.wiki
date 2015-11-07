@@ -95,6 +95,24 @@ Add script to update-rc.d daemon
 
     update-rc.d server_status.sh defaults 99
 
+
+### Battery status LED
+
+For an LED to report on battery level you'll need to purchase the [ ]().
+
+We'll use the following pins to control an RGB LED. Note again they're labelled differently on the GPIO block to the code:
+
+| Label on GPIO Block  | pin # in code | RGB LED pin |
+| ------------- | ------------- | ------------- |
+| GP131  | 35  | red |
+| GP130  | 26  | green |
+| GP129  | 25  | blue |
+
+[WORK IN PROGRESS..]
+
+
+### Reinstating the Buendia server
+
 Setup is now complete.  Connect LED's to the GPIO as per the table above. Then revert the system to server mode:
 
     rm /home/root/debian/usr/share/buendia/site/99-local
