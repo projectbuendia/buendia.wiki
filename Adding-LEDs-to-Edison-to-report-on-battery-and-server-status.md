@@ -98,7 +98,7 @@ Add script to update-rc.d daemon
 
 ### Battery status LED
 
-For an LED to report on battery level you'll need to purchase the [ ]().
+For an LED to report on battery level you'll need to purchase the [SparkFun LiPo Fuel Gauge](https://www.sparkfun.com/products/10617).
 
 We'll use the following pins to control an RGB LED. Note again they're labelled differently on the GPIO block to the code:
 
