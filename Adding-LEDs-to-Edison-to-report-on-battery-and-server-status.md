@@ -28,7 +28,7 @@ Now let's test the GPIO.  Run the following 13 lines together:
     import time
     
     # Setup
-    x = mraa.Gpio(32)
+    x = mraa.Gpio(31)
     x.dir(mraa.DIR_OUT)
     
     # Loop
@@ -38,20 +38,66 @@ Now let's test the GPIO.  Run the following 13 lines together:
         x.write(0)
         time.sleep(0.5)" > blink.py
 
-Connect an LED to your Edison's GPIO Block - high to the `GPIO44` pin, low to `GND`  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
+Connect an LED to your Edison's GPIO Block - high to the `GP44` pin, low to `GND`  Make sure you add a resistor (e.g. 1k) in series to protect the LED.
 
     python blink.py
 
 You should now be blinking.
 
 
-#### Buendia server status LED
+### Buendia server status LED
 
-For this we'll use the following pins. Note they're labelled differently on the GPIO block to the code:
+For this we'll use the following pins to control an RGB LED. Note they're labelled differently on the GPIO block to the code:
 
-| Label on GPIO Block  | pin # in code | LED colour |
+| Label on GPIO Block  | pin # in code | RGB LED pin |
 | ------------- | ------------- | ------------- |
-| GPIO44  | 31  | red |
-| GPIO45  | 45  | green |
-| GPIO46  | 32  | blue |
+| GP44  | 31  | red |
+| GP45  | 45  | green |
+| GP46  | 32  | blue |
+
+Setup working folders
+
+    mkdir /home/root/debian/home/buendia
+    mkdir /home/root/debian/home/buendia/sd
+    cd /home/root/debian/home/buendia
+
+Get the server-reporting Python script
+
+    chroot /home/root/debian git clone https://github.com/geotheory/buendia_server_status
+    cp buendia_server_status/server_status.py /home/root/gpio
+    chmod 755 /home/root/gpio/server_status.py
+
+Now we'll configure the Python script to run on startup.  This means creating a `.sh` file that will call it, and telling Yocto to execute at startup.
+
+    mkdir /etc/init.d
+    
+    echo "#!/bin/sh
+    python /home/root/gpio/server_status.py >> /home/root/debian/home/buendia/sd/log.txt 2>&1" > /etc/init.d/server_status.sh
+    
+    chmod 755 /etc/init.d/server_status.sh
+
+Add script to update-rc.d daemon
+
+    update-rc.d /etc/init.d/server_status.sh defaults 99
+
+#### Mount SD card
+
+Append a line to debian's /etc/rc.local file (before 'exit') to mount the SD at /home/buendia/sd on startup
+
+    chroot /home/root/debian perl -0777 -i -pe 's/^exit 0/# mount SD card\nmount \/dev\/mmcblk1p1 \/home\/buendia\/sd\/ &\n\nexit 0/igm' /etc/rc.local
+
+Check it looks right - should see `mount /dev/mmcblk1p1 /home/buendia/sd/ &` above `exit 0`
+
+    tail /home/root/debian/etc/rc.local
+
+Symbolic link to log
+
+    ln -s /home/root/debian/home/buendia/sd/log.txt /home/root/gpio/log.txt
+
+Setup is now complete.  Connect LED's to the GPIO as per the table above. Then revert the system to server mode:
+
+    rm /home/root/debian/usr/share/buendia/site/99-local
+    reboot
+
+You should now see the LED's flicker to test, and then begin reporting server status
 
