@@ -61,26 +61,7 @@ Setup working folders
     mkdir /home/root/debian/home/buendia/sd
     cd /home/root/debian/home/buendia
 
-Get the server-reporting Python script
-
-    chroot /home/root/debian git clone https://github.com/geotheory/buendia_server_status
-    cp buendia_server_status/server_status.py /home/root/gpio
-    chmod 755 /home/root/gpio/server_status.py
-
-Now we'll configure the Python script to run on startup.  This means creating a `.sh` file that will call it, and telling Yocto to execute at startup.
-
-    mkdir /etc/init.d
-    
-    echo "#!/bin/sh
-    python /home/root/gpio/server_status.py >> /home/root/debian/home/buendia/sd/log.txt 2>&1" > /etc/init.d/server_status.sh
-    
-    chmod 755 /etc/init.d/server_status.sh
-
-Add script to update-rc.d daemon
-
-    update-rc.d /etc/init.d/server_status.sh defaults 99
-
-#### Mount SD card
+Mount SD card
 
 Append a line to debian's /etc/rc.local file (before 'exit') to mount the SD at /home/buendia/sd on startup
 
@@ -90,9 +71,29 @@ Check it looks right - should see `mount /dev/mmcblk1p1 /home/buendia/sd/ &` abo
 
     tail /home/root/debian/etc/rc.local
 
-Symbolic link to log
+Symbolic folder from Yocto to debian SD card folder
 
-    ln -s /home/root/debian/home/buendia/sd/log.txt /home/root/gpio/log.txt
+    ln -s /home/root/debian/home/buendia/sd /home/root/gpio/sd
+
+Get the server-reporting Python script
+
+    chroot /home/root/debian git clone https://github.com/geotheory/buendia_server_status
+    cp buendia_server_status/server_status.py /home/root/gpio
+    chmod 755 /home/root/gpio/server_status.py
+
+Now we'll configure the Python script to run on startup.  This means creating a `.sh` file that will call it, and telling Yocto to execute at startup.
+
+    mkdir /etc/init.d
+    cd /etc/init.d
+    
+    echo "#!/bin/sh
+    python /home/root/gpio/server_status.py >> /home/root/gpio/sd/log.txt 2>&1" > server_status.sh
+    
+    chmod 755 server_status.sh
+
+Add script to update-rc.d daemon
+
+    update-rc.d server_status.sh defaults 99
 
 Setup is now complete.  Connect LED's to the GPIO as per the table above. Then revert the system to server mode:
 
