@@ -1,3 +1,5 @@
+**Note:** Sync is being overhauled. See [Fixing Sync for Project Buendia](//j.mp/buendia-sync)
+
 # Summary
 The Buendia client application currently retrieves virtually all of its remote data by performing sync operations with the Buendia server. Sync may be triggered in a number of different ways, with a variety user-facing effects. This document describes these various sync processes in detail.
 
