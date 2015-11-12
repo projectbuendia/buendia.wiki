@@ -1,3 +1,6 @@
+# Out of date
+**Note**: this is out of date as a result of recent sync changes. Tracking issue: [#32](https://github.com/projectbuendia/buendia/issues/32)
+
 # Summary
 This document contains the Buendia REST API specification. Throughout the document a specific syntax is used to compactly describe a family of possible URLs. This syntax is defined as follows:
 
