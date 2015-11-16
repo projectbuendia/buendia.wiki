@@ -2,6 +2,8 @@ Follow these instructions to set up a Mac or Debian Linux computer as a "flash s
 
 ## Setting up a Mac as a flash station
 
+**Note:** OSX El Capitan can't be used as a flash station at the moment because HoRNDIS (see below) doesn't support El Capitan yet. See https://github.com/jwise/HoRNDIS/issues/42 for details. In the meantime, you may be better off setting up a VM as a flash station.
+
   1. Get `dfu-util`.
 You can get it by downloading [Openmoko Flasher](http://wiki.openmoko.org/wiki/Mac_OS_X#Graphical_Flashing_with_Openmoko_Flasher) and copying the binary located at `Openmoko Flasher.app/Contents/MacOS/dfu-util` to a directory on your `PATH`;
 or you can get it using Homebrew with the following steps:
