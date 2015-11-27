@@ -55,7 +55,9 @@ Your push to master (the `git push` command above) will be automatically detecte
 
 If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `client-master` job in the Jenkins web UI (click "Build Now").
 
-## Creating a signed release APK
+## Creating a signed release APK (optional, not required)
+
+**This step is optional and that release repo doesn't exist so someone needs to figure out how to do this and document it here. Skip this for now**
 
 To create a signed release APK, you'll first need access to our signing key. Clone the [[release repository|https://github.com/projectbuendia/release]] into a sibling directory of your `client` repository:
 ```
