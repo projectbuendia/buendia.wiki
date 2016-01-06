@@ -31,3 +31,26 @@ or you can get it using Homebrew with the following steps:
 ## Setting up a Debian Linux machine as a flash station
 
 Get `dfu-util` by running `apt-get install dfu-util` and you should be good.
+
+## Setting up a Raspberry Pi as a flash station
+
+Flashing the Edison from a Raspberry Pi 2 running Raspbian (Jessie) is possible, and potentially useful as a backup arrangement.  First install `dfu-util` as per Debian above.
+
+The Pi needs an SD card big enough to hold the Buendia flash files - probably min 16 GB.  But if you don't have one you can get by with a smaller SD card and a USB stick (probably min 8 GB).  Plug in the USB and take the following steps:
+
+    mkdir ~/USB
+    ls /dev/sd*           # identify the USB 
+    mount /dev/sdb ~/USB  # 'sdb' as example
+
+You also need to shift the /tmp folder to USB, as the flash process stores flash files there.
+
+    mkdir ~/USB/tmp
+    rm /tmp
+    ln -s ~/USB /tmp      # move tmp to USB and symlink back
+    
+Now when you [install the buendia directory to begin flashing](https://github.com/projectbuendia/buendia/wiki/Setting-up-an-Edison), do it to the USB..
+
+    cd ~/USB
+    git clone https://github.com/projectbuendia/buendia
+    cd buendia
+    # etc...
