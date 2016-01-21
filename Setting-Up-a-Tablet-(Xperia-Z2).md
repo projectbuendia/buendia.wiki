@@ -1,7 +1,7 @@
 Use the following procedure to set up a new tablet with buendia.
 
 1. Tablet welcome (turn on for the first time)
-  1. Language: UK English, Region: United Kingdom; then let the tablet reboot
+  1. Language: English (United Kingdom), Region: United Kingdom; then let the tablet reboot
   2. Language: UK English (again)
   3. Welcome: Check "I am aware of the important information" and continue
   4. Wi-Fi connection: skip
@@ -47,7 +47,7 @@ Use the following procedure to set up a new tablet with buendia.
 8. Initial sync (should only be performed for development tablets)
   1. Open the app
   2. If necessary, go to Settings and set the Buendia server URL e.g. to 'dev.projectbuendia.org'
-  3. Wait for Guest User to appear and tap the Guest User square.  After some loading ("Syncing observations...", etc.) the main list of tents should appear.  This step is optional; it just makes for a snappier first user experience and also helps you confirm that you have the correct username and password.
+  3. Wait for Guest User to appear and tap the Guest User square.  After some loading ("Syncing observations...", etc.) the main list of locations should appear.  This step is optional; it just makes for a snappier first user experience and also helps you confirm that you have the correct username and password.
   4. If this process has been performed on a production tablet, clear the data before shipping by following the instructions in the section below.
 
 ***
