@@ -11,6 +11,7 @@ Use the following procedure to set up a new tablet with buendia.
   8. Tap "Finish"
   9. Data disclaimer: Tap "Next" just once
   10. Data disclaimer: Uncheck "Help improve quality" then tap "Done"
+  * Go to the Settings tab (swipe down from the top of the screen and hit the wrench-and-screwdriver icon), go to Display, and change the Sleep time from 30 seconds to 10 minutes.
 2. Home screen cleanup
   1. Remove all items on the primary home screen except for the clock and camera app
   2. Delete all four other home screens (long-press an empty space in a home screen, then press the 'X' button in the top right corner)
@@ -18,7 +19,7 @@ Use the following procedure to set up a new tablet with buendia.
   1. Go to Wi-Fi (pull down from top-right corner long-press the Wi-Fi button, then click Wi-Fi in the pop-up menu)
   2. Turn Wi-Fi on and connect to a wi-fi network connecting to the internet
   3. Open Chrome, when asked to sign in, say No thanks
-  4. Go to http://jenkins.projectbuendia.org/job/client-dev
+  4. Go to http://jenkins.projectbuendia.org/
   5. Go to Menu -> Add to Home Screen to add this page to your home screen for easy updating of the app later
   6. Download the latest app-debug.apk file
   7. Go to http://builds.projectbuendia.org/pilot/
