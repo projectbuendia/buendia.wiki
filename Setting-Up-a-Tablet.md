@@ -6,7 +6,7 @@ Open the "Settings" app, tap **Wifi**, and connect to the network using the netw
 
 ## Get the app
 
-Open the "Chrome" app and type "server" in the address bar.  You should get a status page.
+Open the "Chrome" app and type "server/" (needs to have the slash at the end on a tablet that has never connected to the server before) in the address bar.  You should get a status page.
 
 Tap **Download client app**.  Tap the filename next to "Latest version", download it, and install it.  When the download is complete, you can pull down the notification area or open the "Downloads" app to find the downloaded file and tap it there to install it.
 
