@@ -5,12 +5,15 @@ Use the following procedure to set up a new tablet with buendia.
   2. Language: UK English (again)
   3. Welcome: Check "I am aware of the important information" and continue
   4. Wi-Fi connection: skip
-  5. Join the world of Sony: skip
-  6. Accounts: skip
-  7. Location services: Uncheck "Enable location services" and continue
-  8. Tap "Finish"
-  9. Data disclaimer: Tap "Next" just once
-  10. Data disclaimer: Uncheck "Help improve quality" then tap "Done"
+  5. Set time and date. 
+  6. Join the world of Sony: skip
+  7. Google: Skip
+  8. Google: skip
+  9. Accounts: skip
+  10. Location services: Uncheck "Enable location services" and continue
+  11. Tap "Finish"
+  12. Data disclaimer: Tap "Next" just once
+  13. Data disclaimer: Uncheck "Help improve quality" then tap "Done"
   * Go to the Settings tab (swipe down from the top of the screen and hit the wrench-and-screwdriver icon), go to Display, and change the Sleep time from 30 seconds to 10 minutes.
 2. Home screen cleanup
   1. Remove all items on the primary home screen except for the clock and camera app
@@ -39,17 +42,21 @@ Use the following procedure to set up a new tablet with buendia.
     3. Update Centre
     4. One-Touch Setup
     5. my Xperia
-6. Increase period before sleeping and turn on 'tap to wake up'
+6. Disable start-up sound
+  1. Open Settings, go to Sounds and notifications > disable start up sound
+8. Increase period before sleeping and turn on 'tap to wake up'
   1. Open Settings, go to Display
   2. Change 'Sleep' to '10 minutes'
   3. Click 'Tap to wake up'
-7. Configure wifi
+8. Configure wifi
   1. Open Settings, go to wifi, connect to the same network as the Buendia server.
-8. Initial sync (should only be performed for development tablets)
+9. Initial sync (should only be performed for development tablets)
   1. Open the app
   2. If necessary, go to Settings and set the Buendia server URL e.g. to 'dev.projectbuendia.org'
   3. Wait for Guest User to appear and tap the Guest User square.  After some loading ("Syncing observations...", etc.) the main list of locations should appear.  This step is optional; it just makes for a snappier first user experience and also helps you confirm that you have the correct username and password.
   4. If this process has been performed on a production tablet, clear the data before shipping by following the instructions in the section below.
+10. Set password 
+  1. Open settings, go to security, got 
 
 ***
 
