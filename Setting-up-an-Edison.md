@@ -43,6 +43,8 @@ First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/P
   screen -L /dev/ttyUSB* 115200          # on Linux
   ```
 
+  If using a Mac, you may have problems with using `screen` to access the Edison. The drivers [here](http://www.ftdichip.com/Drivers/VCP.htm) may be of use. More context on this problem [here](http://forum.arduino.cc/index.php?PHPSESSID=17ab7vl0ei89cj08hrcmneri23&topic=195557.0).
+
 7. If using a Mac as a flash station, the process may get stuck at the first power on as the newly flashed Edison is no longer seen as the same device by the Network Preferences (see the [[Preparing a flash station]] page.  You may need to set it to have IP address 192.168.2.1 which is what the script expects. If this happens, go to Network Preferences and you will see a device called "Edison". For "Configure IPv4" select "Manually" and enter `192.168.2.1` as the IP address.
 
 ## Do a few final configuration steps
