@@ -1,4 +1,6 @@
-Project Buendia ([photos and video](http://projectbuendia.org/)) is an open-source medical record system designed for relief missions. It was originally created in collaboration with [MSF](http://msf.org/) in response to the [2014 Ebola epidemic in West Africa](http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa).
+Project Buendia is an open-source electronic medical record (EMR) system designed for relief missions. It was originally created in collaboration with [MSF](http://msf.org/) in response to the [2014 Ebola epidemic in West Africa](http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa).
+
+Today's current project is an MSF funded 6 month innovation project creating an EMR for Emergency response.
 
 ## For product managers and designers
 * [Product Management and Design](https://drive.google.com/open?id=0B3dUvO2IioA9fl9iTmx0NXVmRE1lV2xOZWlfRjBwblFxSWlXU3NMRnF5YUQ5T2pfSVNIVHc&authuser=0) — the project's history, priorities, goals, user research, design artifacts, and reference materials.
