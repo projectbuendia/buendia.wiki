@@ -1,5 +1,7 @@
 
-First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/Preparing-a-flash-station).  Then:
+First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/Preparing-a-flash-station).
+
+**Note:** if the build server is down or you don't have an internet connection, you can set up a local package server using the instructions [here](https://docs.google.com/document/d/1CtbGewjBg0pF1FFSNKArqkllbDvC9oBgLvKsYWRAZPM/edit).
 
 ## Flash the Edison
 
