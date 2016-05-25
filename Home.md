@@ -3,7 +3,7 @@ Project Buendia is an open-source electronic medical record (EMR) system designe
 Today's current project is an MSF funded 6 month innovation project creating an EMR for Emergency (EMR-E) response.
 
 ## For product managers and designers
-* [Product Management and Design](https://drive.google.com/open?id=0B3dUvO2IioA9fl9iTmx0NXVmRE1lV2xOZWlfRjBwblFxSWlXU3NMRnF5YUQ5T2pfSVNIVHc&authuser=0) — the project's history, priorities, goals, user research, design artifacts, and reference materials.
+* [Product Management and Design](https://drive.google.com/folderview?id=0B2v1h7L73-eufnlxSWlYdWdLR1FDQzlNZF9LaS1waXRGaTczUXRKSDJvTXlNSDV5bTdnMXM&usp=sharing) — the project's history, priorities, goals, user research, design artifacts, and reference materials.
 
 ## For software developers
 * About the software
@@ -36,7 +36,7 @@ Today's current project is an MSF funded 6 month innovation project creating an 
 * [[Upon Receiving Your Gear]]
 * [[Setting Up a Tablet]]
 * [[Server Indicator Lights]]
-* [Field Guides](https://drive.google.com/open?id=0B3dUvO2IioA9fno4TUN2TGJuTGJnWU1lOEpkT0RCTkJid3REeEF4SWl4TU5oZG9BZXFiY1k&authuser=0) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
+* [Field Guides](https://drive.google.com/folderview?id=0B2v1h7L73-eufmF6TFo2MldFZUxKdkxIQi1NX00xTVI1TnBFb1pnNmUzZnRhV1hwZEVLTVU&usp=sharing) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 * **Advanced**: [[Changing Wifi Settings]]
 
 ## For new contributors
