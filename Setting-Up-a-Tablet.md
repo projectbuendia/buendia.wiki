@@ -1,5 +1,7 @@
 To set up a tablet for field use, do the following.
 
+See also: [[Setting Up a Tablet (Xperia Z2)]]
+
 ## Configure wifi
 
 Open the "Settings" app, tap **Wifi**, and connect to the network using the network name and password you were given.
