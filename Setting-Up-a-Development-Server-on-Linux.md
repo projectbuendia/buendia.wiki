@@ -2,7 +2,7 @@
 
 # Setting up a server: Linux
 
-Dump from this Google Doc: https://docs.google.com/document/d/1OpFTpXLBWvnyaCYebZfBO0OxjrPU1JtuvyDhxqr0cYM/edit#heading=h.v10gzaefd94o
+[Dumped from this Google Doc](https://drive.google.com/open?id=1R5gys5AGt5Nk9nb5z8t_j1-3HK4EX4SuPzTbZQp8oAc)
 
 In this document we will describe setting up Buendia on Google Compute Engine (GCE). This gives us known base configuration among the many possible linux configurations. 
 
