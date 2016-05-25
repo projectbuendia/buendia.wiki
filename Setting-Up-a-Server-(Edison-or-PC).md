@@ -26,10 +26,10 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 See [[Setting up an Edison]].
 
 ### Trying it out on a computer (Windows)
-See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1A6T0szbydLS2IeA0qD8LjvOq4U4MGBN1UzZ-Xsgs3cs/edit]].
+See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1kvOuicPZC5XKlCgUWoiox7xzKiUA8xrRS4BKYbtAZb4/edit?usp=sharing]].
 
 ### Trying it out on a computer (Mac)
-See the document [[Setting up a server: Mac|https://docs.google.com/document/d/1ji0Z4vImxsuiSjJ8EswVjKW02ZEDXwl_i8nAvRDExJo/edit]].
+See the document [[Setting up a server: Mac|https://docs.google.com/document/d/1eY2w7Xba_-12_yVGCuTTypf-RsNoedc5bxKAxrOiMbs/edit?usp=sharing]].
 
 
 ### Adding Project Buendia compatibility to an existing OpenMRS installation
