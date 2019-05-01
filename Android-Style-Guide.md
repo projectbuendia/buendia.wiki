@@ -468,7 +468,9 @@ Beginning with the prose form of the name:
 
 1. Convert the phrase to plain ASCII and remove any apostrophes. For example, "Müller's algorithm" might become "Muellers algorithm".
 1. Divide this result into words, splitting on spaces and any remaining punctuation (typically hyphens).
-  * *Recommended*: if any word already has a conventional camel-case appearance in common usage, split this into its constituent parts (e.g., "AdWords" becomes "ad words"). Note that a word such as "iOS" is not really in camel case *per se*; it defies any convention, so this recommendation does not apply.
+  * If any word already has a conventional camel-case appearance in common usage, split this into its constituent parts (e.g., "AdWords" becomes "ad words"). Note that a word such as "iOS" is not really in camel case *per se*; it defies any convention, so this recommendation does not apply.
+  * Some English words are ambiguously hyphenated; for example, "nonempty" and "non-empty" are both correct spellings.  If the first part is a common prefix rather than a real word, don't split it off ("non" is not a word, so the method name `checkNonempty` is better than `checkNonEmpty`).  Otherwise prefer the most common hyphenation.
+
 1. Now lowercase __everything__ (including acronyms), then uppercase only the first character of:
   * ... each word, to yield __PascalCase__, or
   * ... each word except the first, to yield __camelCase__
@@ -481,12 +483,12 @@ Note that the casing of the original words is almost entirely disregarded. Examp
 | "XML HTTP request" | XmlHttpRequest | XMLHTTPRequest |
 | "new customer ID" | newCustomerId | newCustomerID |
 | "inner stopwatch" | innerStopwatch | innerStopWatch |
+| "check non-empty" | checkNonempty | checkNonEmpty |
+| "battery-powered devices" | batteryPoweredDevices | batterypoweredDevices |
 | "supports IPv6 on iOS?" | supportsIpv6OnIos | supportsIPv6OnIOS |
 | "YouTube importer" | YouTubeImporter | YoutubeImporter* |
 
 *Acceptable, but not recommended.
-
-**Note**: Some words are ambiguously hyphenated in the English language: for example "nonempty" and "non-empty" are both correct, so the method names `checkNonempty` and `checkNonEmpty` are likewise both correct.
 
 # 6 Programming Practices
 
