@@ -1,7 +1,7 @@
 For an overview of the Android Client, see [[Client Overview]].
 
 For additional details, see:
-* [[Setting Up a Client Development Environment]]
+* [Setting up a client development environment](https://github.com/projectbuendia/client/blob/dev/README.md)
 * [[Client Data Architecture]]
 * [[Client Database Model]]
 * [[MVC in Android Client]]
