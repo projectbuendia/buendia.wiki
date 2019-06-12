@@ -1,5 +1,9 @@
 This is the procedure to follow when managing a Buendia server release.
 
+## Version numbering
+
+Note the project's [package version numbering conventions](Software-Package-Management#project-version-numbering-conventions).
+
 ## Prerequisites
 
 First make sure you have the [[git flow extension|http://danielkummer.github.io/git-flow-cheatsheet/]] installed. On a Mac, `brew install git-flow`, or on Linux, `apt-get install git-flow`.
