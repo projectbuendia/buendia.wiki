@@ -1,3 +1,10 @@
+# Project version numbering conventions
+
+There are three kinds of package version numbers:
+* **0.8.4** — This is a public release.
+* **0.8.4+b15** — This is CircleCI build number 15, and the most recent preceding release is 0.8.4.
+* **0.8.4~123456** — This is a developer build at Git commit number 123456, and the most recent preceding release is 0.8.4. If this version number also contains the text "dirty", then the build was made from a Git tree with uncommitted changes. 
+
 # How to locally build a .deb package
 
 ```
