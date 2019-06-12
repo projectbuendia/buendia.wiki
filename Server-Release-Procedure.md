@@ -14,7 +14,7 @@ You'll be asked a few questions.  You only need to type "dev" for next release d
   Branch name for production releases: [master]
   Branch name for "next release" development: [master] dev   # <-- type "dev"
   How to name your supporting branch prefixes?
-  Feature branches? [feature/]
+  Feature branches? [feature/] # <-- type YOUR username here, so we know whose branch it is
   Release branches? [release/]
   Hotfix branches? [hotfix/]
   Support branches? [support/]
