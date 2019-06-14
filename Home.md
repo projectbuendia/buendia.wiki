@@ -28,6 +28,7 @@ Today's current project is an update and upgrade of the project for use in the 2
 ## For gear prep staff
 — Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
  * [[Setting Up an Edison]]
+ * [[Setting Up a Server]]
  * [[Software Install and Configuration]]
  * [[Setting up an OpenWRT router]]
  * [[Adding LEDs to Edison to report on battery and server status]] (optional)
