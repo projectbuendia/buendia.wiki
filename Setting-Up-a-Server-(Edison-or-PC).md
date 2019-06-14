@@ -21,9 +21,31 @@ After setting up the server it all of the following will have been added.
 
 Below are instructions for 4 situations you might be in, whether you are doing a field deployment, or just trying it out.
 
-### Standard clean field deployment
+### DEPRECATED clean field deployment
 
 See [[Setting up an Edison]].
+
+### Deployment on an Intel NUC
+
+#### Install Debian on the NUC
+
+- First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
+- Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
+- Put the USB stick into the NUC. You'll want a keyboard and HDMI-enabled monitor as well. Choose Install and follow the instructions!
+  - MUCH MORE COULD BE SAID HERE!
+    - Probably good to recommend a separate /home partition
+    - Do it headless; choose no window system but yes to ssh server
+    - Probably set up a user called Buendia with sudo privileges
+- Edit the /etc/network/interfaces file. Add:
+
+```
+auto wlp2s0
+iface wlp2s0 inet dhcp
+    wpa-ssid mywifiname
+    wpa-psk mywifipassword
+````
+- Reboot the server. It should now be on the wifi.
+- INSTALL SCHUYLER'S STUFF
 
 ### Trying it out on a computer (Windows)
 See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1kvOuicPZC5XKlCgUWoiox7xzKiUA8xrRS4BKYbtAZb4/edit?usp=sharing]].
