@@ -27,7 +27,7 @@ See [[Setting up an Edison]].
 
 ### Deployment on an Intel NUC
 
-#### Install Debian on the NUC
+#### Manual install on Debian on the NUC
 
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
 - Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
@@ -45,7 +45,32 @@ iface wlp2s0 inet dhcp
     wpa-psk mywifipassword
 ````
 - Reboot the server. It should now be on the wifi.
-- INSTALL SCHUYLER'S STUFF
+- from root, install sudo
+- Install git
+- Clone the repo and step into it
+```
+git clone https://github.com/projectbuendia/buendia
+cd buendia
+```
+- Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-debian.sh):
+```
+sudo cp -av tools/apt/* /etc/apt/
+sudo apt update
+sudo apt install openjdk-7-jdk
+```
+- Enable apt to grab packages via https
+```
+sudo apt install apt-transport-https
+```
+- Add ```deb [trusted=yes] https://projectbuendia.github.io/builds/packages unstable main``` to /etc/apt/sources.list
+
+- install the server
+
+```
+sudo apt install -y buendia-site-test
+sudo apt install -y buendia-server
+```
+- Use ```ip addr show``` to figure out what address the NUC is on on your local network. Go to that address: xx.xx.xx.xx:9000/openmrs. If you see the OpenMRS dashboard page, things probably worked.
 
 ### Trying it out on a computer (Windows)
 See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1kvOuicPZC5XKlCgUWoiox7xzKiUA8xrRS4BKYbtAZb4/edit?usp=sharing]].
