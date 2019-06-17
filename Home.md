@@ -4,7 +4,7 @@ Today's current project is an update and upgrade of the project for use in the 2
 
 ## For product managers and designers
 * [Product Management and Design](https://drive.google.com/folderview?id=0B2v1h7L73-eufnlxSWlYdWdLR1FDQzlNZF9LaS1waXRGaTczUXRKSDJvTXlNSDV5bTdnMXM&usp=sharing) — the project's history, priorities, goals, user research, design artifacts, and reference materials. 
-* Project recovery: credentials and associated websites/profiles. https://github.com/projectbuendia/buendia/tree/dev/recovery
+* [Project recovery](https://github.com/projectbuendia/buendia/tree/dev/recovery) - credentials and associated websites/profiles. 
 
 
 ## For software developers
