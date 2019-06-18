@@ -52,23 +52,18 @@ iface wlp2s0 inet dhcp
 git clone https://github.com/projectbuendia/buendia
 cd buendia
 ```
-- Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-debian.sh):
-```
-sudo cp -av tools/apt/* /etc/apt/
-sudo apt update
-sudo apt install openjdk-7-jdk
-```
+- Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-server.sh) as follows:
 - Enable apt to grab packages via https
 ```
 sudo apt install apt-transport-https
 ```
-- Add ```deb [trusted=yes] https://projectbuendia.github.io/builds/packages unstable main``` to /etc/apt/sources.list
+- Add ```deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main java``` to /etc/apt/sources.list
 
 - install the server
 
 ```
-sudo apt install -y buendia-site-test
-sudo apt install -y buendia-server
+sudo apt update
+sudo apt install -y buendia-site-test buendia-server
 ```
 - Use ```ip addr show``` to figure out what address the NUC is on on your local network. Go to that address: xx.xx.xx.xx:9000/openmrs. If you see the OpenMRS dashboard page, things probably worked.
 
