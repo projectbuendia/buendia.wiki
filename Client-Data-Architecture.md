@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 # Summary
 The Buendia client encapsulates most access to data in an application data model, which retrieves data from a local database and first populates the local database, if necessary. This document gives an overview of how the client data model is structured.
 
