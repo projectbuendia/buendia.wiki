@@ -21,9 +21,9 @@ After setting up the server it all of the following will have been added.
 
 Below are instructions for 4 situations you might be in, whether you are doing a field deployment, or just trying it out.
 
-### DEPRECATED clean field deployment
+### Deployment on an Intel Edison (no longer used)
 
-See [[Setting up an Edison]].
+See [[Setting up an Intel Edison Server]].
 
 ### Deployment on an Intel NUC
 
