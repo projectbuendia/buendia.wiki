@@ -1,3 +1,5 @@
+###### 2019 status: Current (but incomplete)
+
 These are the kinds of information we store in OpenMRS, together with the relevant service interfaces and model classes in the OpenMRS API that we use:
 
 1. Clinicians, to identify who made observations or gave orders:
