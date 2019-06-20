@@ -1,18 +1,14 @@
-Hi! If you are interested in installing Project Buendia's Ebola medical records tool at a new site, then you are in the right place. This might be in the field or just to try it out. This page will tell you what you need, how to set it up, and design considerations you'll need to think about. First let's look at what you'll need:
+###### 2019 status: Current
 
-  * one or more Android devices
-  * a server
-  * a local wireless network
-  * power for the above
-  * some work to configure all the above
+The server can be installed on any Debian Linux system (for example, on a desktop machine, a server in the cloud, an Intel NUC, or a Raspberry Pi).  You can also set up a Linux VM on your machine using [Vagrant](vagrantup.com).
 
-First you will need to get these things; see [[Hardware Requirements]] for details.
-Then you will need to set them up.
+You can also set up and run the server software on a MacOS computer, in a more limited way (enough to store and retrieve patient data so the Buendia app will work properly on your tablets, but without self-management functions like automatic backup and software update).
 
-# Setting it up
+See [[Hardware Requirements]] for details on obtaining a server device, client devices, or network hardware.
 
-## The Server
-After setting up the server it all of the following will have been added.
+## The Buendia Server
+
+A working Buendia server has the following installed:
 
   * A working OpenMRS system
   * The CIEL standard concept dictionary
@@ -21,13 +17,9 @@ After setting up the server it all of the following will have been added.
 
 Below are instructions for 4 situations you might be in, whether you are doing a field deployment, or just trying it out.
 
-### Deployment on an Intel Edison (no longer used)
-
-See [[Setting up an Intel Edison Server]].
-
 ### Deployment on an Intel NUC
 
-#### Manual install on Debian on the NUC
+#### Installing Debian on the NUC
 
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
 - Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
@@ -73,12 +65,6 @@ See the document [[Setting up a server: Windows|https://docs.google.com/document
 ### Trying it out on a computer (Mac)
 See the document [[Setting up a server: Mac|https://docs.google.com/document/d/1eY2w7Xba_-12_yVGCuTTypf-RsNoedc5bxKAxrOiMbs/edit?usp=sharing]].
 
+### Deployment on an Intel Edison (no longer used)
 
-### Adding Project Buendia compatibility to an existing OpenMRS installation
-
-This is by far the hardest, due to assumptions me make about locations and the OpenMRS Concept dictionary. In order to do this, you should be an experienced OpenMRS Implementer, and familiar with the OpenMRS concept dictionary. Please:
-  * do NOT try this on a live system before trying it on a test system
-  * BACK UP ALL YOUR DATA FIRST!
-
-
-`TODO: work out if this is possible, and if so how they do it`
+See [[Setting up an Intel Edison Server]]
