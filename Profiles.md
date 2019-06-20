@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 A Buendia "profile" is a configuration file that defines the charts and forms that will appear on the tablet.  Charts determine how the patient information is displayed; forms determine how the patient information is entered.
 
 The profile resides on the server; once a profile has been installed there, all the tablets will pick it up on their next full sync (which happens every 5 minutes).
