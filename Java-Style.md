@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 To help you with these style conventions, we strongly suggest that you import the settings file for your project.  The [buendia repo](https://github.com/projectbuendia/buendia) contains [`intellij-idea-settings.jar`](https://github.com/projectbuendia/buendia/blob/dev/intellij-idea-settings.jar) and the [client repo](https://github.com/projectbuendia/client) contains [`android-studio-settings.jar`](https://github.com/projectbuendia/client/blob/dev/android-studio-settings.jar).  You can import them with the **File** > **Import Settings...** command, available in both IntelliJ IDEA and in Android Studio.  Once you have imported these settings, the **Reformat Code** command (Command-Option-L on a Mac) will automatically reformat and rearrange code as described here.
 
 #### Fight verbosity
