@@ -1,6 +1,10 @@
 ## Staging server setup
 
+These instructions more or less encompass setting up from scratch a server for staging deployments from the `unstable` buendia apt suite.
+
 ### Create an SSH key pair
+
+Don't set a passphrase on the private key.
 
 ```
 ssh-keygen -t ecdsa -b 256 -C "CircleCI deployment" -f buendia-deploy
@@ -17,7 +21,9 @@ Go to the [SSH permissions](https://circleci.com/gh/projectbuendia/buendia/edit#
 
 ### Create a new droplet in Digital Ocean
 
-First, we set up a droplet in Digital Ocean running Debian 9.7. Set the hostname to `staging.buendia.org` or similar and then set the `STAGING_HOST` variable in the [CircleCI environment setup](https://circleci.com/gh/projectbuendia/buendia/edit#env-vars) to same.
+First, we set up a droplet in Digital Ocean running Debian 9.7. Add a new SSH key and upload the public key in `buendia-staging`.
+
+Set the hostname to `staging.buendia.org` or similar and then set the `STAGING_HOST` variable in the [CircleCI environment setup](https://circleci.com/gh/projectbuendia/buendia/edit#env-vars) to same.
 
 ### Create a buendia user and give it sudo access
 
@@ -43,3 +49,11 @@ apt-get install -y buendia-server buendia-site-test
 ```
 
 This host should now be ready for deployment from the `deploy-staging` CircleCI job.
+
+### Clean up locally
+
+Back in your own working directory, clean up the unencrypted SSH keys.
+
+```
+rm -f buendia-staging buendia-staging.pub
+```
