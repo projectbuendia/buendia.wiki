@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 OpenMRS provides a large and quite complex relational data model for medical records, and a Java implementation that uses Hibernate to integrate with a few different SQL databases.  Buendia deployments use MySQL.
 
 Handy places to look for information:
