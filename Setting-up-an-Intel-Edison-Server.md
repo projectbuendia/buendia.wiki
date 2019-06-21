@@ -1,3 +1,4 @@
+###### 2019 status: Obsolete
 
 First [prepare a flash station](https://github.com/projectbuendia/buendia/wiki/Preparing-a-flash-station).
 
