@@ -24,30 +24,33 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
 - Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
 - Put the USB stick into the NUC. You'll want a keyboard and HDMI-enabled monitor as well. Choose Install and follow the instructions!
+
 **once the usb stick is inserted and the NUC is turned on**
 
-Screen: Debian GNU/Linux UEFI Installer Menu:
+###### Screen: Debian GNU/Linux UEFI Installer Menu:
   - select: Graphical Install
-Screen: Select Language (1 screen)
+###### Screen: Select Language (1 screen)
   - select: english
-Screen: Select Your Location (1 screen)
+###### Screen: Select Your Location (1 screen)
   - select: United States
-Screen: Configure Keyboard (1 screen)
+###### Screen: Configure Keyboard (1 screen)
   - select: American English (or preference)
+
 *loading bars*
 
-Screen: Detect Network Hardware (1 screen)
+###### Screen: Detect Network Hardware (1 screen)
   - select: yes 
   - note: you should have the non-free firmware files loaded onto your usb drive.
+
 *loading bars*
 
-  - Screen: Configure the Network (6 screens)
-    - sub-screen: "You may see a message stating: your system has multiple network interfaces. Choose the one to use as the primary network interface during _Primary network interface_" 
+###### Screen: Configure the Network (6 screens)
+    -###### sub-screen: "You may see a message stating: your system has multiple network interfaces. Choose the one to use as the primary network interface during _Primary network interface_" 
       - Select the network: wlp2s0: Intel Corporations Device 24fb (wireless) 
       - "wireless" is the thing to note here as this is a headless server setup.
-    - sub-screen: "Select the wireless network to use during the installation process."
+    -###### sub-screen: "Select the wireless network to use during the installation process."
       - Select: (the network you wish to use) use the arrow keys to highlight the network and hit enter to select.
-    - sub-screen: "Choose wEP/Open if the network is open to secured with WEP. Choose WPA/WPA2 if the network is protected with WPA/WPA2 PSK (pre-Shared Key). _wireless network type for wlp2s0_"
+    -###### sub-screen: "Choose wEP/Open if the network is open to secured with WEP. Choose WPA/WPA2 if the network is protected with WPA/WPA2 PSK (pre-Shared Key). _wireless network type for wlp2s0_"
       - select: WPA/WPA2 PSK
     - sub-screen: "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the passphrase defined for the wireless network you are trying to use _WPA/WPA2 passphrase for wireless device wlp2s0_"
       - enter passphrase as defined by description.
