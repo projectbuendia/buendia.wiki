@@ -1,4 +1,4 @@
-###### 2019 status: Soon to be updated to instructions for the Intel NUC, but not too far off from accurate
+###### 2019 status: Partially correct; needs to be updated
 
 A package has arrived containing Buendia hardware for you.  What now?
 
