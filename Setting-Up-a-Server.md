@@ -45,16 +45,18 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 *loading bars*
 
 ###### Screen: Configure the Network (6 screens)
-    -###### sub-screen: "You may see a message stating: your system has multiple network interfaces. Choose the one to use as the primary network interface during _Primary network interface_" 
+    - sub-screen: "You may see a message stating: your system has multiple network interfaces. Choose the one to use as the primary network interface during _Primary network interface_" 
       - Select the network: wlp2s0: Intel Corporations Device 24fb (wireless) 
       - "wireless" is the thing to note here as this is a headless server setup.
-    -###### sub-screen: "Select the wireless network to use during the installation process."
+    - sub-screen: "Select the wireless network to use during the installation process."
       - Select: (the network you wish to use) use the arrow keys to highlight the network and hit enter to select.
-    -###### sub-screen: "Choose wEP/Open if the network is open to secured with WEP. Choose WPA/WPA2 if the network is protected with WPA/WPA2 PSK (pre-Shared Key). _wireless network type for wlp2s0_"
+    - sub-screen: "Choose wEP/Open if the network is open to secured with WEP. Choose WPA/WPA2 if the network is protected with WPA/WPA2 PSK (pre-Shared Key). _wireless network type for wlp2s0_"
       - select: WPA/WPA2 PSK
     - sub-screen: "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the passphrase defined for the wireless network you are trying to use _WPA/WPA2 passphrase for wireless device wlp2s0_"
       - enter passphrase as defined by description.
+
 *loading bars*
+
     - sub-screen: "Please enter the hostname for this system." 
       - hostname: NUC2
     - sub-screen: "The domain name is the part of your internet address to the right of your host name. It is often something that ends in .com, .net, .edu, or .org. If you are setting up the home network, you can make something up, but make sure you use the same domain name on all your computers." 
