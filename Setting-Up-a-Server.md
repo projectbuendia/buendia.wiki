@@ -24,19 +24,21 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
 - Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
 - Put the USB stick into the NUC. You'll want a keyboard and HDMI-enabled monitor as well. Choose Install and follow the instructions!
-  - Screen: Debian GNU/Linux UEFI Installer Menu:
-    - select: Graphical Install
-  - Screen: Select Language (1 screen)
-    - select: english
-  - Screen: Select Your Location (1 screen)
-    - select: United States
-  - Screen: Configure Keyboard (1 screen)
-    - select: American English (or preference)
+**once the usb stick is inserted and the NUC is turned on**
+
+Screen: Debian GNU/Linux UEFI Installer Menu:
+  - select: Graphical Install
+Screen: Select Language (1 screen)
+  - select: english
+Screen: Select Your Location (1 screen)
+  - select: United States
+Screen: Configure Keyboard (1 screen)
+  - select: American English (or preference)
 *loading bars*
 
-  - Screen: Detect Network Hardware (1 screen)
-    - select: yes 
-    - note: you should have the non-free firmware files loaded onto your usb drive.
+Screen: Detect Network Hardware (1 screen)
+  - select: yes 
+  - note: you should have the non-free firmware files loaded onto your usb drive.
 *loading bars*
 
   - Screen: Configure the Network (6 screens)
