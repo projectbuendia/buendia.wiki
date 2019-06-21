@@ -8,39 +8,45 @@ Today's current project is an update and upgrade of the project for use in the 2
 
 
 ## For software developers
-* About the software
- * [[System Overview]]
- * [[Client Application]] (user-facing Android app)
- * [[Server Application]] (OpenMRS database and API)
- * [[Server Platform]] (software configuration and update)
-* Development procedures and plans
- * [[Getting Started]] (instructions for new developers)
- * [[How to Develop]]
- * [[Testing]]
- * [[Releases]]
- * [[Processes and Tools]]
- * [[Future Extensions]]
- * [[Areas of Concern]]
-* Build and Deployment
- * [[Equipment List]]
- * [[Hardware Build Procedures]]
- * [[Software Install and Configuration]]
- * [[QA]]
+ * About the software
+   * [[System Overview]]
+   * [[Client Application]] (user-facing Android app)
+   * [[Server Application]] (OpenMRS database and API)
+   * [[Server Platform]] (software configuration and update)
+
+ * First steps
+   * [[Getting Started]] (instructions for new developers)
+   * [[Software Install and Configuration]]
+
+ * Development practices
+   * [[How to Develop]]
+   * [[Testing]]
+   * [[Releases]]
+   * [[Processes and Tools]]
+
+ * Planning documents
+   * [[Future Extensions]]
+   * [[Areas of Concern]]
+   * [[Equipment List]]
+   * [[Hardware Build Procedures]]
+   * [[QA]]
 
 ## For gear prep staff
-— Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
- * [[Setting Up an Edison]]
+
+Information on assembling, flashing, configuring, and packing a hardware & software kit to send to the field.
  * [[Setting Up a Server]]
  * [[Software Install and Configuration]]
  * [[Setting up an OpenWRT router]]
- * [[Adding LEDs to Edison to report on battery and server status]] (optional)
 
 ## For field users
 * [[Upon Receiving Your Gear]]
 * [[Setting Up a Tablet]]
-* [[Server Indicator Lights]]
 * [Field Guides](https://drive.google.com/folderview?id=0B2v1h7L73-eufmF6TFo2MldFZUxKdkxIQi1NX00xTVI1TnBFb1pnNmUzZnRhV1hwZEVLTVU&usp=sharing) — Information for field staff: how to set up, use, maintain, and troubleshoot a Buendia deployment in the field.
 * **Advanced**: [[Changing Wifi Settings]]
 
 ## For new contributors
 * Recently joined the project?  See the (slightly out of date) [[Welcome new contributors!]] page.
+
+## Obsolete pages from 2015
+* [[Adding LEDs to Edison to report on battery and server status]] (optional)
+* [[Server Indicator Lights]]
