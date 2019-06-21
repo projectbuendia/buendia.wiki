@@ -95,7 +95,7 @@ Below are instructions for 4 situations you might be in, whether you are doing a
     - sub-screen: "Please select a Debian archive mirror." 
       - select: ftp.us.debian.org
     - sub-screen: "If you need to use the HTTP proxy to access the outside world, enter the proxy information here. Otherwise, leave this blank."
-      - (leave black)
+      - (leave blank)
 
 *loading bars*
 
