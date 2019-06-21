@@ -4,7 +4,7 @@ The pages below give some guidance for installing and configuring Buendia.
 
 * [[Setting Up a Server]] (Intel NUC, Debian Linux, or MacOS)
 * [[Setting Up a Tablet]]
-* [[Updating a device with the latest client release]]
+* [[Updating a tablet with the latest client release]]
 * Editing and Installing [[Profiles]]
 * [[Site Settings and Field Reconfiguration]]
 
