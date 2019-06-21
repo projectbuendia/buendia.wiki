@@ -135,30 +135,30 @@ iface wlp2s0 inet dhcp
    - hit enter
    - hit control x (to exit)
 
-- Reboot the server. It should now be on the wifi.
+###### Reboot the server. It should now be on the wifi.
 ```reboot now```
-- from root: 
-  - login
+###### from root: 
+login:
 ```root```
 enter passphrase
 
-# check you are connected to the internet
+###### check you are connected to the internet
 ```ping 8.8.8.8``` 
-    - ctrl c (to exit ping)
+ctrl c (to exit ping)
 
-  - Install sudo:
+###### Install sudo
 ```
 apt update
 apt install sudo
 ```
-  - Install git
+###### Install git
 ```
 apt install git
 y
 ```
-# set buendia to sudo user:
+###### set buendia to sudo user:
 ```usermod -aG sudo buendia```
-# Clone the repo and step into it:
+###### Clone the repo and step into it:
 ```
 git clone https://github.com/projectbuendia/buendia
 cd buendia
