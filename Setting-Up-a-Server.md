@@ -161,8 +161,12 @@ $cd buendia
 - Enable apt to grab packages via https
 ```
 sudo apt install apt-transport-https
+sudo nano /etc/apt/sources.list
 ```
-- Add ```deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main java``` to /etc/apt/sources.list
+- Add: 
+```
+deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main java
+``` 
 
 - install the server
 
