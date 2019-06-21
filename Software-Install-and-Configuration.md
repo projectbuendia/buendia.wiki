@@ -1,9 +1,11 @@
-The pages below give some how-to information for installing and configuring Buendia.
+###### 2019 status: Current
+
+The pages below give some guidance for installing and configuring Buendia.
 
 * [[Setting Up a Server]] (Intel NUC, Debian Linux, or MacOS)
 * [[Setting Up a Tablet]]
-* [[Adding a New Site Configuration]]
 * Editing and Installing [[Profiles]]
+* [[Site Settings and Field Reconfiguration]]
 
 These pages give instructions for setting up older equipment that we no longer use.
 
