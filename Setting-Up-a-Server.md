@@ -27,24 +27,24 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 
 **once the usb stick is inserted and the NUC is turned on**
 
-###### Screen: Debian GNU/Linux UEFI Installer Menu:
-  - select: Graphical Install
-###### Screen: Select Language (1 screen)
-  - select: english
-###### Screen: Select Your Location (1 screen)
-  - select: United States
-###### Screen: Configure Keyboard (1 screen)
-  - select: American English (or preference)
+  - Screen: Debian GNU/Linux UEFI Installer Menu:
+    - select: Graphical Install
+  - Screen: Select Language (1 screen)
+    - select: english
+  - Screen: Select Your Location (1 screen)
+    - select: United States
+  - Screen: Configure Keyboard (1 screen)
+    - select: American English (or preference)
 
 *loading bars*
 
-###### Screen: Detect Network Hardware (1 screen)
-  - select: yes 
-  - note: you should have the non-free firmware files loaded onto your usb drive.
+  - Screen: Detect Network Hardware (1 screen)
+    - select: yes 
+    - note: you should have the non-free firmware files loaded onto your usb drive.
 
 *loading bars*
 
-###### Screen: Configure the Network (6 screens)
+  - Screen: Configure the Network (6 screens)
     - sub-screen: "You may see a message stating: your system has multiple network interfaces. Choose the one to use as the primary network interface during _Primary network interface_" 
       - Select the network: wlp2s0: Intel Corporations Device 24fb (wireless) 
       - "wireless" is the thing to note here as this is a headless server setup.
@@ -86,6 +86,7 @@ Below are instructions for 4 situations you might be in, whether you are doing a
       - select: Finish partitioning and write changes to disk
     - sub-screen: confirm 'if you continue, the changes listed below will be written to the disks...
       - select: yes
+
 *loading bars*
 
   - Screen: Configure the Package Manager (3 screens)
@@ -95,11 +96,13 @@ Below are instructions for 4 situations you might be in, whether you are doing a
       - select: ftp.us.debian.org
     - sub-screen: "If you need to use the HTTP proxy to access the outside world, enter the proxy information here. Otherwise, leave this blank."
       - (leave black)
+
 *loading bars*
 
   - Screen: Configuration Popularity Contest (1 screen)
     - sub-screen: "The system may anonymously supply the distribution developers with statistics about the most used packages on this system..."
       - select: no
+
 *loading bars*
 
   - Screen: Software Selection (1 screen)
@@ -118,11 +121,14 @@ Below are instructions for 4 situations you might be in, whether you are doing a
           web server
           print server
       - tab to continue button and hit enter
+
 *loading bars*
 
   - Screen: Installation Complete (1 screen)
     - select: continue
+
 *loading bars*
+
 *reboot of NUC*
 
   - Terminal: 
@@ -138,34 +144,36 @@ iface wlp2s0 inet dhcp
     wpa-ssid mywifiname
     wpa-psk mywifipassword
 ````
-   - hit control o (to write)
-   - hit enter
-   - hit control x (to exit)
+     - hit control o (to write)
+     - hit enter
+     - hit control x (to exit)
 
-###### Reboot the server. It should now be on the wifi.
+  - Reboot the server. It should now be on the wifi.
 ```reboot now```
-###### from root: 
-login:
+  - from root: 
+    - login:
 ```root```
-enter passphrase
+    - enter passphrase:
 
-###### check you are connected to the internet
+  - check you are connected to the internet
 ```ping 8.8.8.8``` 
-ctrl c (to exit ping)
+    - ctrl c (to exit ping)
 
-###### Install sudo
+  - Install sudo
 ```
 apt update
 apt install sudo
 ```
-###### Install git
+  - Install git
 ```
 apt install git
 y
 ```
-###### set buendia to sudo user:
-```usermod -aG sudo buendia```
-###### Clone the repo and step into it:
+  - set buendia to sudo user:
+```
+usermod -aG sudo buendia
+```
+  - Clone the repo and step into it:
 ```
 git clone https://github.com/projectbuendia/buendia
 cd buendia
