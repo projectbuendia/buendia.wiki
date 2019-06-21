@@ -1,3 +1,5 @@
+###### 2019 status: Partially correct; needs to be updated
+
 To set up a tablet for field use, do the following.
 
 See also: [[Setting Up a Tablet (Xperia Z2)]]
