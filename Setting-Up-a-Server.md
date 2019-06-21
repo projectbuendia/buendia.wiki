@@ -136,25 +136,32 @@ iface wlp2s0 inet dhcp
    - hit control x (to exit)
 
 - Reboot the server. It should now be on the wifi.
-  - $reboot now
+```reboot now```
 - from root: 
-  - login: $root
-  - $ping 8.8.8.8 
-    - to check you are connected to the internet
+  - login
+```root```
+enter passphrase
+
+# check you are connected to the internet
+```ping 8.8.8.8``` 
     - ctrl c (to exit ping)
+
   - Install sudo:
-    - $apt update
-    - $apt install sudo
-  - Install git
-    - $apt install git
-    - $y
-     - to continue
-  - set buendia to sudo user:
-    - $usermod -aG sudo buendia
-  - Clone the repo and step into it:
 ```
-$git clone https://github.com/projectbuendia/buendia
-$cd buendia
+apt update
+apt install sudo
+```
+  - Install git
+```
+apt install git
+y
+```
+# set buendia to sudo user:
+```usermod -aG sudo buendia```
+# Clone the repo and step into it:
+```
+git clone https://github.com/projectbuendia/buendia
+cd buendia
 ```
 
 - Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-server.sh) as follows:
@@ -167,6 +174,9 @@ sudo nano /etc/apt/sources.list
 ```
 deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main java
 ``` 
+[control] + [o]
+[enter]
+[control] + [x]
 
 - install the server
 
