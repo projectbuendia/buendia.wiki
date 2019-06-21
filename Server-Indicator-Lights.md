@@ -1,3 +1,5 @@
+###### 2019 status: Obsolete (this was specific to the Intel Edison, which is no longer used)
+
 Each server unit has five lights: white, red, amber, green, and blue.
 
 They have the following meanings:
