@@ -199,7 +199,25 @@ deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main j
 sudo apt update
 sudo apt install -y buendia-site-test buendia-server
 ```
-- Use ```ip addr show``` to figure out what address the NUC is on on your local network. Go to that address: xx.xx.xx.xx:9000/openmrs. If you see the OpenMRS dashboard page, things probably worked.
+  - get the inet ip address:
+```ip addr show```
+
+  - On another browser, go to the ip address adding :9000/openmrs to the end of the address.
+    - xx.xx.xx.xx:9000/openmrs
+    - If you see the OpenMRS dashboard page, things probably worked.
+  - Login to the OpenMRS dashboard: go to administration, go to manage buendia profiles
+  - in a new browser window go to the cloud server and download the latest csv.
+```http://demo.buendia.org:9000/openmrs```
+    - login (twice)
+    - go to administration, go to manage buendia profiles
+    - download the csv currently in use. 
+  - Go back to the new server window (xx.xx.xx.xx:9000/openmrs) and upload the csv file.
+  - On the device you wish to connect the new server to. 
+    - Open the Buendia app and logout, 
+    - go to settings, 
+    - click on buendia server and type in the new server ip address you received from the ip addr show command on the NUC. 
+
+**You should be connected to the new device! Congrats!**
 
 ### Trying it out on a computer (Windows)
 See the document [[Setting up a server: Windows|https://docs.google.com/document/d/1kvOuicPZC5XKlCgUWoiox7xzKiUA8xrRS4BKYbtAZb4/edit?usp=sharing]].
