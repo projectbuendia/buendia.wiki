@@ -1,3 +1,5 @@
+###### 2019 status: Obsolete
+
 Use the following procedure to set up a new tablet with buendia.
 
 1. Tablet welcome (turn on for the first time)
