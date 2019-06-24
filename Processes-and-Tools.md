@@ -5,3 +5,4 @@ The following pages detail the processes and tools for the Buendia development, 
 * [Setting Up a Client Development Environment](https://github.com/projectbuendia/client/blob/dev/README.md)
 * [[Site Settings and Field Reconfiguration]]
 * [[How to Update Buendia Device with latest release]]
+* Configure OpenMRS [[Profiles]]
