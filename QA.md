@@ -1,1 +1,1 @@
-[[How to Update Buendia Device with latest release]]
+[[Updating a tablet with the latest client release]]
