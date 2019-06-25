@@ -198,6 +198,7 @@ deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main j
 ```
 sudo apt update
 sudo apt install -y buendia-site-test buendia-server
+sudo apt install -y buendia-dashboard
 ```
   - get the inet ip address:
 ```ip addr show```
