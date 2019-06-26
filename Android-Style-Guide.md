@@ -1,3 +1,11 @@
+###### 2019 status: Current
+
+The style guidelines below are largely copied from Google's Java Style Guide.
+
+This project uses a more compact Java style.  In general, consult [[Java Style]] instead of this page; it's shorter and focuses on the most important guidelines (especially those that may be less common in other Java code).
+
+Where this page disagrees with [[Java Style]], [[Java Style]] takes priority.
+
 # 1 Overview
 
 This page details the style rules we use for Android development. The style guide is largely based on the [[ Google Java Style Guide | https://google-styleguide.googlecode.com/svn/trunk/javaguide.html ]], with some tweaks from the [[ Android Style Guide | https://source.android.com/source/code-style.html ]].
