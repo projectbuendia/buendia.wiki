@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 The Buendia application software consists of these components, described in detail in later sections:
 * **OpenMRS server**: an open-source medical records system that is designed for extensibility, data uniformity, and ease of data collection
   * [[Buendia and OpenMRS]]
@@ -58,8 +60,8 @@ For example, when a patient is added in a particular instance of the client app:
 * The client makes a REST API call to the patient creation endpoint in the Buendia Server module.
 * The server validates the data and accepts or rejects the new patient.
 * If the request was successful, the client adds the new patient to its local database.
-* If the request was unsuccessful, the client displays an error mess does nothing with the data.
-* Other clients will pick up the new patient when they do their next sync (scheduled to happen every 5 minutes).
+    * Other clients will then pick up the new patient when they do their next sync (scheduled every 5 minutes).
+* If the request was unsuccessful, the client displays an error message and does not save the new patient.
 
 This general procedure applies for all communication between the clients and the server: clients always wait on the server to return successful responses (HTTP response codes 200 or 201) before updating local data, and data is never directly transferred from client to client.
 
@@ -68,22 +70,22 @@ This general procedure applies for all communication between the clients and the
 As explained above, the client has a local copy of all the data, so all of the following operations work offline:
 * View the list of users and their names
 * Log in as a particular user
-* View the list of tents
-* View the list of all patients or patients in any tent
-* Filter the list of patients by zone (e.g. suspected, probable, confirmed), pregnancy, or age
+* View the list of locations
+* View the list of all patients or patients in any location
+* Filter the list of patients by name, location, pregnancy, or age
 * Search for patients by name or ID
-* View an individual patient's chart, including attributes (e.g. name, age, location) and the complete history of all observations
+* View an individual patient's chart, including patient attributes (e.g. name, age, location), the complete history of all observations, and all treatment orders for the patient
 
 All of the following operations require writing data to the server and do not work offline:
 * Add a user
 * Add a patient
 * Change a patient's location
-* (Editing other patient attributes) **[Note 2]**
+* Edit a patient's name, age, or sex
 * Add observations for a patient
 * Add lab test results for a patient
+* Add treatment orders for a patient
+* Mark a treatment as given
 
 ## Notes
 
 1. To limit resource usage on the client, we had planned to sync only "active" patient records to the client; some number of days after a patient is discharged their record would become "inactive" and remain archived on the server but not copied down to clients.  This flag is not currently implemented; all clients receive a copy of all the data for all patients.  This is manageable up to about 1000 patients; as the number of patients grows significantly past 1000, the client becomes quite slow.
-
-2. Editing patient attributes other than location is not implemented; if it were, it would also require a connection to the server.
