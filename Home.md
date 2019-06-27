@@ -10,11 +10,10 @@ Today's current project is an update and upgrade of the project for use in the 2
    * [[Server Platform]] (software configuration and update)
 
  * Development instructions
-   * [[Getting Started]]
+   * [[Developer Guide]]
    * [[Software Install and Configuration]]
    * [[Testing]]
    * [[Releases]]
-   * [[Processes and Tools]]
 
  * Planning documents
    * [[Future Extensions]]
