@@ -65,9 +65,10 @@ This will merge the release branch to both `master` and `dev` and tag the commit
 
 You'll be asked to enter two commit messages in order: First, a merge message; secondly, a tag description.  For both of these, enter the release message you composed.
 
-Finally, use this command to publish the new release on GitHub:
+Finally, use these commands to publish the new release on GitHub:
 ```
-  git push --tags origin master dev
+  git push --tags origin master
+  git push origin dev            # ensure that any changes backported to dev get pushed
 ```
 
 CircleCI will detect that a new tag has been applied to the master branch, and kick off the construction of newly versioned packages, and then include them in the project apt repository.
