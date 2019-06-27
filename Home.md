@@ -14,12 +14,10 @@ Today's current project is an update and upgrade of the project for use in the 2
  * Planning documents
    * [[Future Extensions]]
    * [[Areas of Concern]]
-   * [[Equipment List]]
-   * [[Hardware Build Procedures]]
-   * [[QA]]
 
 ## For testers
 
+ * [[QA]]
  * [[Setting Up a Server]]
  * [[Software Install and Configuration]]
  * [[Setting Up a Tablet]]
