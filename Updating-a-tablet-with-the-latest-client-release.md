@@ -6,3 +6,9 @@
 1. Open Buendia. 
 1. Confirm the title of the Login screen you see matches the title of the release. 
 1. Example: Buendia 0.11 is the top left heading of the screen. 
+
+
+
+## How to update with latest DEV Release
+Thanks to schuyler, every commit on the `dev` branch is automatically built into an APK by CircleCI!  To get the latest build, go to https://circleci.com/gh/projectbuendia/client/tree/dev and select the latest green build, then look in the "Artifacts" tab for the APK file. 
+Note: You must login into circleci via GitHub or BitBucket. 
