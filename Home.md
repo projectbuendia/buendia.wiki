@@ -9,12 +9,9 @@ Today's current project is an update and upgrade of the project for use in the 2
    * [[Server Application]] (OpenMRS database and API)
    * [[Server Platform]] (software configuration and update)
 
- * First steps
-   * [[Getting Started]] (instructions for new developers)
+ * Development instructions
+   * [[Getting Started]]
    * [[Software Install and Configuration]]
-
- * Development practices
-   * [[How to Develop]]
    * [[Testing]]
    * [[Releases]]
    * [[Processes and Tools]]
@@ -25,6 +22,13 @@ Today's current project is an update and upgrade of the project for use in the 2
    * [[Equipment List]]
    * [[Hardware Build Procedures]]
    * [[QA]]
+
+## For testers
+
+ * [[Setting Up a Server]]
+ * [[Software Install and Configuration]]
+ * [[Getting the Latest APK]]
+ * [[Setting Up a Tablet]]
 
 ## For gear prep staff
 
