@@ -20,3 +20,17 @@ New software releases are delivered to sites on USB sticks.  When a new release 
 * Software is deployed to Android devices as Android packages (.apk).  Android devices consult the update server for new versions of Android packages, fetch them, and install them.  The package server functions as a simple file server, with APK files placed at known locations with known names.
 
 * Software is deployed to Linux devices as Debian packages (.deb).  Linux devices check for and install software updates by periodically running `apt-get install buendia`.  The package server functions as a Debian repository.  For more notes about the Buendia Debian packages, see [[Software Package Management]].
+
+## Filesystem locations
+
+Buendia-related tools are installed in `/usr/bin` and have names starting with `buendia-`, for example, `buendia-backup` is the backup script.
+
+Buendia-related data files are installed in `/usr/share/buendia`.
+
+The `/usr/share/buendia/site` directory contains configuration settings for the site.  The files in this directory are plain text files containing shell-style variable assignments (for example, `NETWORKING_SSID=buendia` sets the Wi-Fi network name to "buendia").  The filenames begin with a two-digit number, such as `10-networking`, and the files are sorted in numeric order when they are interpreted, so that a variable setting in `40-networking` can override the same variable in `10-networking`.  This allows Debian packages to install files in this directory without conflicting with each other (each file is owned by exactly one Debian package), while being able to override settings in a predictable way.
+
+Various packages install cron jobs in `/etc/cron.d` or startup scripts in `/etc/init.d`.  Some packages deposit files in `/etc/apt/sources.list.d` to add URLs pointing at Debian package repositories.
+
+Buendia-specific log files are written in the `/var/log/buendia` directory.
+
+The `/var/log/large` directory is for especially large log files; it is useful to put them in a separate directory because the `buendia-limit` program enforces per-directory quota limits.  In particular, `/var/log/large/requests` contains a log of all incoming HTTP requests, separated into files named after the IP addresses of HTTP clients.
