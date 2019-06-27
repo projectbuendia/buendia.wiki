@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 Essential reading:
 * [Setting up a client development environment](https://github.com/projectbuendia/client/blob/dev/README.md)
 * [[Client Overview]]
