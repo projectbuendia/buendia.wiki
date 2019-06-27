@@ -3,17 +3,13 @@ Project Buendia is an open-source electronic medical record (EMR) system designe
 Today's current project is an update and upgrade of the project for use in the 2019 Ebola outbreak in the Democratic Republic of the Congo.
 
 ## For software developers
+ * [[Developer Guide]]
+
  * About the software
    * [[System Overview]]
    * [[Client Application]] (user-facing Android app)
    * [[Server Application]] (OpenMRS database and API)
    * [[Server Platform]] (software configuration and update)
-
- * Development instructions
-   * [[Developer Guide]]
-   * [[Software Install and Configuration]]
-   * [[Testing]]
-   * [[Releases]]
 
  * Planning documents
    * [[Future Extensions]]
