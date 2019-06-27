@@ -11,7 +11,8 @@ For developers<br>
 [[Java Style]]<br>
 [[Android Style Guide]]<br>
 
-For field users<br>
+For field users and testers<br>
+[[Software Install and Configuration]]<br>
 [[Upon Receiving Your Gear]]<br>
 [[Setting Up a Tablet]]<br>
 [[Server Indicator Lights]]
