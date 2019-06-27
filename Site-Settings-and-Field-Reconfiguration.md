@@ -1,3 +1,5 @@
+###### 2019 status: Current
+
 Site settings are located in `/usr/share/buendia/site` and consist of numbered files.  Higher numbers take precedence over lower ones.
 
 To see all the settings that are currently in effect:
