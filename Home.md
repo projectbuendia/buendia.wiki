@@ -27,8 +27,8 @@ Today's current project is an update and upgrade of the project for use in the 2
 
  * [[Setting Up a Server]]
  * [[Software Install and Configuration]]
- * [[Getting the Latest APK]]
  * [[Setting Up a Tablet]]
+ * [[Updating a tablet with the latest client release]]
 
 ## For gear prep staff
 
