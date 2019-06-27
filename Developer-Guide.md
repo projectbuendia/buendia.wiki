@@ -23,4 +23,5 @@ Buendia consists of a client app and a server module, developed separately.  For
 
   * [[Java Style]]
   * [[GitHub Usage]]
+  * [[Testing]]
   * [[Releases]]
