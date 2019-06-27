@@ -1,14 +1,16 @@
-# Summary
+###### 2019 status: Current
+
+## Summary
 The Buendia client is (roughly) modeled around the MVC pattern. This document describes how the client architecture conforms to this pattern.
 
-# Model
+## Model
 The model is split into two pieces--the server data model and the client data model, as the server's representation of data differs in some ways from the client model.
 
 The server data model is represented by simple beans in the `<base>/net/model` package.
 
 The client data model is represented by classes in the <base>/data/app package and described in detail [[here|Client Data Architecture]].
 
-# View
+## View
 The view is provided by fragments and activities in the <base>/ui package. Each view should, ideally, define and update UI elements.
 
 Views inherit from a few common base classes:
