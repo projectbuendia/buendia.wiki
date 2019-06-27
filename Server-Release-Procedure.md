@@ -34,7 +34,7 @@ When it's time to freeze new feature development, start a release branch for wor
   git checkout dev  # switch to the dev branch
   git pull  # bring local dev up to date with origin/dev
   git flow release start N.N.N  # start a release
-  git flow release publish N.N.N  # make the release available to others
+  git flow release publish N.N.N  # make the release branch available to others
 ```
 Replace `N.N.N` with the release number.  Release numbers generally consist of two or three numbers, joined with periods (digits only, no letters).
 
@@ -56,17 +56,18 @@ You'll use this message when it's time to finish the release.
 
 When you are sufficiently satisfied with the stability and quality of the tip of the release branch and everything has been thoroughly tested, it's time to finish the release with this command:
 ```
+  git checkout master           # make sure you have the latest origin/master
+  git pull
   git flow release finish N.N.N
 ```
 
 This will merge the release branch to both `master` and `dev` and tag the commit on `master`.
 
-You'll be asked to enter a merge message and also a tag description.  For both of these, enter the release message you composed.
+You'll be asked to enter two commit messages in order: First, a merge message; secondly, a tag description.  For both of these, enter the release message you composed.
 
 Finally, use this command to publish the new release on GitHub:
 ```
-  git push --tags origin master
+  git push --tags origin master dev
 ```
-The Jenkins job "server-master" will then detect that a new commit has been pushed to `master`, perform a build, and publish the resulting packages at http://packages.projectbuendia.org:9001/, and publish the new OpenMRS module at http://builds.projectbuendia.org/, all using the version number you specified.
 
-If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `server-master` job in the Jenkins web UI (click "Build Now").
+CircleCI will detect that a new tag has been applied to the master branch, and kick off the construction of newly versioned packages, and then include them in the project apt repository.
