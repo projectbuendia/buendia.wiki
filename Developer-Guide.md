@@ -14,6 +14,11 @@ Buendia consists of a client app and a server module, developed separately.  For
   * Read the "Essential Reading" at [[Server Application]].
   * If you just want a running server, see [[Setting Up a Server]].
 
+* Server platform development
+  * Read [[Server Platform]].
+  * Read [[Software Package Management]].
+  * Read [[Site Settings and Field Reconfiguration]].
+
 ## Development practices
 
   * [[Java Style]]
