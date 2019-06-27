@@ -1,7 +1,9 @@
-# Summary
+###### 2019 status: Current
+
+## Summary
 The Buendia client caches data it retrieves from the server in a local SQLite database. This document describes the structure of this database as well as how the database is accessed.
 
-# Database Structure
+## Database Structure
 The database schema is defined in the PatientDatabase class using the [SQLiteOpenHelper](http://developer.android.com/reference/android/database/sqlite/SQLiteOpenHelper.html) interface. PatientDatabase defines the following tables:
 * **patients**: information about patients that is expected to be immutable or, at the very least, rarely changed -- name, age, etc.
 * **concepts**: the set of [OpenMRS concepts](https://wiki.openmrs.org/display/docs/Concept+Dictionary+Basics) that the application will support, and the datatype of each concept
@@ -15,14 +17,10 @@ observations: the set of observations for all patients, where each row is a sing
 
 For an up-to-date listing of the fields in each table, refer directly to the PatientDatabase class.
 
-# Database Access
+## Database Access
 Database access is encapsulated through the use of a [ContentProvider](http://developer.android.com/guide/topics/providers/content-providers.html). Classes requesting data from the database (which could, in theory, include other applications) request content using a [ContentResolver](http://developer.android.com/reference/android/content/ContentResolver.html), specifying a URI defined in the Contracts class. See URI's in the Contracts class for a full list of available URI's and corresponding fields.
 
-MsfRecordsProvider is the primary ContentProvider for the application, which delegates requests to individual classes implementing the ProviderDelegate interface. Each ProviderDelegate provides some subset of query, insert, bulk insert, delete, and update operations, throwing an UnsupportedOperationException for any unsupported operation. 
+BuendiaProvider is the primary ContentProvider for the application, which delegates requests to individual classes implementing the ProviderDelegate interface. All the ProviderDelegates are registered in the BuendiaProvider's `getRegistry` method. Each ProviderDelegate provides some subset of query, insert, bulk insert, delete, and update operations, throwing an UnsupportedOperationException for any unsupported operation. 
 
-# Database Updates
-PatientDatabase will "upgrade" an existing client database if the DATABASE_VERSION increases as the result of an application update, by dropping the current database and recreating it, including any changed fields or tables. This should be a safe operation, as the database will be repopulated with server data the next time a user logs in.
-
-# Future Improvements
-## Improve database security
-Currently, the database is secured by a password that is the same for all sites. In the future, this should be replaced by a proper key management policy.
+## Database Updates
+PatientDatabase will "upgrade" an existing client database if the DATABASE_VERSION increases as the result of an application update, by dropping the entire database and creating a new, empty database with the new schema. This is inefficient but safe, as the database will be repopulated with server data the next time a user logs in.
