@@ -8,10 +8,9 @@ Buendia consists of a client app and a server module, developed separately.  For
   * If you just want to install the client, see [[Updating a tablet with the latest client release]].
 
 * [Server Development Setup](https://github.com/projectbuendia/buendia/blob/dev/openmrs/README.md)
-  * If you just want a running server, see [[Setting Up a Server]]
+  * If you just want a running server, see [[Setting Up a Server]].
 
-* [[Java Style]]
-
-* [[GitHub Usage]]
-
-* [[Releases]]
+* Development practices
+  * [[Java Style]]
+  * [[GitHub Usage]]
+  * [[Releases]]
