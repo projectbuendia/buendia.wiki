@@ -1,15 +1,18 @@
 [[Home]]
 
+[[Developer Guide]]
+
 About the software<br>
 [[System Overview]]<br>
 [[Client Application]]<br>
 [[Server Application]]<br>
 [[Server Platform]]
 
-For developers<br>
-[[Developer Guide]]<br>
+Development practices<br>
+[[GitHub Usage]]<br>
 [[Java Style]]<br>
-[[Android Style Guide]]<br>
+[[Testing]]<br>
+[[Releases]]
 
 For field users and testers<br>
 [[Software Install and Configuration]]<br>
