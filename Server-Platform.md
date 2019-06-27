@@ -27,7 +27,7 @@ Buendia-related tools are installed in `/usr/bin` and have names starting with `
 
 Buendia-related data files are installed in `/usr/share/buendia`.
 
-The `/usr/share/buendia/site` directory contains configuration settings for the site.  The files in this directory are plain text files containing shell-style variable assignments (for example, `NETWORKING_SSID=buendia` sets the Wi-Fi network name to "buendia").  The filenames begin with a two-digit number, such as `10-networking`, and the files are sorted in numeric order when they are interpreted, so that a variable setting in `40-networking` can override the same variable in `10-networking`.  This allows Debian packages to install files in this directory without conflicting with each other (each file is owned by exactly one Debian package), while being able to override settings in a predictable way.
+The `/usr/share/buendia/site` directory contains configuration settings for the site.  The files in this directory are plain text files containing shell-style variable assignments (for example, `NETWORKING_SSID=buendia` sets the Wi-Fi network name to "buendia").  The filenames begin with a two-digit number, such as `10-networking`, and the files are sorted in numeric order when they are interpreted, so that a variable setting in `40-networking` can override the same variable in `10-networking`.  See [[Site Settings and Field Reconfiguration]] for more on this configuration mechanism.
 
 Various packages install cron jobs in `/etc/cron.d` or startup scripts in `/etc/init.d`.  Some packages deposit files in `/etc/apt/sources.list.d` to add URLs pointing at Debian package repositories.
 
