@@ -1,3 +1,5 @@
+###### 2019 status: Out of date
+
 Follow the instructions below to change your wifi network name or wifi password.  You will need a laptop with an SSH client and you will need to know the root password on your server.
 
 **This is an advanced task.  If done improperly it can leave you with an unusable system.  Please only do this if you are familiar with Unix.**
