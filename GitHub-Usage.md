@@ -68,7 +68,7 @@ Are you ready to contribute to Project Buendia? That's great! Here are the guide
     git push -f origin alice/rename-foo-factory
     ```
 
-12. Verify that your code works, and that your edits follow the project's [[Java Style Guide]].
+12. Verify that your code works, and ensure that your code conforms to the project's [[Java Style]].
 
 13. Create a pull request with your changes.  Fill in the sections in the pull request template according to the instructions there.
 
