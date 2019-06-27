@@ -7,7 +7,7 @@ About the software<br>
 [[Server Platform]]
 
 For developers<br>
-[[Getting Started]]<br>
+[[Developer Guide]]<br>
 [[Java Style]]<br>
 [[Android Style Guide]]<br>
 
