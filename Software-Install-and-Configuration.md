@@ -1,14 +1,15 @@
 ###### 2019 status: Current
 
-The pages below give some guidance for installing and configuring Buendia.
-
-* [[Setting Up a Server]] (Intel NUC, Debian Linux, or MacOS)
+Tablet configuration
 * [[Setting Up a Tablet]]
 * [[Updating a tablet with the latest client release]]
+
+Server configuration
+* [[Setting Up a Server]] (Intel NUC, Debian Linux, or MacOS)
 * Working with [[Profiles]] (chart and form definitions)
 * [[Site Settings and Field Reconfiguration]]
 
-These pages give instructions for setting up older equipment that we no longer use.
+Obsolete equipment
 
 * [[Setting Up an Xperia Z2 Tablet]]
 * [[Setting Up an Intel Edison Server]]
