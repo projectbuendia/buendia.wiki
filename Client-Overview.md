@@ -1,9 +1,6 @@
 ###### 2019 status: Current
 
-This document describes the current state of the Android client. 
-
-## Basics
-The client codebase is located at <https://github.com/projectbuendia/client>. If you'd like to contribute, follow our [[Getting Started]] guide.
+This document describes the current state of the Android client.  The codebase is located at <https://github.com/projectbuendia/client>. If you'd like to contribute, follow our [[Getting Started]] guide.
 
 ## Package layout
 
@@ -53,7 +50,7 @@ For more information, see [[MVC in Android Client]], [[Client Refactoring]], and
 
 It's also worth noting that while we have invested a lot of effort into improving code quality in app, we have not really done so in odkcollect, nor do we plan to.
 
-### Libraries
+## Libraries
 We use a number of different libraries; of particular note are:
 * Guava - A wide range of Google-developed java utilities.
 * Joda-Time - A better date and time library.
@@ -64,14 +61,14 @@ We use a number of different libraries; of particular note are:
 * Iconify - Drawables from FontAwesome glyphs
 * Espresso - UI testing
 
-### Build Configuration
+## Build Configuration
 The Android application has a customized build.gradle build script that has the following features:
 Provides different application IDs for dev ('org.projectbuendia.client.dev') and release ('org.projectbuendia.client').
 * Generates an Android version number (e.g., '2100') from major, minor, and build version parts (e.g., '0.2.1').
 * Configures several resource values differently for debug and release builds.
 * Defines a script that asks a user for the signing key password when assembling a release build (see [[Releasing a Client Build]]).
 
-### Linting and Testing
+## Linting and Testing
 Client code should be checked for style with Android Studio's built-in linter. Check the [[ Android Studio lint documentation | http://developer.android.com/tools/help/lint.html ]] for more information, or the [[Android Style Guide]] for more info on the exact styles used in the project.
 
 Various tests have been written, all of which use the Espresso test framework (even if they are not UI tests). These tests are not automatically run before submission but are instead triggered after submission using our Jenkins server.
