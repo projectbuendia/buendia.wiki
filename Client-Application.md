@@ -5,9 +5,9 @@ For additional details, see:
 * [[Client Database Model]]
 * [[Client Data Architecture]]
 * [[MVC in Android Client]]
+* [[Client Troubleshooter]]
 * [[Client Testing Strategy]]
 
-Older documents:
+Older or speculative documents:
 * [[Client Sync]]
 * [[Client Refactoring]]
-* [[Client Troubleshooter]]
