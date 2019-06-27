@@ -12,6 +12,6 @@ Instructions for new developers:
 
 * [[Java Style]]
 
-* [[Releases]]
+* [[GitHub Usage]]
 
-Continue with [[How to Develop]].
+* [[Releases]]
