@@ -2,11 +2,6 @@ Project Buendia is an open-source electronic medical record (EMR) system designe
 
 Today's current project is an update and upgrade of the project for use in the 2019 Ebola outbreak in the Democratic Republic of the Congo.
 
-## For product managers and designers
-* [Product Management and Design](https://drive.google.com/folderview?id=0B2v1h7L73-eufnlxSWlYdWdLR1FDQzlNZF9LaS1waXRGaTczUXRKSDJvTXlNSDV5bTdnMXM&usp=sharing) — the project's history, priorities, goals, user research, design artifacts, and reference materials. 
-* [Project recovery](https://github.com/projectbuendia/buendia/tree/dev/recovery) - credentials and associated websites/profiles. 
-
-
 ## For software developers
  * About the software
    * [[System Overview]]
@@ -46,6 +41,10 @@ Information on assembling, flashing, configuring, and packing a hardware & softw
 
 ## For new contributors
 * Recently joined the project?  See the (slightly out of date) [[Welcome new contributors!]] page.
+
+## For product managers and designers
+* [Product Management and Design](https://drive.google.com/folderview?id=0B2v1h7L73-eufnlxSWlYdWdLR1FDQzlNZF9LaS1waXRGaTczUXRKSDJvTXlNSDV5bTdnMXM&usp=sharing) — the project's history, priorities, goals, user research, design artifacts, and reference materials. 
+* [Project recovery](https://github.com/projectbuendia/buendia/tree/dev/recovery) - credentials and associated websites/profiles. 
 
 ## Obsolete pages from 2015
 * [[Adding LEDs to Edison to report on battery and server status]] (optional)
