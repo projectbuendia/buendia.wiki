@@ -39,21 +39,36 @@ At this point, new feature development can continue on the `dev` branch, and the
 
 When you are sufficiently satisfied with the stability and quality of the tip of the release branch, it's time to declare the release, which consists of merging to both master and dev and tagging a commit.  This command does all of that:
 ```
+  git fetch
   git flow release finish N.N.N
 ```
 If there have been no changes on `dev` since the last release, `git flow` will put the tag on the wrong commit (it tags `dev` rather than `master`).  In that case, you must do `git tag -f vN.N.N master` to move the tag to the correct place.  
 
-Finally, use this command to publish the new release on GitHub:
+This will merge the release branch to both `master` and `dev` and tag the commit on `master`.
+
+You'll be asked to enter two commit messages in order: First, a merge message; secondly, a tag description.  For both of these, enter the release message you composed.
+
+Finally, use these commands to publish the new release on GitHub:
 ```
   git push --tags origin master
+  git push origin dev            # ensure that any changes backported to dev get pushed
 ```
+
+CircleCI will detect that a new tag has been applied to the master branch, and kick off the construction of newly versioned packages, and then include them in the project apt repository.
+
 The new release will appear in [[the list of releases on GitHub|https://github.com/projectbuendia/client/releases]].
+
+_TODO: Confirm this?_
 
 ## Building the release APK
 
-Your push to master (the `git push` command above) will be automatically detected by Jenkins.  Jenkins will then build the `client-master` job and publish the resulting .apk file at both http://packages.projectbuendia.org:9001/ and http://builds.projectbuendia.org/, all using the version number you specified in the tag.  http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates, whereas http://builds.projectbuendia.org/ is a human-friendly download page for the app.  This APK will _not_ be signed.
+Your push to master (the `git push` command above) will be automatically detected by CircleCI. The APK file should be available in the _artifacts_ tab under the [CircleCI build](https://circleci.com/gh/projectbuendia/client).
 
-If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `client-master` job in the Jenkins web UI (click "Build Now").
+_TODO: publish the release APK somewhere that it can be consumed?_
+
+~Jenkins will then build the `client-master` job and publish the resulting .apk file at both http://packages.projectbuendia.org:9001/ and http://builds.projectbuendia.org/, all using the version number you specified in the tag.  http://packages.projectbuendia.org:9001/ is a machine-friendly package repository that the app checks in order to automatically download updates, whereas http://builds.projectbuendia.org/ is a human-friendly download page for the app.  This APK will _not_ be signed.~
+
+~If you left out the `--tags` option when pushing to master, the Jenkins job will fail.  No need to worry; just do the proper `git push --tags origin master` and then manually kick off the `client-master` job in the Jenkins web UI (click "Build Now").~
 
 ## Creating a signed release APK (optional, not required)
 
