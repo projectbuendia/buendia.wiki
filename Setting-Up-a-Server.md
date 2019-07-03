@@ -164,19 +164,11 @@ iface wlp2s0 inet dhcp
 apt update
 apt install sudo
 ```
-  - Install git
-```
-apt install git
-y
+
 ```
   - set buendia to sudo user:
 ```
 usermod -aG sudo buendia
-```
-  - Clone the repo and step into it:
-```
-git clone https://github.com/projectbuendia/buendia
-cd buendia
 ```
 
 - Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-server.sh) as follows:
