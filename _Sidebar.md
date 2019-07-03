@@ -18,4 +18,4 @@ For field users and testers<br>
 [[Software Install and Configuration]]<br>
 [[Upon Receiving Your Gear]]<br>
 [[Setting Up a Tablet]]<br>
-[[Server Indicator Lights]]
+[[Setting Up a Server]]
