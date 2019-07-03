@@ -164,8 +164,6 @@ iface wlp2s0 inet dhcp
 apt update
 apt install sudo
 ```
-
-```
   - set buendia to sudo user:
 ```
 usermod -aG sudo buendia
