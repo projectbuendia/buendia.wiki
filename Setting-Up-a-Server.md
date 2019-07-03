@@ -1,6 +1,6 @@
 ###### 2019 status: Current
 
-The server can be installed on any Debian Linux system (for example, on a desktop machine, a server in the cloud, an Intel NUC, or a Raspberry Pi).  You can also set up a Linux VM on your machine using [Vagrant](https://vagrantup.com).
+The server can be installed on any Debian Linux system (for example, on a desktop machine, a server in the cloud, an Intel NUC, or a Raspberry Pi).  You can also set up a Linux VM on your machine using [Vagrant](https://vagrantup.com). See [setting up a server with Vagrant.](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/README.md)
 
 You can also set up and run the server software on a MacOS computer, in a more limited way (enough to store and retrieve patient data so the Buendia app will work properly on your tablets, but without self-management functions like automatic backup and software update).
 
