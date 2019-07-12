@@ -23,7 +23,7 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/archive/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/archive/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
 - Now flash the ISO image onto a USB stick. Balena has made an incredibly simple and friendly open-source flashing utility called Etcher, you should use it! It's [here](https://www.balena.io/etcher/). Installation instructions on the Balena site.
-- Put the USB stick into the NUC. You'll want a keyboard and HDMI-enabled monitor as well. Choose Install and follow the instructions!
+- Put the USB stick into the NUC. You'll want a keyboard, mouse, and HDMI-enabled monitor as well; plug them into the NUC and turn the NUC on (you should see a welcome screen). Choose Install and follow the instructions!
 
 **once the usb stick is inserted and the NUC is turned on**
 
@@ -60,13 +60,13 @@ Below are instructions for 4 situations you might be in, whether you are doing a
     - sub-screen: "Please enter the hostname for this system." 
       - hostname: NUC2
     - sub-screen: "The domain name is the part of your internet address to the right of your host name. It is often something that ends in .com, .net, .edu, or .org. If you are setting up the home network, you can make something up, but make sure you use the same domain name on all your computers." 
-      - domain name: attlocal.net
+      - domain name: LEAVE_BLANK
   - Screen: Set up Users and Passwords (3 screens)
     - sub-screen: "You need to set a password for 'root', the system administrative account. A malicious or unqualified user with root access can have disastrous results, so you should take care to choose a root password that is not easy to guess. It should not be a word found in dictionaries, or a word that could be easily associated with you." 
       - password: (select password)
       - re-enter password: (same pass)
     - sub-screen: "A user account will be created for you to use instead of the root account for non-administrative activities." 
-      - username: buendia
+      - Sub-screen username: buendia (this should be suggested for you and you can just hit enter)
     - sub-screen: A good password will contain a mixture of letters, numbers and punctuation and should be changed at regular intervals. 
       - password: (select password)
       - re-enter password: (same pass)
@@ -106,11 +106,11 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 *loading bars*
 
   - Screen: Software Selection (1 screen)
-    - sub-screen: "At this moment, only the core of the system is installed. Tp tune the system to your needs, you can choose to install one or more of the following predefined collections of software."
+    - sub-screen: "At this moment, only the core of the system is installed. To tune the system to your needs, you can choose to install one or more of the following predefined collections of software."
       - check boxes: 
-          SSH server
-          standard system utilities
-      - uncheck boxes: 
+          - SSH server
+          - standard system utilities
+      - uncheck all other boxes: 
           Debian desktop environment
           ... GNOME
           ... Xfce
@@ -125,30 +125,31 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 *loading bars*
 
   - Screen: Installation Complete (1 screen)
-    - select: continue
+    - Remove the USB key (which is the installation media) and select: continue
 
 *loading bars*
 
 *reboot of NUC*
 
   - Terminal: 
-    - login: $root
+    - login: root (type "root" and press Enter)
     - Password: (password)
     - Edit the /etc/network/interfaces file.
-      - $nano /etc/network/interfaces
-      - Add:
+      - ~# nano /etc/network/interfaces
+      - Go to the bottom of the file and add:
 
 ```
 auto wlp2s0
 iface wlp2s0 inet dhcp
-    wpa-ssid mywifiname
-    wpa-psk mywifipassword
+    wpa-ssid mywifiname (replace "mywifiname" with the ssid of your wifi)
+    wpa-psk mywifipassword (replace "mywifipassword" with the password)
 ````
-     - hit control o (to write)
+     - hit ctrl o (to write)
      - hit enter
      - hit control x (to exit)
 
-  - Reboot the server. It should now be on the wifi.
+  - You will now be out of the Nano editor (you should see root@NUC2:~# at the bootom of the screen)
+  - Reboot the server by typing the text below. When the NUC wakes up again, it should now be on the wifi.
 ```reboot now```
   - from root: 
     - login:
@@ -169,13 +170,12 @@ apt install sudo
 usermod -aG sudo buendia
 ```
 
-- Do the stuff in script [here](https://github.com/projectbuendia/buendia/blob/dev/tools/vagrant/provision-server.sh) as follows:
 - Enable apt to grab packages via https
 ```
 sudo apt install apt-transport-https
 sudo nano /etc/apt/sources.list
 ```
-- Add: 
+- Use the arrow key to go down the bottom of the file and add: 
 ```
 deb [trusted=yes] https://projectbuendia.github.io/builds/packages stable main java
 ``` 
