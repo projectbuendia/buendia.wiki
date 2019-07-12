@@ -135,20 +135,18 @@ Below are instructions for 4 situations you might be in, whether you are doing a
     - login: root (type "root" and press Enter)
     - Password: (password)
     - Edit the /etc/network/interfaces file.
-      - ~# nano /etc/network/interfaces
+      - Type `nano /etc/network/interfaces`
       - Go to the bottom of the file and add:
 
 ```
 auto wlp2s0
 iface wlp2s0 inet dhcp
-    wpa-ssid mywifiname (replace "mywifiname" with the ssid of your wifi)
-    wpa-psk mywifipassword (replace "mywifipassword" with the password)
+wpa-ssid mywifiname (replace "mywifiname" with the ssid of your wifi)
+wpa-psk mywifipassword (replace "mywifipassword" with the password)
 ````
-     - hit ctrl o (to write)
-     - hit enter
-     - hit control x (to exit)
+     - Type Ctrl-O, Enter (to save) and then Ctrl-X (to exit)
 
-  - You will now be out of the Nano editor (you should see root@NUC2:~# at the bootom of the screen)
+  - You will now be out of the Nano editor (you should see `root@NUC2:~#` at the bootom of the screen)
   - Reboot the server by typing the text below. When the NUC wakes up again, it should now be on the wifi.
 ```reboot now```
   - from root: 
