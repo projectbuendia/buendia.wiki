@@ -19,6 +19,31 @@ Below are instructions for 4 situations you might be in, whether you are doing a
 
 ### Deployment on an Intel NUC
 
+You can follow either the [Quick Start](#Quick-Start) instructions below, or the full instructions for [installing Debian on the NUC](#Installing-Debian-on-the-NUC) manually.
+
+#### Quick Start
+
+1. Download the latest Buendia system installer ISO from http://staging.buendia.org/buendia-install.iso.
+2. Write the installer image to bootable media, using e.g.
+   [balenaEtcher](https://www.balena.io/etcher/) if you're on MacOS.
+3. Boot an Intel NUC or other system from the USB media. Unless the machine is
+   connected to Ethernet with a DHCP server on the network, you will probably
+   be prompted for networking details. This is a network installer, after all.
+3. Follow the prompts related to disk partitioning and boot loader. You can hit
+   enter at any prompt to use the defaults. On the NUC, this is intended to
+   result in a functioning system.
+4. The installer will take ~5 minutes to run, maybe longer, depending on your
+   network speed, and download 300-400 MB of additional software.
+5. You will be prompted to remove the installer media. When the system reboots,
+   it will take about a minute to finish configuring the system. A login prompt
+   may be shown before the first configuration is complete.
+6. After a couple minutes, the OpenMRS console will be available at
+   `http://localhost:9000/openmrs/`. If you've installed to a NUC and have a
+   `buendia` Wi-Fi network, the server will be available at
+   `http://10.18.0.50:9000/openmrs/`.
+7. You can log into the console as either `buendia` or `root`. The password is
+   the same.
+
 #### Installing Debian on the NUC
 
 - First, download the Debian Stretch ISO image. The NUC has an oddball WiFi card in it, so the free firmware doesn't work. The easiest solution to this is to use the version of Debian Stretch that contains the non-free firmware from [this page](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/archive/9.9.0+nonfree/amd64/iso-cd/), and hope that Richard Stallman doesn't notice and get angry at you. [Here](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/archive/9.9.0+nonfree/amd64/iso-cd/firmware-9.9.0-amd64-netinst.iso) is the direct download link as of 2019-06-14.
