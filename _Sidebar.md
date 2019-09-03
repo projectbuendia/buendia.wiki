@@ -18,4 +18,5 @@ For field users and testers<br>
 [[Software Install and Configuration]]<br>
 [[Upon Receiving Your Gear]]<br>
 [[Setting Up a Tablet]]<br>
-[[Setting Up a Server]]
+[[Setting Up a Server]]<br>
+[[Networking]]
