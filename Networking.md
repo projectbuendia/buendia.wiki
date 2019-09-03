@@ -43,7 +43,7 @@ DHCP on the `10.18.0.x` network, with the DNS address hardcoded to
 Nanostation and enabled on the NUC as documented below.)
 
 The Nanostation Ethernet address can be left set to the default `192.168.1.20`
-to permit maintenance access. The default admin username _and_ password for the Nanostation is `ubnt`.
+to permit maintenance access. The default admin username _and_ password for the Nanostation is `ubnt`. The Nanostation Quick Start Guide ([PDF](https://dl.ubnt.com/guides/NanoStation_M/NanoStation_M_Loco_M_QSG.pdf)) provides additional detail.
 
 **Critical note**: The default settings on the Nanostation make it impossible
 to connect to the Wi-Fi network from some devices. You _must_ make the
