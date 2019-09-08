@@ -14,9 +14,11 @@ The following instructions describe how to configure the NanoStation M2 for use 
 4. Download the [NanoStation M3 configuration](https://raw.githubusercontent.com/projectbuendia/buendia/dev/tools/nanostation-m3.cfg) from the Buendia GitHub repo.
 5. Go to the _System_ tab, and click "Upload configuration". Select the `nanostation-m3.cfg` file from your local machine, and upload it to the NanoStation.
 6. Confirm the changes in the admin interface.
-7. Restart the NanoStation.
+7. Restart the NanoStation. At this point the NanoStation should be ready to use.
 
 ## Full Configuration
+
+Follow these instructions only if, for whatever reason, you need to configure a NanoStation M3 completely from scratch.
 
 1. Factory reset and then log into the NanoStation admin portal, as described in Quick Start steps 1-3.
 2. Go to the _Wireless_ tab.
