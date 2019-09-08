@@ -1,4 +1,4 @@
-The wireless access point used in the Buendia [reference configuration](Networking) is the **Ubiquiti NanoStation M2**.
+The wireless access point used in the Buendia [reference configuration](Reference-Configuration) is the **Ubiquiti NanoStation M2**.
 
 The following instructions describe how to configure the NanoStation M2 for use in the reference configuration.
 
