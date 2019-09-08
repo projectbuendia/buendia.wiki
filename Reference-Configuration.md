@@ -1,4 +1,4 @@
-The reference networking stack consists of an Intel NUC, communicating over
+The reference networking configuration consists of an Intel NUC, communicating over
 Wi-Fi to a Ubiquiti NanoStation M2, but of course the Buendia platform should
 be flexible enough to be readily configured for any reasonable combination of
 Linux computing and networking hardware.
@@ -28,18 +28,21 @@ Therefore the NUC could be configured with a file in e.g.
 # Join the existing "buendia" network as provided by the Nanostation
 NETWORKING_AP=0
 NETWORKING_SSID=buendia
-NETWORKING_PASSWORD=password
+NETWORKING_PASSWORD=plumpynut
 
 # Get a static address on the network and provide DNS but not DHCP.
-NETWORKING_IP_ADDRESS=10.18.0.50
+NETWORKING_IP_ADDRESS=10.0.0.1
 NETWORKING_DHCP_DNS_SERVER=1
 NETWORKING_DHCP_RANGE=
 ```
 ## Router configuration
 
-The Nanostation would then be configured as `10.18.0.1` on the WLAN and deliver
-DHCP on the `10.18.0.x` network, with the DNS address hardcoded to
-`10.18.0.50`. (Alternately, the DHCP server could be disabled on the
+**Details on configuring the NanoStation M3 can be found under
+[Setting Up an Access Point](Setting-Up-an-Access-Point).**
+
+The Nanostation should be configured as `10.0.0.1` on the WLAN and deliver
+DHCP on the `10.0.0.x` network, with the DNS address hardcoded to
+`10.0.0.2`. (Alternately, the DHCP server could be disabled on the
 Nanostation and enabled on the NUC as documented below.)
 
 The Nanostation Ethernet address can be left set to the default `192.168.1.20`
