@@ -19,4 +19,5 @@ For field users and testers<br>
 [[Upon Receiving Your Gear]]<br>
 [[Setting Up a Tablet]]<br>
 [[Setting Up a Server]]<br>
+[[Setting Up an Access Point]]<br>
 [[Networking]]
