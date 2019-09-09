@@ -24,7 +24,7 @@ Follow these instructions if, for whatever reason, you need to configure a NanoS
 2. Go to the _Wireless_ tab.
     1. Set _Wireless Mode_ to `Access Point`.
     1. Set _SSID_ to `buendia`.
-    1. Set _Channel Width_ to `20 MHz`.
+    1. Set _Channel Width_ to `20 MHz`. This is necessary for certain Wi-Fi clients to be able to connect to the NanoStation.
     1. Set _Frequency, MHz_ to `2412` (or some [other reasonable setting](https://en.wikipedia.org/wiki/List_of_WLAN_channels#2.4_GHz_(802.11b/g/n/ax))).
     1. Set _Security_ to `WPA2-AES`.
     1. Set _WPA Preshared Key_ to a good password. The default in `buendia-networking` is `plumpynut`.
