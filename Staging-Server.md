@@ -35,19 +35,24 @@ echo "buendia ALL=(ALL:ALL) NOPASSWD:ALL" > /etc/sudoers.d/10-buendia-user
 cp -a .ssh ~buendia
 chown -R buendia:buendia ~buendia
 ```
+### Ensure that future apt updates run non-interactively
+
+```
+echo 'debconf debconf/frontend select Noninteractive' | sudo debconf-set-selections
+```
 
 ### Install buendia-server
 ```
 apt-get update
-apt-get install -y apt-transport-https
 # Use buendia-github.list because buendia.list is overwritten by the buendia-* packages
-echo "deb [trusted=yes] https://projectbuendia.github.io/builds/packages unstable main java" \
+echo "deb [trusted=yes] http://download.buendia.org/deb stable main java" \
     >/etc/apt/sources.list.d/buendia-github.list
+echo "deb [trusted=yes] http://download.buendia.org/deb unstable main java" \
+    >>/etc/apt/sources.list.d/buendia-github.list
 apt-get update
 apt-get upgrade
-apt-get install -y buendia-server buendia-site-test
+apt-get install -y buendia-server buendia-site-test-integration buendia-dashboard buendia-backup buendia-pkgserver
 ```
-
 This host should now be ready for deployment from the `deploy-staging` CircleCI job.
 
 ### Clean up locally
@@ -56,4 +61,49 @@ Back in your own working directory, clean up the unencrypted SSH keys.
 
 ```
 rm -f buendia-staging buendia-staging.pub
+```
+
+## Download server setup
+
+These instructions more or less encompass setting up from scratch a download server for buendia apt packages.
+
+### Initial setup
+
+Follow the instructions above to [create a new droplet in Digital Ocean](#Create-a-new-droplet-in-Digital-Ocean) and [create a buendia user and give it sudo access](#Create-a-buendia-user-and-give-it-sudo-access). Set the `DOWNLOAD_HOST` variable in CircleCI to the hostname (e.g. `download.buendia.org`).
+
+### Install nginx-light
+
+```
+apt-get install nginx-light
+```
+
+### Give the buendia user access to the HTTP root
+
+```
+sudo usermod -aG www-data buendia
+```
+
+Log out and log back in again.
+
+```
+sudo chmod g+wxs /var/www/html
+sudo chgrp www-data /var/www/html
+```
+
+### Set up the apt directory root
+
+```
+rm /var/www/html/index.nginx-debian.html
+mkdir /var/www/html/deb
+```
+
+### Enable generated indexes
+
+Open `/etc/nginx/sites-enabled/default` and add `autoindex on;` under the `server` block.
+
+### Check out a copy of the builds repo for use by CircleCI
+
+```
+cd ~
+git clone https://github.com/projectbuendia/builds
 ```
