@@ -81,6 +81,8 @@ Also, on `demo.buendia.org`, the following was manually added to `/var/www/html/
 </html>
 ```
 
+The `buendia-update` package is expected to keep this server running the latest packages from the unstable channel.
+
 ## Download server setup
 
 These instructions more or less encompass setting up from scratch a download server for buendia apt packages.
