@@ -71,6 +71,16 @@ The demo server hosted at `demo.buendia.org` uses the same setup as above, but w
 apt-get install -y buendia-server buendia-site-cloud-demo buendia-dashboard buendia-update
 ```
 
+Also, on `demo.buendia.org`, the following was manually added to `/var/www/html/index.html`:
+
+```
+<html>
+  <head>
+    <meta http-equiv="refresh" content="0; url=http://demo.buendia.org:9000/openmrs/" />
+  </head>
+</html>
+```
+
 ## Download server setup
 
 These instructions more or less encompass setting up from scratch a download server for buendia apt packages.
