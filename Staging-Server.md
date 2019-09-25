@@ -1,6 +1,6 @@
 ## Staging server setup
 
-These instructions more or less encompass setting up from scratch a server for staging deployments from the `unstable` buendia apt suite.
+These instructions more or less encompass setting up from scratch a server for staging deployments from the `unstable` buendia apt suite. The `staging.buendia.org` server is currently based on this setup.
 
 ### Create an SSH key pair
 
@@ -61,6 +61,14 @@ Back in your own working directory, clean up the unencrypted SSH keys.
 
 ```
 rm -f buendia-staging buendia-staging.pub
+```
+
+## Demo server setup
+
+The demo server hosted at `demo.buendia.org` uses the same setup as above, but with the following change in the final package installation step:
+
+```
+apt-get install -y buendia-server buendia-site-cloud-demo buendia-dashboard buendia-update
 ```
 
 ## Download server setup
