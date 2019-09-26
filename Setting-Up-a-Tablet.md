@@ -11,6 +11,7 @@ Open the "Settings" app, tap **Wifi**, and connect to the network using the netw
 ## Configure Tablet
 
 From the homes screen pulldown menu: _turn off the following_ 
+
 • Autorotate
 • Location
 • NCF
@@ -26,7 +27,6 @@ From the homes screen pulldown menu: _turn off the following_
 **Sounds and vibrations:** _all off_
 
 •Use volume keys for media •Do not disturb •Touch sounds •Screen lock sounds •Charging sound •Keyboard Sound
-
  
 **Notifications:** _All off_
 
@@ -44,9 +44,9 @@ From the homes screen pulldown menu: _turn off the following_
 •Screen saver: off
 •Wallpaper: no change
 •Lock Screen: PIN: 0000
-•Biometrics and security: default settings
-•Accounts and backup: default settings
-•Google: default settings
+•Biometrics and security: _default settings_
+•Accounts and backup: _default settings_
+•Google: _default settings_
 
 **Advanced features:** 
 
@@ -58,14 +58,14 @@ From the homes screen pulldown menu: _turn off the following_
 **Motions and gestures**
 •easy mute: off (gesture activated)
 •palm swipe to capture: off (gesture activated)
-•Digital wellbeing: default settings
+•Digital wellbeing: _default settings_
 •Device care: 
 
 **Battery** 
 
-•Power mode: optimized (other options limit cpu speed and prevent background apps from using wifi, may hinder server connection and limit Buendia functionality) 
+•Power mode: optimized _(other options limit cpu speed and prevent background apps from using wifi, may hinder server connection and limit Buendia functionality)_
 	
-•Adaptive power saving: on (based on usage patterns to save power when not needed)
+•Adaptive power saving: on _(based on usage patterns to save power when not needed)_
 
 **Apps**: _default settings_
 
@@ -73,18 +73,20 @@ From the homes screen pulldown menu: _turn off the following_
 
 **Language and input** 
 
-•Language: English (Set to French as final step)
+•Language: English _(Set to French as final step)_
 •Default keyboard: _download google keyboard: Gboard, off of google play store and follow the setup instructions*_
 •On-screen keyboard: off
 •Google voice typing: off
-•Autofill services: off (do not remember usernames and passwords)
+•Autofill services: off 
 •Pointer speed: default
 •Primary mouse button: default
 
 **Date and time** 
 
 •Automatic date and time: off
-•Select time zone: 
+
+**Select time zone** 
+
 •Region: GMT +1 (West Africa Standard Time)
 •Set Date: (autoset based on timezone selection)
 •Set time: (autoset based on timezone selection)
@@ -96,6 +98,7 @@ From the homes screen pulldown menu: _turn off the following_
 •Voice assistant: off
 
 **Visibility enhancements**
+
 •High contrast fonts: off (when on no greyscale fonts, just black)
 •High contrast keyboard: off (when on keyboard lettering turns yellow)
 •Show button shapes: off (makes buttons have a semi translucent background defining the button’s shape)
@@ -109,7 +112,8 @@ From the homes screen pulldown menu: _turn off the following_
 •Screen zoom: default
 
 **Hearing enhancements**
-•Mute all sounds: on (Buendia doesn’t use audio, less sound means more battery saved (minimal))
+
+•Mute all sounds: on _(Buendia doesn’t use audio, less sound means more battery saved (minimal))_
 •Mono audio: default off
 •Samsung Subtitles: _default off_
 •Google subtitles: _default off_ _(less pop-ups the better for Buendia app usage)._
