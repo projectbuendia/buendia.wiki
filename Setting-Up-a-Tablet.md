@@ -50,20 +50,22 @@ From the homes screen pulldown menu: _turn off the following_
 
 **Advanced features:** 
 
-Daily board: off
-Smart capture: off
-Direct share: off
-Reduce Animations: on ( limits motion effects from apps opening and closing)
-Motions and gestures:
-easy mute: off (gesture activated)
-palm swipe to capture: off (gesture activated)
-Digital wellbeing: default settings
-Device care: 
+•Daily board: off
+•Smart capture: off
+•Direct share: off
+•Reduce Animations: on ( limits motion effects from apps opening and closing)
+
+**Motions and gestures**
+•easy mute: off (gesture activated)
+•palm swipe to capture: off (gesture activated)
+•Digital wellbeing: default settings
+•Device care: 
 
 **Battery** 
 
-Power mode: optimized (other options limit cpu speed and prevent background apps from using wifi, may hinder server connection and limit Buendia functionality) 	
-Adaptive power saving: on (based on usage patterns to save power when not needed)
+•Power mode: optimized (other options limit cpu speed and prevent background apps from using wifi, may hinder server connection and limit Buendia functionality) 
+	
+•Adaptive power saving: on (based on usage patterns to save power when not needed)
 
 **Apps**: _default settings_
 
@@ -72,7 +74,7 @@ Adaptive power saving: on (based on usage patterns to save power when not needed
 **Language and input** 
 
 •Language: English (Set to French as final step)
-•Default keyboard: _*download google keyboard: Gboard, off of google play store and follow the setup instructions*_
+•Default keyboard: _download google keyboard: Gboard, off of google play store and follow the setup instructions*_
 •On-screen keyboard: off
 •Google voice typing: off
 •Autofill services: off (do not remember usernames and passwords)
@@ -92,6 +94,7 @@ Adaptive power saving: on (based on usage patterns to save power when not needed
  
 •Screen reader:
 •Voice assistant: off
+
 **Visibility enhancements**
 •High contrast fonts: off (when on no greyscale fonts, just black)
 •High contrast keyboard: off (when on keyboard lettering turns yellow)
@@ -104,6 +107,7 @@ Adaptive power saving: on (based on usage patterns to save power when not needed
 •Large mouse/touchpad pointer: off
 •Font size and style: default (changes affect the Buendia app. App designed with default settings in mind).
 •Screen zoom: default
+
 **Hearing enhancements**
 •Mute all sounds: on (Buendia doesn’t use audio, less sound means more battery saved (minimal))
 •Mono audio: default off
@@ -123,7 +127,8 @@ Adaptive power saving: on (based on usage patterns to save power when not needed
 **Software update**
  
 •Auto download over wifi: off (interrupted workflow)
-•About tablet: 
+
+**About tablet**
 •Name: changed from: Galaxy Tab2 to: Buendia Tab 01 <- (unique identifier per tablet).
 •Model number: _default setting_
 •Serial number: _default setting_
