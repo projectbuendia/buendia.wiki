@@ -23,29 +23,33 @@ From the homes screen pulldown menu: _turn off the following_
 
 •Bluetooth •Tablet visibility •Airplane mode •NFC and payment •Location
 
-**Sounds and vibrations:** _all off_:
+**Sounds and vibrations:** _all off_
 
 •Use volume keys for media •Do not disturb •Touch sounds •Screen lock sounds •Charging sound •Keyboard Sound
 
  
 **Notifications:** _All off_
+
 •App icon badges •All apps
+
 **Display:**
-Auto-brightness: off
-Brightness level: full brightness
-Bluelight filter: off
-Font and screen size: default (Buendia app designed with default settings in mind)
-Home screen: no change
-Accidental touch: off
-Touch sensitivity: off (no screen protector in use and buendia controls are not gestural)
-Screen saver: off
-Wallpaper: no change
-Lock Screen: 
-PIN: 0000
-Biometrics and security: default settings
-Accounts and backup: default settings
-Google: default settings
-Advanced features: 
+
+•Auto-brightness: off
+•Brightness level: full brightness
+•Bluelight filter: off
+•Font and screen size: default (Buendia app designed with default settings in mind)
+•Home screen: no change
+•Accidental touch: off
+•Touch sensitivity: off (no screen protector in use and buendia controls are not gestural)
+•Screen saver: off
+•Wallpaper: no change
+•Lock Screen: PIN: 0000
+•Biometrics and security: default settings
+•Accounts and backup: default settings
+•Google: default settings
+
+**Advanced features:** 
+
 Daily board: off
 Smart capture: off
 Direct share: off
@@ -55,60 +59,74 @@ easy mute: off (gesture activated)
 palm swipe to capture: off (gesture activated)
 Digital wellbeing: default settings
 Device care: 
--Battery: 
+
+**Battery** 
+
 Power mode: optimized (other options limit cpu speed and prevent background apps from using wifi, may hinder server connection and limit Buendia functionality) 	
 Adaptive power saving: on (based on usage patterns to save power when not needed)
-Apps: default settings
-General management:
-Language and input: 
-Language: English (Set to French as final step)
-Default keyboard: *download google keyboard: Gboard, off of google play store and follow the setup instructions*
-On-screen keyboard: 
-Google voice typing: off
-Autofill services: off (do not remember usernames and passwords)
-Pointer speed: default
-Primary mouse button: default
-Date and time: 
-Automatic date and time: off
-Select time zone: 
-Region: GMT +1 (West Africa Standard Time)
-Set Date: (autoset based on timezone selection)
-Set time: (autoset based on timezone selection)
-Use 24-hour format: on
-Accessibility: 
-Screen reader:
-Voice assistant: off
-Visibility enhancements:
-High contrast fonts: off (when on no greyscale fonts, just black)
-High contrast keyboard: off (when on keyboard lettering turns yellow)
-Show button shapes: off (makes buttons have a semi translucent background defining the button’s shape)
-Negative colors: off (could be on/personal user preference). 
-Color Adjustment: off (Buendia was designed with color in mind)
-Remove Animations: on (saves minimal power)
-Magnifier window: off (no need for additional options that will accidentally be clicked on).
-Magnification: off (same as above ^)
-Large mouse/touchpad pointer: off
-Font size and style: default (changes affect the Buendia app. App designed with default settings in mind).
-Screen zoom: default
-Hearing enhancements: 
-Mute all sounds: on (Buendia doesn’t use audio, less sound means more battery saved (minimal))
-Mono audio: default off
-Samsung Subtitles: default off
-Google subtitles: default off (less pop-ups the better for Buendia app usage).
-Interaction and dexterity: 
-Universal switch: default off
-Assistant menu: default off
-Click after pointer stops: default off
-Interaction control: default off
-Touch and hold delay: default .5 seconds
-Tap duration: default .1 seconds (turning off caused less responsive keypad)
-Ignore repeat touches: default off
-Software update: 
-Auto download over wifi: off (interrupted workflow)
-About tablet: 
-Name: changed from: Galaxy Tab2 to: Buendia Tab 01 <- (unique identifier per tablet).
-Model number: default setting
-Serial number: default setting
+
+**Apps**: _default settings_
+
+**General management**
+
+**Language and input** 
+
+•Language: English (Set to French as final step)
+•Default keyboard: _*download google keyboard: Gboard, off of google play store and follow the setup instructions*_
+•On-screen keyboard: off
+•Google voice typing: off
+•Autofill services: off (do not remember usernames and passwords)
+•Pointer speed: default
+•Primary mouse button: default
+
+**Date and time** 
+
+•Automatic date and time: off
+•Select time zone: 
+•Region: GMT +1 (West Africa Standard Time)
+•Set Date: (autoset based on timezone selection)
+•Set time: (autoset based on timezone selection)
+•Use 24-hour format: on
+
+**Accessibility**
+ 
+•Screen reader:
+•Voice assistant: off
+**Visibility enhancements**
+•High contrast fonts: off (when on no greyscale fonts, just black)
+•High contrast keyboard: off (when on keyboard lettering turns yellow)
+•Show button shapes: off (makes buttons have a semi translucent background defining the button’s shape)
+•Negative colors: off (could be on/personal user preference). 
+•Color Adjustment: off (Buendia was designed with color in mind)
+•Remove Animations: on (saves minimal power)
+•Magnifier window: off (no need for additional options that will accidentally be clicked on).
+•Magnification: off (same as above ^)
+•Large mouse/touchpad pointer: off
+•Font size and style: default (changes affect the Buendia app. App designed with default settings in mind).
+•Screen zoom: default
+**Hearing enhancements**
+•Mute all sounds: on (Buendia doesn’t use audio, less sound means more battery saved (minimal))
+•Mono audio: default off
+•Samsung Subtitles: _default off_
+•Google subtitles: _default off_ _(less pop-ups the better for Buendia app usage)._
+
+**Interaction and dexterity**
+ 
+•Universal switch: _default off_
+•Assistant menu: _default off_
+•Click after pointer stops: _default off_
+•Interaction control: _default off_
+•Touch and hold delay: default .5 seconds
+•Tap duration: default .1 seconds (turning off caused less responsive keypad)
+•Ignore repeat touches: _default off_
+
+**Software update**
+ 
+•Auto download over wifi: off (interrupted workflow)
+•About tablet: 
+•Name: changed from: Galaxy Tab2 to: Buendia Tab 01 <- (unique identifier per tablet).
+•Model number: _default setting_
+•Serial number: _default setting_
 
 
 ## Get the app
