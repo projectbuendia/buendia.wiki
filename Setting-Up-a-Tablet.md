@@ -10,21 +10,27 @@ Open the "Settings" app, tap **Wifi**, and connect to the network using the netw
 
 ## Configure Tablet
 
-From the homes screen pulldown menu turn off: 
+From the homes screen pulldown menu: _turn off the following_ 
 • Autorotate
 • Location
 • NCF
 • Daily board
 • Sync
 
-Tablet "settings" menu:
-##Connections:## all off (except wifi)
-Bluetooth, Tablet visibility, Airplane mode, NFC and payment, Location
-Sounds and vibrations: all off
-Use volume keys for media, Do not disturb, Touch sounds, Screen lock sounds, Charging sound, Keyboard Sound, 
-Notifications: All off
-App icon badges, All apps
-Display:
+**Tablet "settings" menu** 
+
+**Connections:** _all off: (except wifi)_
+
+•Bluetooth •Tablet visibility •Airplane mode •NFC and payment •Location
+
+**Sounds and vibrations:** _all off_:
+
+•Use volume keys for media •Do not disturb •Touch sounds •Screen lock sounds •Charging sound •Keyboard Sound
+
+ 
+**Notifications:** _All off_
+•App icon badges •All apps
+**Display:**
 Auto-brightness: off
 Brightness level: full brightness
 Bluelight filter: off
