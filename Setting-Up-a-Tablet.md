@@ -11,14 +11,14 @@ Open the "Settings" app, tap **Wifi**, and connect to the network using the netw
 ## Configure Tablet
 
 From the homes screen pulldown menu turn off: 
--autorotate
-•location
-#NCF
-*Daily board
-Sync
+• Autorotate
+• Location
+• NCF
+• Daily board
+• Sync
 
-Tablet settings menu:
-Connections: all off (except wifi)
+Tablet "settings" menu:
+##Connections:## all off (except wifi)
 Bluetooth, Tablet visibility, Airplane mode, NFC and payment, Location
 Sounds and vibrations: all off
 Use volume keys for media, Do not disturb, Touch sounds, Screen lock sounds, Charging sound, Keyboard Sound, 
