@@ -20,7 +20,7 @@ All concepts are numerically coded and generally come from a standard **concept 
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 #### Customizations for Buendia
-The project has intentionally avoided modifying the OpenMRS core code; instead the necessary custom functionality is provided by the [[server module|#Buendia-Server-Module]], some new concepts in the database (many of which have been incorporated back into the standard MVP/CIEL dictionary), and some custom ODK forms in the database, described below.
+The project has intentionally avoided modifying the OpenMRS core code; instead the necessary custom functionality is provided by the [server module](#Buendia-Server-Module), some new concepts in the database (many of which have been incorporated back into the standard MVP/CIEL dictionary), and some custom ODK forms in the database, described below.
 
 #### Custom forms in Buendia
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
