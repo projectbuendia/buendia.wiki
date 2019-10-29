@@ -20,7 +20,7 @@ All concepts are numerically coded and generally come from a standard **concept 
 Using OpenMRS means that Buendia is built on top of a community standard and provides the benefits of standard concept dictionaries, extensibility, and built-in ODK integration for ease of data entry.
 
 #### Customizations for Buendia
-The project has intentionally avoided modifying the OpenMRS core code; instead the necessary custom functionality is provided by the [[server module|Architecture#Buendia-Server-Module]], some new concepts in the database (many of which have been incorporated back into the standard MVP/CIEL dictionary), and some custom ODK forms in the database, described below.
+The project has intentionally avoided modifying the OpenMRS core code; instead the necessary custom functionality is provided by the [[server module|#Buendia-Server-Module]], some new concepts in the database (many of which have been incorporated back into the standard MVP/CIEL dictionary), and some custom ODK forms in the database, described below.
 
 #### Custom forms in Buendia
 To support Buendia, the following custom ODK forms are installed in OpenMRS when the database is first initialized:
@@ -32,7 +32,7 @@ To support Buendia, the following custom ODK forms are installed in OpenMRS when
 Note that all of these forms are Ebola-specific, but the use of OpenMRS means that they can be easily replaced with forms that suit other use cases.
 
 ## Buendia server module
-The Buendia server module (sometimes called an "omod") can be found in buendia/projectbuendia.openmrs/omod. The module defines [[a custom REST API|Buendia REST API Spec]] that provides a layer of abstraction between OpenMRS and clients. Although OpenMRS already has a REST API, we designed a custom REST API for this project with the following motivations:
+The Buendia server module (sometimes called an "omod") can be found in the `buendia` repo under `openmrs/omod`. The module defines [[a custom REST API|Buendia REST API Spec]] that provides a layer of abstraction between OpenMRS and clients. Although OpenMRS already has a REST API, we designed a custom REST API for this project with the following motivations:
 * The existing OpenMRS REST API operates on individual objects at the level of OpenMRS's data model, whereas we sometimes need to perform several of these smaller operations in a single transaction.  For example, adding a new clinician to the system consists of adding a Person, a PersonName, a User, and a Provider at the OpenMRS level, but the client should be able to make all that happen with a single API call.
 * The backend could potentially be moved from OpenMRS to another system, maintaining the same or a similar API.
 * Using a custom API allows us to work around bugs and limitations in OpenMRS and perform additional handling such as custom preprocessing of submitted ODK forms.
