@@ -31,7 +31,7 @@ NETWORKING_SSID=buendia
 NETWORKING_PASSWORD=plumpynut
 
 # Get a static address on the network and provide DNS but not DHCP.
-NETWORKING_IP_ADDRESS=10.0.0.1
+NETWORKING_WIFI_ADDRESS=10.0.0.2
 NETWORKING_DHCP_DNS_SERVER=1
 NETWORKING_DHCP_RANGE=
 ```
@@ -62,38 +62,41 @@ contains some additional detail.
 
 ## Site settings
 
-### `NETWORKING_ETHERNET_INTERFACE` (required)
-
-The Linux device name for the ethernet interface. Currently, this interface is
-always configured to request an address over DHCP.
-
-### `NETWORKING_WIFI_INTERFACE` (required)
+### `NETWORKING_WIFI_INTERFACE`
 
 The Linux device name for the wireless interface.
 
-### `NETWORKING_SSID` (required)
+### `NETWORKING_SSID`
 
-The SSID for the wireless network.
+The SSID for the wireless network. Required if `NETWORKING_WIFI_INTERFACE` is set.
 
-### `NETWORKING_PASSWORD` (required)
+### `NETWORKING_PASSWORD`
 
-The WPA2 password for the wireless network.
+The WPA2 password for the wireless network. Required if `NETWORKING_WIFI_INTERFACE` is set.
 
-### `NETWORKING_IP_ADDRESS` (optional)
+### `NETWORKING_WIFI_ADDRESS`
 
-The static IP address for the `NETWORKING_WIFI_INTERFACE` device. If set, the
-netmask is assumed to be 24 bits.
+The IP address for the Wi-Fi interface. If this is left blank, then the
+deprecated setting `NETWORKING_IP_ADDRESS` is used. If both are blank, then the
+Wi-Fi device is configured to use DHCP to find an IP address.
 
-If this setting is left blank, then the Wi-Fi interface is configured to
-request an address via DHCP.
+### `NETWORKING_ETHERNET_INTERFACE`
 
-### `NETWORKING_DHCP_DNS_SERVER` (optional)
+The Linux device name for the Ethernet interface.
+
+### `NETWORKING_ETHERNET_ADDRESS`
+
+The IP address for the Ethernet interface. If this is left blank, then the
+deprecated setting `NETWORKING_IP_ADDRESS` is used. If both are blank, then the
+Ethernet device is configured to use DHCP to find an IP address.
+
+### `NETWORKING_DHCP_DNS_SERVER`
 
 A boolean setting determining whether or not the Buendia server provides DNS
 and/or DHCP on its subnet. Defaults to off. If this is set, then
 `NETWORKING_IP_ADDRESS` is required.
 
-### `NETWORKING_DHCP_RANGE` (optional)
+### `NETWORKING_DHCP_RANGE`
 
 The DHCP assignment range passed to dnsmasq. Must be in the form `<start IP>,
 <end IP>, <lease time>`, e.g. `192.168.10.10,192.168.10.50,12h`. If left unset,
