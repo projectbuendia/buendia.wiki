@@ -246,17 +246,5 @@ See [[Setting up an Intel Edison Server]]
 
 ## More info on setting up the networking
 ### Using Ubiquiti Nanostation M2
-### Provisional info
 
-The NUCs are configured from scratch with Debian stretch and unstable builds (i.e. from dev) of the buendia server stack. They are configured almost exclusively from the .deb packages, with the exception of the WiFi network name and WPA password set manually in `/usr/share/buendia/site/99-local`.
-
-The Nanostation is configured as an access point with network name `buendia` anda WPA password. The Nanostation is configured to set up on 10.18.0.1 on the WLAN and deliver DHCP on the 10.18.0.x network, with the DNS address hardcoded to 10.18.0.50. The NUCs are both hardcoded to connect to this network on that address, and deliver DNS (but not DHCP). The hostname `server` will resolve to 10.18.0.50 on the local network (so this is what you should use for the server name in the client).
-
-(Note: this means don't power up more than one NUC at once)  :D
-
-(why 10.18.0.x? In Jewish numerology, the number 18 is associated with the word for "life", and its hopefully unlikely to collide with anything already deployed)
-
-On the LAN side the Nanostation is hardwired to 192.168.1.20 (which is Ubiquiti's default router IP address).
-
-When the NUC boots, it should come right on to the network and start delivering DNS and serving OpenMRS. I have found that sometimes both of these things come up right away, and sometimes or the other takes a few minutes. (Like, what is Java *doing* with that Hibernate database).
-
+See [[Setting up an Access Point]].
